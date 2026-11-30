@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T23:34:28Z",
+  "updated": "2026-11-30T00:08:14Z",
   "venue": "mexc+kraken",
   "positions": {
     "1414291495": {
@@ -7169,7 +7169,7 @@
       "fill_ids": [
         "fa42deb5-045a-47ff-9c5a-33dde3f4b385"
       ],
-      "unrealized_pnl": 38.386491551214405,
+      "unrealized_pnl": 36.10993565484155,
       "fee_asset": [
         "usd"
       ],
@@ -7343,7 +7343,7 @@
         "f740d536-84d4-429f-9c9e-a5d0519f3c6e",
         "2c849d62-f600-49fc-8049-b83095aa6891"
       ],
-      "unrealized_pnl": 19.85817940608005,
+      "unrealized_pnl": 15.79499952252003,
       "fee_asset": [
         "usd"
       ],
@@ -7411,7 +7411,7 @@
       "fill_ids": [
         "3fefd6ff-8844-4c16-9e56-3473ed39d983"
       ],
-      "unrealized_pnl": 18.611545352799023,
+      "unrealized_pnl": 13.374394500521994,
       "fee_asset": [
         "usd"
       ],
@@ -7540,7 +7540,7 @@
       "fill_ids": [
         "e39088b8-2c5d-4900-ab8e-57b6c44df853"
       ],
-      "unrealized_pnl": 3.2230394519999983,
+      "unrealized_pnl": 4.044316835039993,
       "resting_at": "2026-11-24T04:07:36Z",
       "fee_asset": [
         "usd"
@@ -7641,7 +7641,7 @@
       "fill_ids": [
         "55e25863-dd6f-4bd8-864b-b65af6fad6e4"
       ],
-      "unrealized_pnl": 16.18921386119996,
+      "unrealized_pnl": 12.475941499799978,
       "fee_asset": [
         "usd"
       ],
@@ -7672,7 +7672,7 @@
       "fill_ids": [
         "90b49e33-97bc-4313-b329-ea08d95bbbfc"
       ],
-      "unrealized_pnl": 19.946320544359907,
+      "unrealized_pnl": 14.772789540809956,
       "fee_asset": [
         "usd"
       ],
@@ -7768,7 +7768,7 @@
       "fill_ids": [
         "b252865e-ac18-480a-89a5-4738d3760f59"
       ],
-      "unrealized_pnl": 20.983384916192072,
+      "unrealized_pnl": 18.23241706312006,
       "fee_asset": [
         "usd"
       ],
@@ -7850,28 +7850,29 @@
       "leverage": 3,
       "entry_price": 71.39,
       "entry_size": 8.62,
-      "exit_size": 4.31,
+      "exit_size": 8.62,
       "opened_at": "2026-11-29T13:22:33Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-11-29T23:55:31Z",
+      "close_price": 70.63,
       "margin_usd": 205.127267,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": 6.5081,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.2737,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "tp1_breakeven",
+      "close_fills": 2,
+      "pnl_gross_usd": 6.5512,
+      "pnl_usd": 6.1668,
+      "tag": "WIN",
+      "fees_usd": 0.4275,
+      "funding_usd": 0.0431,
       "fill_ids": [
         "67447506-c461-4f4b-bc99-073ff8035dec",
-        "2d18313a-69cf-41bc-8cd8-3d31d89024ce"
+        "2d18313a-69cf-41bc-8cd8-3d31d89024ce",
+        "e535c5b6-c548-4f98-aa8c-b17d90df5f6e"
       ],
       "unrealized_pnl": 2.1340906865426925,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
+      "pnl_basis": "net",
       "venue": "kraken"
     },
     "XRPUSDT_20261128_CB_001": {
@@ -7900,7 +7901,7 @@
         "89825d91-0b5d-40e3-8064-0d782ef3bb4e",
         "c543e51f-9e30-45c0-8bc9-3f027c89bf33"
       ],
-      "unrealized_pnl": 4.831878463749997,
+      "unrealized_pnl": 3.5520150932500103,
       "fee_asset": [
         "usd"
       ],
@@ -8500,6 +8501,33 @@
       "direction": "Short",
       "entry_price": 0.3292,
       "resting_at": "2026-11-29T16:07:20Z",
+      "braam_trade_id": "TRXUSDT_20261118_CJ_001",
+      "status": "RESTING"
+    },
+    "a35851dd-5ece-4f47-88ae-1f4ab43ddee4": {
+      "order_id": "a35851dd-5ece-4f47-88ae-1f4ab43ddee4",
+      "coin": "AVAXUSDT",
+      "direction": "Short",
+      "entry_price": 6.512,
+      "resting_at": "2026-11-30T00:07:39Z",
+      "braam_trade_id": "AVAXUSDT_20261130_CB_001",
+      "status": "RESTING"
+    },
+    "a35851d9-0ca2-4504-ae2e-9cf851991ada": {
+      "order_id": "a35851d9-0ca2-4504-ae2e-9cf851991ada",
+      "coin": "BNBUSDT",
+      "direction": "Short",
+      "entry_price": 594.38,
+      "resting_at": "2026-11-30T00:07:36Z",
+      "braam_trade_id": "BNBUSDT_20261123_CJ_001",
+      "status": "RESTING"
+    },
+    "a35851d4-0bbd-45fe-a5ac-850363a4afdf": {
+      "order_id": "a35851d4-0bbd-45fe-a5ac-850363a4afdf",
+      "coin": "TRXUSDT",
+      "direction": "Short",
+      "entry_price": 0.3233,
+      "resting_at": "2026-11-30T00:07:33Z",
       "braam_trade_id": "TRXUSDT_20261118_CJ_001",
       "status": "RESTING"
     }
