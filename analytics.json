@@ -1,24 +1,24 @@
 {
-  "generated_at_utc": "2026-12-01T02:06:18+00:00",
+  "generated_at_utc": "2026-12-01T04:07:17+00:00",
   "all_time": {
-    "total_trades": 891,
-    "wins": 289,
-    "losses": 602,
+    "total_trades": 896,
+    "wins": 290,
+    "losses": 606,
     "win_rate": 32.4,
-    "total_pnl_usd": 939.3,
-    "avg_pnl_usd": 1.05,
+    "total_pnl_usd": 906.25,
+    "avg_pnl_usd": 1.01,
     "best_usd": 85.94,
     "worst_usd": -44.29,
     "avg_win_usd": 19.86,
-    "avg_loss_usd": -8.35,
-    "expectancy_usd": 1.05,
-    "profit_factor": 1.19,
+    "avg_loss_usd": -8.38,
+    "expectancy_usd": 1.01,
+    "profit_factor": 1.18,
     "longest_win_streak": 9,
     "longest_loss_streak": 19,
     "current_streak_type": "loss",
-    "current_streak_count": 1,
-    "avg_hold_hours": 63.6,
-    "median_hold_hours": 29.8
+    "current_streak_count": 3,
+    "avg_hold_hours": 63.7,
+    "median_hold_hours": 29.9
   },
   "by_system": {
     "John": {
@@ -32,20 +32,20 @@
       "pnl_per_day": 2.38,
       "status": "active",
       "open": 11,
-      "pending": 15
+      "pending": 19
     },
     "Braam": {
-      "n": 268,
-      "wins": 113,
-      "wr": 42.2,
-      "pnl": 543.6,
-      "avg": 2.03,
+      "n": 273,
+      "wins": 114,
+      "wr": 41.8,
+      "pnl": 510.55,
+      "avg": 1.87,
       "inception": "2026-05-01",
       "days_active": 214,
-      "pnl_per_day": 2.54,
+      "pnl_per_day": 2.39,
       "status": "active",
-      "open": 17,
-      "pending": 2
+      "open": 13,
+      "pending": 1
     },
     "Mong": {
       "n": 6,
@@ -82,19 +82,19 @@
       "pnl": 522.95,
       "pnl_per_day": 2.38,
       "open": 11,
-      "pending": 15
+      "pending": 19
     },
     {
       "name": "Braam",
       "inception": "2026-05-01",
       "days_active": 214,
-      "closed": 268,
-      "wins": 113,
-      "wr": 42.2,
-      "pnl": 543.6,
-      "pnl_per_day": 2.54,
-      "open": 17,
-      "pending": 2
+      "closed": 273,
+      "wins": 114,
+      "wr": 41.8,
+      "pnl": 510.55,
+      "pnl_per_day": 2.39,
+      "open": 13,
+      "pending": 1
     },
     {
       "name": "Mong",
@@ -173,6 +173,14 @@
       "wr": 22.9,
       "pnl": -66.77,
       "cumulative_pnl": 939.3
+    },
+    {
+      "month": "2026-12",
+      "n": 5,
+      "wins": 1,
+      "wr": 20.0,
+      "pnl": -33.05,
+      "cumulative_pnl": 906.25
     }
   ],
   "equity_curve": [
@@ -5521,6 +5529,36 @@
       "pnl": -9.49,
       "cumulative": 939.3,
       "won": false
+    },
+    {
+      "iso": "2026-12-01T00:00:00+00:00",
+      "pnl": -16.83,
+      "cumulative": 922.47,
+      "won": false
+    },
+    {
+      "iso": "2026-12-01T00:00:00+00:00",
+      "pnl": 20.92,
+      "cumulative": 943.39,
+      "won": true
+    },
+    {
+      "iso": "2026-12-01T00:00:00+00:00",
+      "pnl": -22.16,
+      "cumulative": 921.23,
+      "won": false
+    },
+    {
+      "iso": "2026-12-01T00:00:00+00:00",
+      "pnl": -8.53,
+      "cumulative": 912.7,
+      "won": false
+    },
+    {
+      "iso": "2026-12-01T00:00:00+00:00",
+      "pnl": -6.45,
+      "cumulative": 906.25,
+      "won": false
     }
   ],
   "benchmark": {
@@ -9090,6 +9128,26 @@
       {
         "iso": "2026-11-30",
         "pct": 46.965
+      },
+      {
+        "iso": "2026-12-01",
+        "pct": 46.123
+      },
+      {
+        "iso": "2026-12-01",
+        "pct": 47.169
+      },
+      {
+        "iso": "2026-12-01",
+        "pct": 46.062
+      },
+      {
+        "iso": "2026-12-01",
+        "pct": 45.635
+      },
+      {
+        "iso": "2026-12-01",
+        "pct": 45.312
       }
     ],
     "spx": [
@@ -9346,7 +9404,7 @@
         "pct": -3.757
       }
     ],
-    "ours_pct": 46.965,
+    "ours_pct": 45.312,
     "spx_pct": -3.757
   },
   "by_direction": {
@@ -9358,20 +9416,20 @@
       "avg": 0.26
     },
     "Short": {
-      "n": 473,
-      "wins": 164,
-      "wr": 34.7,
-      "pnl": 832.19,
-      "avg": 1.76
+      "n": 478,
+      "wins": 165,
+      "wr": 34.5,
+      "pnl": 799.14,
+      "avg": 1.67
     }
   },
   "by_conviction": {
     "MEDIUM": {
-      "n": 785,
+      "n": 788,
       "wins": 254,
-      "wr": 32.4,
-      "pnl": 753.22,
-      "avg": 0.96
+      "wr": 32.2,
+      "pnl": 721.41,
+      "avg": 0.92
     },
     "VERY HIGH": {
       "n": 4,
@@ -9381,11 +9439,11 @@
       "avg": 7.12
     },
     "HIGH": {
-      "n": 102,
-      "wins": 33,
-      "wr": 32.4,
-      "pnl": 157.6,
-      "avg": 1.55
+      "n": 104,
+      "wins": 34,
+      "wr": 32.7,
+      "pnl": 156.36,
+      "avg": 1.5
     }
   },
   "by_entry_type": {
@@ -9418,11 +9476,11 @@
       "avg": 2.86
     },
     "ema20_rejection": {
-      "n": 262,
-      "wins": 112,
-      "wr": 42.7,
-      "pnl": 624.47,
-      "avg": 2.38
+      "n": 267,
+      "wins": 113,
+      "wr": 42.3,
+      "pnl": 591.42,
+      "avg": 2.22
     },
     "at_resistance": {
       "n": 22,
@@ -9448,11 +9506,11 @@
   },
   "by_confluence_score": {
     "5": {
-      "n": 164,
-      "wins": 52,
-      "wr": 31.7,
-      "pnl": 189.33,
-      "avg": 1.15
+      "n": 166,
+      "wins": 53,
+      "wr": 31.9,
+      "pnl": 188.09,
+      "avg": 1.13
     },
     "8": {
       "n": 2,
@@ -9462,18 +9520,18 @@
       "avg": -16.21
     },
     "4": {
-      "n": 240,
+      "n": 242,
       "wins": 82,
-      "wr": 34.2,
-      "pnl": 268.4,
-      "avg": 1.12
+      "wr": 33.9,
+      "pnl": 253.42,
+      "avg": 1.05
     },
     "3": {
-      "n": 319,
+      "n": 320,
       "wins": 99,
-      "wr": 31.0,
-      "pnl": 351.9,
-      "avg": 1.1
+      "wr": 30.9,
+      "pnl": 335.07,
+      "avg": 1.05
     },
     "2": {
       "n": 87,
@@ -9499,40 +9557,40 @@
   },
   "by_session": {
     "europe": {
-      "n": 385,
+      "n": 387,
       "wins": 123,
-      "wr": 31.9,
-      "pnl": -47.41,
-      "avg": -0.12
+      "wr": 31.8,
+      "pnl": -62.39,
+      "avg": -0.16
     },
     "asia": {
-      "n": 241,
+      "n": 242,
       "wins": 77,
-      "wr": 32.0,
-      "pnl": 430.76,
-      "avg": 1.79
+      "wr": 31.8,
+      "pnl": 413.93,
+      "avg": 1.71
     },
     "us": {
-      "n": 263,
-      "wins": 88,
-      "wr": 33.5,
-      "pnl": 573.36,
-      "avg": 2.18
+      "n": 265,
+      "wins": 89,
+      "wr": 33.6,
+      "pnl": 572.12,
+      "avg": 2.16
     }
   },
   "by_audit_verdict": {
     "PASS": {
-      "n": 721,
+      "n": 724,
       "wins": 243,
-      "wr": 33.7,
-      "pnl": 1038.29,
-      "avg": 1.44
+      "wr": 33.6,
+      "pnl": 1006.48,
+      "avg": 1.39
     },
     "DEGRADED": {
-      "n": 139,
-      "wins": 40,
-      "wr": 28.8,
-      "pnl": -81.88,
+      "n": 141,
+      "wins": 41,
+      "wr": 29.1,
+      "pnl": -83.12,
       "avg": -0.59
     },
     "BLOCK": {
@@ -9552,25 +9610,25 @@
       "avg": 0.87
     },
     "Wednesday": {
-      "n": 165,
+      "n": 166,
       "wins": 48,
-      "wr": 29.1,
-      "pnl": 337.42,
-      "avg": 2.04
+      "wr": 28.9,
+      "pnl": 315.26,
+      "avg": 1.9
     },
     "Monday": {
-      "n": 144,
+      "n": 146,
       "wins": 47,
-      "wr": 32.6,
-      "pnl": 98.39,
-      "avg": 0.68
+      "wr": 32.2,
+      "pnl": 83.41,
+      "avg": 0.57
     },
     "Tuesday": {
-      "n": 114,
-      "wins": 37,
-      "wr": 32.5,
-      "pnl": -76.29,
-      "avg": -0.67
+      "n": 116,
+      "wins": 38,
+      "wr": 32.8,
+      "pnl": -72.2,
+      "avg": -0.62
     },
     "Saturday": {
       "n": 101,
@@ -9617,18 +9675,18 @@
       "avg": 3.53
     },
     "12": {
-      "n": 181,
+      "n": 183,
       "wins": 61,
-      "wr": 33.7,
-      "pnl": 159.44,
-      "avg": 0.88
+      "wr": 33.3,
+      "pnl": 144.46,
+      "avg": 0.79
     },
     "0": {
-      "n": 94,
+      "n": 95,
       "wins": 25,
-      "wr": 26.6,
-      "pnl": 135.07,
-      "avg": 1.44
+      "wr": 26.3,
+      "pnl": 118.24,
+      "avg": 1.24
     },
     "5": {
       "n": 14,
@@ -9645,11 +9703,11 @@
       "avg": 1.99
     },
     "16": {
-      "n": 94,
-      "wins": 28,
-      "wr": 29.8,
-      "pnl": 346.53,
-      "avg": 3.69
+      "n": 96,
+      "wins": 29,
+      "wr": 30.2,
+      "pnl": 345.29,
+      "avg": 3.6
     },
     "22": {
       "n": 12,
@@ -9767,11 +9825,11 @@
   "best_coins": [
     {
       "coin": "UNI",
-      "n": 34,
+      "n": 35,
       "wins": 15,
-      "wr": 44.1,
-      "pnl": 178.13,
-      "avg": 5.24
+      "wr": 42.9,
+      "pnl": 155.97,
+      "avg": 4.46
     },
     {
       "coin": "ONDO",
@@ -9817,11 +9875,11 @@
     },
     {
       "coin": "BNB",
-      "n": 42,
+      "n": 43,
       "wins": 10,
-      "wr": 23.8,
-      "pnl": -47.91,
-      "avg": -1.14
+      "wr": 23.3,
+      "pnl": -54.36,
+      "avg": -1.26
     },
     {
       "coin": "TON",
@@ -9832,20 +9890,20 @@
       "avg": -1.91
     },
     {
-      "coin": "TRX",
-      "n": 19,
-      "wins": 2,
-      "wr": 10.5,
-      "pnl": -32.47,
-      "avg": -1.71
-    },
-    {
       "coin": "XLM",
       "n": 34,
       "wins": 10,
       "wr": 29.4,
       "pnl": -14.84,
       "avg": -0.44
+    },
+    {
+      "coin": "TRX",
+      "n": 20,
+      "wins": 3,
+      "wr": 15.0,
+      "pnl": -11.55,
+      "avg": -0.58
     }
   ],
   "best_trade": {
@@ -9871,6 +9929,56 @@
     "conviction": "MEDIUM"
   },
   "recent_closes": [
+    {
+      "trade_id": "BNBUSDT_20261130_CB_001",
+      "coin": "BNB",
+      "direction": "Short",
+      "system": "Braam",
+      "pnl_usd": -6.45,
+      "won": false,
+      "close_reason": "SL hit",
+      "iso": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "trade_id": "SOLUSDT_20261130_CB_001",
+      "coin": "SOL",
+      "direction": "Short",
+      "system": "Braam",
+      "pnl_usd": -8.53,
+      "won": false,
+      "close_reason": "SL hit",
+      "iso": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "trade_id": "UNIUSDT_20261125_CB_001",
+      "coin": "UNI",
+      "direction": "Short",
+      "system": "Braam",
+      "pnl_usd": -22.16,
+      "won": false,
+      "close_reason": "SL hit",
+      "iso": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "trade_id": "TRXUSDT_20261124_CB_001",
+      "coin": "TRX",
+      "direction": "Short",
+      "system": "Braam",
+      "pnl_usd": 20.92,
+      "won": true,
+      "close_reason": "SL hit",
+      "iso": "2026-12-01T00:00:00+00:00"
+    },
+    {
+      "trade_id": "NEARUSDT_20261124_CB_001",
+      "coin": "NEAR",
+      "direction": "Short",
+      "system": "Braam",
+      "pnl_usd": -16.83,
+      "won": false,
+      "close_reason": "SL hit",
+      "iso": "2026-12-01T00:00:00+00:00"
+    },
     {
       "trade_id": "DOGEUSDT_20261128_CB_001",
       "coin": "DOGE",
@@ -9920,65 +10028,15 @@
       "won": false,
       "close_reason": "SL hit",
       "iso": "2026-11-28T20:00:00+00:00"
-    },
-    {
-      "trade_id": "ALGOUSDT_20261127_CJ_001",
-      "coin": "ALGO",
-      "direction": "Long",
-      "system": "John",
-      "pnl_usd": -7.99,
-      "won": false,
-      "close_reason": "SL hit",
-      "iso": "2026-11-28T08:00:00+00:00"
-    },
-    {
-      "trade_id": "TAOUSDT_20261127_CJ_001",
-      "coin": "TAO",
-      "direction": "Long",
-      "system": "John",
-      "pnl_usd": -7.46,
-      "won": false,
-      "close_reason": "SL hit",
-      "iso": "2026-11-27T12:00:00+00:00"
-    },
-    {
-      "trade_id": "RENDERUSDT_20261123_CB_001",
-      "coin": "RENDER",
-      "direction": "Short",
-      "system": "Braam",
-      "pnl_usd": -21.2,
-      "won": false,
-      "close_reason": "SL hit",
-      "iso": "2026-11-27T12:00:00+00:00"
-    },
-    {
-      "trade_id": "XRPUSDT_20261124_CB_001",
-      "coin": "XRP",
-      "direction": "Short",
-      "system": "Braam",
-      "pnl_usd": -11.87,
-      "won": false,
-      "close_reason": "SL hit",
-      "iso": "2026-11-27T04:00:00+00:00"
-    },
-    {
-      "trade_id": "THETAUSDT_20261120_CJ_001",
-      "coin": "THETA",
-      "direction": "Short",
-      "system": "John",
-      "pnl_usd": -8.75,
-      "won": false,
-      "close_reason": "SL hit",
-      "iso": "2026-11-27T04:00:00+00:00"
     }
   ],
   "live_positions": {
-    "open_count": 28,
+    "open_count": 24,
     "open_long": 3,
-    "open_short": 25,
-    "pending_count": 17,
-    "capital_open_usd": 3100.0,
-    "capital_pending_usd": 1750.0
+    "open_short": 21,
+    "pending_count": 20,
+    "capital_open_usd": 2600.0,
+    "capital_pending_usd": 2050.0
   },
   "macro": {
     "vix": 21.96,
@@ -9990,15 +10048,15 @@
       21.96
     ],
     "vix_ma14": 24.76,
-    "dxy": 104.39,
+    "dxy": 104.33,
     "dxy_5d": [
       104.32,
       103.81,
       103.67,
       104.01,
-      104.39
+      104.33
     ],
-    "dxy_ma14": 103.84,
+    "dxy_ma14": 103.83,
     "btc_price_last_seen": 59085.04,
     "btc_7d_change_pct": null,
     "btc_30d_change_pct": null,
