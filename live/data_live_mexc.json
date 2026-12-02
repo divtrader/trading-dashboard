@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-01T22:05:32Z",
+  "last_updated_iso": "2026-12-02T00:07:00Z",
   "mexc_account": null,
   "order_levels": {
     "checked": 0,
@@ -15,28 +15,28 @@
       "label": "MEXC AlgoTrading sub-account (live orders)",
       "name": "MEXC_ALGO_KEY",
       "expires": "2026-08-27",
-      "days_left": -96,
+      "days_left": -97,
       "status": "urgent"
     },
     {
       "label": "GitHub PAT (dashboard deploy)",
       "name": "DASHBOARD_PAT",
       "expires": "2126-01-01",
-      "days_left": 36190,
+      "days_left": 36189,
       "status": "ok"
     },
     {
       "label": "Google Drive OAuth (journal sync)",
       "name": "GDRIVE_OAUTH_TOKEN",
       "expires": "2126-01-01",
-      "days_left": 36190,
+      "days_left": 36189,
       "status": "ok"
     },
     {
       "label": "Telegram Bot (trade alerts)",
       "name": "TELEGRAM_TOKEN",
       "expires": "2126-01-01",
-      "days_left": 36190,
+      "days_left": 36189,
       "status": "ok"
     }
   ],
@@ -61,7 +61,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (1448 records)",
+      "value": "OK (1449 records)",
       "status": "ok",
       "action": null
     },
@@ -85,7 +85,7 @@
       "key": "apikey_MEXC_ALGO_KEY",
       "tier": 1,
       "label": "MEXC AlgoTrading sub-account (live orders)",
-      "value": "-96d left (2026-08-27)",
+      "value": "-97d left (2026-08-27)",
       "status": "urgent",
       "action": "Rotate key + update GitHub/Cloudflare secret."
     },
@@ -93,7 +93,7 @@
       "key": "apikey_DASHBOARD_PAT",
       "tier": 1,
       "label": "GitHub PAT (dashboard deploy)",
-      "value": "36190d left (2126-01-01)",
+      "value": "36189d left (2126-01-01)",
       "status": "ok",
       "action": null
     },
@@ -101,7 +101,7 @@
       "key": "apikey_GDRIVE_OAUTH_TOKEN",
       "tier": 1,
       "label": "Google Drive OAuth (journal sync)",
-      "value": "36190d left (2126-01-01)",
+      "value": "36189d left (2126-01-01)",
       "status": "ok",
       "action": null
     },
@@ -109,7 +109,7 @@
       "key": "apikey_TELEGRAM_TOKEN",
       "tier": 1,
       "label": "Telegram Bot (trade alerts)",
-      "value": "36190d left (2126-01-01)",
+      "value": "36189d left (2126-01-01)",
       "status": "ok",
       "action": null
     }
@@ -119,16 +119,16 @@
       "trade_id": "TRXUSDT_20261118_CJ_001",
       "coin": "TRXUSDT",
       "direction": "Short",
-      "entry_price": 0.3233,
-      "sl": 0.32510616,
-      "tp1": 0.2675297,
-      "tp2": 0.22818768,
+      "entry_price": 0.32095107,
+      "sl": 0.32337857,
+      "tp1": 0.26619401,
+      "tp2": 0.21904286,
       "capital_usd": 203.2,
       "leverage": 3,
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.2899,
+      "price_at_run": 0.2886,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-11-18",
@@ -147,7 +147,7 @@
       "live_tp1_pnl_usd": null,
       "rehearsal": true,
       "rehearsal_size_usd": 203.2,
-      "rehearsal_vol": 188
+      "rehearsal_vol": 189
     },
     {
       "trade_id": "ETHUSDT_20261118_CJ_001",
@@ -162,7 +162,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 1679.81,
+      "price_at_run": 1664.26,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-11-18",
@@ -196,7 +196,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 570.06,
+      "price_at_run": 566.56,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-11-23",
@@ -230,7 +230,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.0806,
+      "price_at_run": 0.0804,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-11-24",
@@ -298,7 +298,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 184.3,
+      "price_at_run": 181.8,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-11-24",
@@ -332,7 +332,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "OPEN",
-      "price_at_run": 0.6778,
+      "price_at_run": 0.6678,
       "date_activated": "2026-11-27",
       "time_activated_utc": "04:00",
       "date_opened": "2026-11-25",
@@ -366,7 +366,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 9.05,
+      "price_at_run": 8.884,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-11-27",
@@ -386,9 +386,57 @@
       "rehearsal": true,
       "rehearsal_size_usd": 200.48,
       "rehearsal_vol": 581
+    },
+    {
+      "trade_id": "XLMUSDT_20261202_CB_001",
+      "coin": "XLMUSDT",
+      "direction": "Short",
+      "entry_price": 0.12443626,
+      "sl": 0.12810181,
+      "tp1": 0.11724446,
+      "tp2": 0.1000557,
+      "capital_usd": 201.53,
+      "leverage": 3,
+      "trading_system": "Braam",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": 0.1236,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-02",
+      "time_opened_utc": "00:02",
+      "conviction": "MEDIUM",
+      "tp1_hit": false,
+      "sl_moved_to_be": false,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": false,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": true,
+      "rehearsal_size_usd": 201.53,
+      "rehearsal_vol": 485
     }
   ],
-  "recent_signals": [],
+  "recent_signals": [
+    {
+      "trade_id": "XLMUSDT_20261202_CB_001",
+      "coin": "XLMUSDT",
+      "direction": "Short",
+      "trading_system": "Braam",
+      "entry_price": 0.12443626,
+      "tp1": 0.11724446,
+      "sl": 0.12810181,
+      "conviction": "MEDIUM",
+      "track_only": false,
+      "iso": "2026-12-02T00:02:00Z",
+      "rehearsal": true
+    }
+  ],
   "recent_opens": [
     {
       "trade_id": "SOLUSDT_20261130_CB_001",
@@ -4242,8 +4290,8 @@
         "closed_count": 2
       }
     },
-    "live_trade_count_total": 572,
+    "live_trade_count_total": 573,
     "live_real_count": 508,
-    "live_rehearsal_count": 64
+    "live_rehearsal_count": 65
   }
 }
