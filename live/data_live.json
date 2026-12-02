@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-02T07:25:52Z",
+  "last_updated_iso": "2026-12-02T08:04:28Z",
   "freshness": {
-    "engine_run_iso": "2026-12-02T07:24:48Z",
+    "engine_run_iso": "2026-12-02T08:03:47Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-02T06:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-02T07:25:52Z",
+    "published_iso": "2026-12-02T08:04:28Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,10 +18,10 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 105.7744,
-    "equity": 4048.9497,
-    "available": 3067.4191,
-    "position_margin": 538.4468
+    "unrealized_pnl": 45.6852,
+    "equity": 3989.1716,
+    "available": 3007.6406,
+    "position_margin": 598.962
   },
   "account_source": "live",
   "order_levels": {
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "64s ago",
+      "value": "41s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "79 min old",
+      "value": "118 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (54 records, 7 resting, 11 open, 22 closed)",
+      "value": "OK (54 records, 6 resting, 12 open, 22 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,048.95",
+      "value": "$3,989.17",
       "status": "ok",
       "action": null
     },
@@ -85,7 +85,7 @@
       "key": "orphan_orders",
       "tier": 1,
       "label": "Order reconciliation",
-      "value": "in sync (7 resting = journal)",
+      "value": "in sync (6 resting = journal)",
       "status": "ok",
       "action": null
     },
@@ -93,7 +93,7 @@
       "key": "position_protection",
       "tier": 1,
       "label": "Position protection",
-      "value": "all protected (10 open)",
+      "value": "all protected (11 open)",
       "status": "ok",
       "action": null
     },
@@ -633,31 +633,31 @@
       "sl": 0.12810181,
       "tp1": 0.11724446,
       "tp2": 0.1000557,
-      "capital_usd": 201.75,
+      "capital_usd": 201.72,
       "leverage": 3,
       "trading_system": "Braam",
       "track_only": false,
-      "status": "PENDING",
+      "status": "OPEN",
       "price_at_run": null,
-      "date_activated": null,
-      "time_activated_utc": null,
+      "date_activated": "2026-12-02",
+      "time_activated_utc": "08:02",
       "date_opened": "2026-12-02",
       "time_opened_utc": "00:02",
       "conviction": "MEDIUM",
-      "tp1_hit": null,
+      "tp1_hit": false,
       "sl_moved_to_be": null,
       "pnl_tp1_realized_usd": null,
       "tp2_hit": null,
       "pnl_tp1_estimated": null,
-      "live_executed": null,
-      "live_entry_fill": null,
+      "live_executed": true,
+      "live_entry_fill": 0.12444,
       "live_exit_fill": null,
-      "live_entry_slippage_pct": null,
-      "live_fees_usd": null,
+      "live_entry_slippage_pct": -0.0,
+      "live_fees_usd": 0.0,
       "live_funding_usd": null,
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
-      "live_filled_ts": null
+      "live_filled_ts": "2026-12-02T08:02:56.064000+00:00"
     },
     {
       "trade_id": "ONDOUSDT_20261202_CB_001",
@@ -745,6 +745,19 @@
     }
   ],
   "recent_opens": [
+    {
+      "trade_id": "XLMUSDT_20261202_CB_001",
+      "coin": "XLMUSDT",
+      "direction": "Short",
+      "trading_system": "Braam",
+      "entry_price": 0.12443626,
+      "live_entry_fill": 0.12444,
+      "tp1_hit": false,
+      "iso": "2026-12-02T08:02:56Z",
+      "_iso_ms": 1796198576000,
+      "rehearsal": false,
+      "venue": "kraken"
+    },
     {
       "trade_id": "ONDOUSDT_20261202_CB_001",
       "coin": "ONDOUSDT",
@@ -5415,7 +5428,7 @@
       "reason": "The engine runs one trade per coin on Kraken and SUI already has one (SUIUSDT_20261124_CB_001 is open).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-11-25T00:07:14Z",
-      "last_seen_iso": "2026-12-02T07:24:48Z"
+      "last_seen_iso": "2026-12-02T08:03:47Z"
     },
     {
       "trade_id": "TAOUSDT_20261124_CB_001",
@@ -5427,7 +5440,7 @@
       "reason": "The engine runs one trade per coin on Kraken and TAO already has one (TAOUSDT_20261124_CJ_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-11-24T20:07:17Z",
-      "last_seen_iso": "2026-12-02T07:24:48Z"
+      "last_seen_iso": "2026-12-02T08:03:47Z"
     },
     {
       "trade_id": "AVAXUSDT_20261123_CJ_002",
@@ -5567,11 +5580,11 @@
   "stats": {
     "realized_pnl_usd": -782.65,
     "realized_pnl_pct": -1.33,
-    "peak_capital_usd": 2069.84,
-    "peak_concurrent": 11,
-    "peak_date": "2026-11-30",
-    "deployed_trades": 400,
-    "return_on_peak_pct": -37.81,
+    "peak_capital_usd": 2256.6,
+    "peak_concurrent": 12,
+    "peak_date": "2026-12-02",
+    "deployed_trades": 401,
+    "return_on_peak_pct": -34.68,
     "win_rate_pct": 36.5,
     "closed_count": 389,
     "per_system": {
@@ -5629,11 +5642,11 @@
       "kraken": {
         "realized_pnl_usd": -201.12,
         "realized_pnl_pct": -4.63,
-        "peak_capital_usd": 2069.84,
-        "peak_concurrent": 11,
-        "peak_date": "2026-11-30",
-        "deployed_trades": 33,
-        "return_on_peak_pct": -9.72,
+        "peak_capital_usd": 2256.6,
+        "peak_concurrent": 12,
+        "peak_date": "2026-12-02",
+        "deployed_trades": 34,
+        "return_on_peak_pct": -8.91,
         "win_rate_pct": 27.3,
         "closed_count": 22,
         "per_system": {
@@ -5679,8 +5692,21 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-02T07:25:52Z",
+    "updated_iso": "2026-12-02T08:04:28Z",
     "trades": [
+      {
+        "trade_id": "XLMUSDT_20261202_CB_001",
+        "coin": "XLMUSDT",
+        "direction": "Short",
+        "trading_system": "Braam",
+        "kraken": {
+          "status": "OPEN",
+          "ret_pct": null,
+          "pnl_usd": null,
+          "margin_usd": 201.7172
+        },
+        "mexc": null
+      },
       {
         "trade_id": "ONDOUSDT_20261202_CB_001",
         "coin": "ONDOUSDT",
@@ -5704,19 +5730,6 @@
           "ret_pct": null,
           "pnl_usd": null,
           "margin_usd": 201.3474
-        },
-        "mexc": null
-      },
-      {
-        "trade_id": "XLMUSDT_20261202_CB_001",
-        "coin": "XLMUSDT",
-        "direction": "Short",
-        "trading_system": "Braam",
-        "kraken": {
-          "status": "RESTING",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 201.75
         },
         "mexc": null
       },
