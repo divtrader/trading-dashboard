@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:18:23Z",
+  "updated": "2026-12-03T22:07:40Z",
   "venue": "mexc+kraken",
   "positions": {
     "1414291495": {
@@ -7770,29 +7770,30 @@
       "leverage": 3,
       "entry_price": 44.95,
       "entry_size": 13.6,
-      "exit_size": 6.8,
+      "exit_size": 13.6,
       "opened_at": "2026-11-27T23:43:12Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-03T21:24:28Z",
+      "close_price": 40.665,
       "margin_usd": 203.773333,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": 32.776,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.2587,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "tp1_trail",
+      "close_fills": 2,
+      "pnl_gross_usd": 58.276,
+      "pnl_usd": 57.76,
+      "tag": "WIN",
+      "fees_usd": 0.3988,
+      "funding_usd": -0.1172,
       "fill_ids": [
         "b252865e-ac18-480a-89a5-4738d3760f59",
         "118a6270-95b3-4d46-ad90-f5055df82591",
-        "2cb909ce-0796-4f1d-9ab7-0d9a366d223f"
+        "2cb909ce-0796-4f1d-9ab7-0d9a366d223f",
+        "19fa3fac-ae90-444f-9784-7ec2e9e65926"
       ],
       "unrealized_pnl": 32.03080116507202,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
+      "pnl_basis": "net",
       "venue": "kraken"
     },
     "RENDERUSDT_20261127_CJ_001": {
@@ -8307,6 +8308,68 @@
         "usd"
       ],
       "pnl_basis": "net",
+      "venue": "kraken"
+    },
+    "ETHUSDT_20261203_CB_001": {
+      "position_id": "ETHUSDT_20261203_CB_001",
+      "braam_trade_id": "ETHUSDT_20261203_CB_001",
+      "coin": "ETHUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 1648.7,
+      "entry_size": 0.398,
+      "exit_size": 0,
+      "opened_at": "2026-12-03T21:23:10Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 218.727533,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.1312,
+      "funding_usd": null,
+      "fill_ids": [
+        "eb1d2996-e275-4940-8fa8-9a4df91fbfeb",
+        "5ba8ecef-8f9e-44fe-a6c9-14bb582a92ee"
+      ],
+      "unrealized_pnl": 5.644584009983247,
+      "fee_asset": [
+        "usd"
+      ],
+      "venue": "kraken"
+    },
+    "ONDOUSDT_20261203_CB_001": {
+      "position_id": "ONDOUSDT_20261203_CB_001",
+      "braam_trade_id": "ONDOUSDT_20261203_CB_001",
+      "coin": "ONDOUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 0.2749,
+      "entry_size": 2372.0,
+      "exit_size": 0,
+      "opened_at": "2026-12-03T21:24:27Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 217.354267,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.1304,
+      "funding_usd": null,
+      "fill_ids": [
+        "b89c0d97-3bdd-4dc5-b06e-83f57bdbb7b6",
+        "2a0131ee-86b3-4432-900d-94fea85cd8d4"
+      ],
+      "unrealized_pnl": 11.935572916239948,
+      "fee_asset": [
+        "usd"
+      ],
       "venue": "kraken"
     }
   },
