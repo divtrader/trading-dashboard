@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-03T12:06:47Z",
+  "last_updated_iso": "2026-12-03T14:06:54Z",
   "mexc_account": null,
   "order_levels": {
     "checked": 0,
@@ -116,40 +116,6 @@
   ],
   "active_trades": [
     {
-      "trade_id": "ETHUSDT_20261118_CJ_001",
-      "coin": "ETHUSDT",
-      "direction": "Short",
-      "entry_price": 1833.375,
-      "sl": 1873.05285677,
-      "tp1": 1238.54509257,
-      "tp2": 814.22428647,
-      "capital_usd": 204.07,
-      "leverage": 3,
-      "trading_system": "John",
-      "track_only": false,
-      "status": "PENDING",
-      "price_at_run": 1520.11,
-      "date_activated": null,
-      "time_activated_utc": null,
-      "date_opened": "2026-11-18",
-      "time_opened_utc": "12:03",
-      "conviction": "MEDIUM",
-      "tp1_hit": false,
-      "sl_moved_to_be": null,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": false,
-      "live_executed": null,
-      "live_entry_fill": null,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": null,
-      "live_fees_usd": null,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
-      "rehearsal": true,
-      "rehearsal_size_usd": 204.07,
-      "rehearsal_vol": 33
-    },
-    {
       "trade_id": "BNBUSDT_20261123_CJ_001",
       "coin": "BNBUSDT",
       "direction": "Short",
@@ -162,7 +128,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 509.97,
+      "price_at_run": 514.13,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-11-23",
@@ -196,7 +162,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 167.7,
+      "price_at_run": 172.8,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-11-24",
@@ -230,7 +196,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "OPEN",
-      "price_at_run": 0.6081,
+      "price_at_run": 0.6239,
       "date_activated": "2026-11-27",
       "time_activated_utc": "04:00",
       "date_opened": "2026-11-25",
@@ -264,7 +230,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 8.334,
+      "price_at_run": 8.524,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-11-27",
@@ -4090,7 +4056,15 @@
       "rehearsal": false
     }
   ],
-  "recent_cancels": [],
+  "recent_cancels": [
+    {
+      "coin": "ETHUSDT",
+      "direction": "Short",
+      "trading_system": "John",
+      "close_reason": "Entry window expired: unfilled 15.1d \u2265 90\u00d74H (360h) \u2014 mirrors backtest ENTRY_WIN",
+      "iso": "2026-12-03T14:02:00Z"
+    }
+  ],
   "tp1_hits_open": [],
   "stats": {
     "realized_pnl_usd": -581.53,
