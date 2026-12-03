@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-03T15:31:41Z",
+  "last_updated_iso": "2026-12-03T16:08:02Z",
   "freshness": {
-    "engine_run_iso": "2026-12-03T15:29:44Z",
+    "engine_run_iso": "2026-12-03T16:07:18Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2026-12-03T15:29:00Z",
+    "feed_generated_iso": "2026-12-03T16:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-03T15:31:41Z",
+    "published_iso": "2026-12-03T16:08:02Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,15 +18,15 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 35.0941,
-    "equity": 4374.6777,
-    "available": 3444.05,
-    "position_margin": 61.1788
+    "unrealized_pnl": 28.2701,
+    "equity": 4367.5409,
+    "available": 3408.3638,
+    "position_margin": 30.566
   },
   "account_source": "live",
   "order_levels": {
-    "checked": 18,
-    "in_sync": 18,
+    "checked": 17,
+    "in_sync": 17,
     "drifted": [],
     "reconciling": [],
     "detail": []
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "1 min ago",
+      "value": "44s ago",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (69 records, 16 resting, 2 open, 34 closed)",
+      "value": "OK (72 records, 16 resting, 1 open, 35 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,374.68",
+      "value": "$4,367.54",
       "status": "ok",
       "action": null
     },
@@ -93,7 +93,7 @@
       "key": "position_protection",
       "tier": 1,
       "label": "Position protection",
-      "value": "all protected (2 open)",
+      "value": "all protected (1 open)",
       "status": "ok",
       "action": null
     },
@@ -101,7 +101,7 @@
       "key": "fee_tier",
       "tier": 1,
       "label": "Fee tier",
-      "value": "measured 0.035% per side",
+      "value": "measured 0.024% per side",
       "status": "ok",
       "action": null
     },
@@ -153,10 +153,10 @@
       "trade_id": "BNBUSDT_20261123_CJ_001",
       "coin": "BNBUSDT",
       "direction": "Short",
-      "entry_price": 581.44,
-      "sl": 592.36234298,
-      "tp1": 428.80567826,
-      "tp2": 345.18531405,
+      "entry_price": 601.97634435,
+      "sl": 614.00280569,
+      "tp1": 447.11689026,
+      "tp2": 352.48438863,
       "capital_usd": 199.22,
       "leverage": 3,
       "trading_system": "John",
@@ -182,40 +182,6 @@
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
       "live_filled_ts": null
-    },
-    {
-      "trade_id": "APTUSDT_20261124_CB_001",
-      "coin": "APTUSDT",
-      "direction": "Short",
-      "entry_price": 0.38564759,
-      "sl": 0.40663115,
-      "tp1": 0.3501,
-      "tp2": 0.3369,
-      "capital_usd": 204.1,
-      "leverage": 3,
-      "trading_system": "Braam",
-      "track_only": false,
-      "status": "OPEN",
-      "price_at_run": null,
-      "date_activated": "2026-11-24",
-      "time_activated_utc": "01:23",
-      "date_opened": "2026-11-24",
-      "time_opened_utc": "00:03",
-      "conviction": "HIGH",
-      "tp1_hit": true,
-      "sl_moved_to_be": true,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": true,
-      "live_entry_fill": 0.3856,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": -0.0,
-      "live_fees_usd": 0.0,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": 28.1076,
-      "rehearsal": false,
-      "live_filled_ts": "2026-11-24T01:23:46.095000+00:00"
     },
     {
       "trade_id": "TAOUSDT_20261124_CJ_001",
@@ -354,40 +320,6 @@
       "live_filled_ts": null
     },
     {
-      "trade_id": "ADAUSDT_20261203_CJ_002",
-      "coin": "ADAUSDT",
-      "direction": "Long",
-      "entry_price": 0.1368383,
-      "sl": 0.1330392,
-      "tp1": 0.1472114,
-      "tp2": 0.15842159,
-      "capital_usd": 218.83,
-      "leverage": 3,
-      "trading_system": "John",
-      "track_only": false,
-      "status": "PENDING",
-      "price_at_run": null,
-      "date_activated": null,
-      "time_activated_utc": null,
-      "date_opened": "2026-12-03",
-      "time_opened_utc": "15:25",
-      "conviction": "MEDIUM",
-      "tp1_hit": null,
-      "sl_moved_to_be": null,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": null,
-      "live_entry_fill": null,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": null,
-      "live_fees_usd": null,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
-      "rehearsal": false,
-      "live_filled_ts": null
-    },
-    {
       "trade_id": "ALGOUSDT_20261203_CJ_001",
       "coin": "ALGOUSDT",
       "direction": "Long",
@@ -395,40 +327,6 @@
       "sl": 0.09926224,
       "tp1": 0.11179286,
       "tp2": 0.11737551,
-      "capital_usd": 218.83,
-      "leverage": 3,
-      "trading_system": "John",
-      "track_only": false,
-      "status": "PENDING",
-      "price_at_run": null,
-      "date_activated": null,
-      "time_activated_utc": null,
-      "date_opened": "2026-12-03",
-      "time_opened_utc": "15:25",
-      "conviction": "MEDIUM",
-      "tp1_hit": null,
-      "sl_moved_to_be": null,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": null,
-      "live_entry_fill": null,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": null,
-      "live_fees_usd": null,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
-      "rehearsal": false,
-      "live_filled_ts": null
-    },
-    {
-      "trade_id": "APTUSDT_20261203_CJ_001",
-      "coin": "APTUSDT",
-      "direction": "Long",
-      "entry_price": 0.36169192,
-      "sl": 0.35099643,
-      "tp1": 0.45167745,
-      "tp2": 0.49984426,
       "capital_usd": 218.83,
       "leverage": 3,
       "trading_system": "John",
@@ -592,40 +490,6 @@
       "live_filled_ts": null
     },
     {
-      "trade_id": "RENDERUSDT_20261203_CJ_001",
-      "coin": "RENDERUSDT",
-      "direction": "Long",
-      "entry_price": 1.20897879,
-      "sl": 1.17674853,
-      "tp1": 1.32202,
-      "tp2": 1.39650293,
-      "capital_usd": 218.83,
-      "leverage": 3,
-      "trading_system": "John",
-      "track_only": false,
-      "status": "PENDING",
-      "price_at_run": null,
-      "date_activated": null,
-      "time_activated_utc": null,
-      "date_opened": "2026-12-03",
-      "time_opened_utc": "15:25",
-      "conviction": "MEDIUM",
-      "tp1_hit": null,
-      "sl_moved_to_be": null,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": null,
-      "live_entry_fill": null,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": null,
-      "live_fees_usd": null,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
-      "rehearsal": false,
-      "live_filled_ts": null
-    },
-    {
       "trade_id": "SUIUSDT_20261203_CJ_001",
       "coin": "SUIUSDT",
       "direction": "Long",
@@ -726,6 +590,108 @@
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
       "live_filled_ts": null
+    },
+    {
+      "trade_id": "AVAXUSDT_20261203_CB_001",
+      "coin": "AVAXUSDT",
+      "direction": "Short",
+      "entry_price": 6.40935031,
+      "sl": 6.68005652,
+      "tp1": 5.96451372,
+      "tp2": 4.96460599,
+      "capital_usd": 218.37,
+      "leverage": 3,
+      "trading_system": "Braam",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": null,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-03",
+      "time_opened_utc": "16:02",
+      "conviction": "HIGH",
+      "tp1_hit": null,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": null,
+      "pnl_tp1_estimated": null,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": false,
+      "live_filled_ts": null
+    },
+    {
+      "trade_id": "SOLUSDT_20261203_CB_001",
+      "coin": "SOLUSDT",
+      "direction": "Short",
+      "entry_price": 70.65106382,
+      "sl": 73.80278719,
+      "tp1": 65.65897449,
+      "tp2": 53.40978739,
+      "capital_usd": 218.37,
+      "leverage": 3,
+      "trading_system": "Braam",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": null,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-03",
+      "time_opened_utc": "16:02",
+      "conviction": "HIGH",
+      "tp1_hit": null,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": null,
+      "pnl_tp1_estimated": null,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": false,
+      "live_filled_ts": null
+    },
+    {
+      "trade_id": "XRPUSDT_20261203_CB_001",
+      "coin": "XRPUSDT",
+      "direction": "Short",
+      "entry_price": 0.92746106,
+      "sl": 0.95764088,
+      "tp1": 0.84409399,
+      "tp2": 0.71154387,
+      "capital_usd": 218.37,
+      "leverage": 3,
+      "trading_system": "Braam",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": null,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-03",
+      "time_opened_utc": "16:02",
+      "conviction": "HIGH",
+      "tp1_hit": null,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": null,
+      "pnl_tp1_estimated": null,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": false,
+      "live_filled_ts": null
     }
   ],
   "dry_run_plans": [],
@@ -741,19 +707,6 @@
       "conviction": "MEDIUM",
       "track_only": false,
       "iso": "2026-12-03T12:02:00Z",
-      "rehearsal": true
-    },
-    {
-      "trade_id": "ADAUSDT_20261203_CJ_002",
-      "coin": "ADAUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "entry_price": 0.1368383,
-      "tp1": 0.1472114,
-      "sl": 0.1330392,
-      "conviction": "MEDIUM",
-      "track_only": false,
-      "iso": "2026-12-03T15:25:00Z",
       "rehearsal": true
     },
     {
@@ -835,32 +788,6 @@
       "rehearsal": true
     },
     {
-      "trade_id": "RENDERUSDT_20261203_CJ_001",
-      "coin": "RENDERUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "entry_price": 1.20897879,
-      "tp1": 1.32202,
-      "sl": 1.17674853,
-      "conviction": "MEDIUM",
-      "track_only": false,
-      "iso": "2026-12-03T15:25:00Z",
-      "rehearsal": true
-    },
-    {
-      "trade_id": "APTUSDT_20261203_CJ_001",
-      "coin": "APTUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "entry_price": 0.36169192,
-      "tp1": 0.45167745,
-      "sl": 0.35099643,
-      "conviction": "MEDIUM",
-      "track_only": false,
-      "iso": "2026-12-03T15:25:00Z",
-      "rehearsal": true
-    },
-    {
       "trade_id": "ETHUSDT_20261203_CB_001",
       "coin": "ETHUSDT",
       "direction": "Short",
@@ -884,6 +811,45 @@
       "conviction": "HIGH",
       "track_only": false,
       "iso": "2026-12-03T15:25:00Z",
+      "rehearsal": true
+    },
+    {
+      "trade_id": "SOLUSDT_20261203_CB_001",
+      "coin": "SOLUSDT",
+      "direction": "Short",
+      "trading_system": "Braam",
+      "entry_price": 70.65106382,
+      "tp1": 65.65897449,
+      "sl": 73.80278719,
+      "conviction": "HIGH",
+      "track_only": false,
+      "iso": "2026-12-03T16:02:00Z",
+      "rehearsal": true
+    },
+    {
+      "trade_id": "XRPUSDT_20261203_CB_001",
+      "coin": "XRPUSDT",
+      "direction": "Short",
+      "trading_system": "Braam",
+      "entry_price": 0.92746106,
+      "tp1": 0.84409399,
+      "sl": 0.95764088,
+      "conviction": "HIGH",
+      "track_only": false,
+      "iso": "2026-12-03T16:02:00Z",
+      "rehearsal": true
+    },
+    {
+      "trade_id": "AVAXUSDT_20261203_CB_001",
+      "coin": "AVAXUSDT",
+      "direction": "Short",
+      "trading_system": "Braam",
+      "entry_price": 6.40935031,
+      "tp1": 5.96451372,
+      "sl": 6.68005652,
+      "conviction": "HIGH",
+      "track_only": false,
+      "iso": "2026-12-03T16:02:00Z",
       "rehearsal": true
     }
   ],
@@ -955,6 +921,30 @@
     }
   ],
   "recent_closes": [
+    {
+      "trade_id": "APTUSDT_20261124_CB_001",
+      "coin": "APTUSDT",
+      "direction": "Short",
+      "status": "STOPPED_AFTER_TP1",
+      "pnl_usd": 26.26,
+      "close_reason": "tp1_stopped",
+      "date_closed": "2026-12-03",
+      "time_closed_utc": "15:58",
+      "trading_system": "Braam",
+      "live_entry_fill": 0.3856,
+      "live_exit_fill": 0.3868228114,
+      "live_entry_slippage_pct": -0.0,
+      "live_fees_usd": 0.415,
+      "live_funding_usd": -0.4663,
+      "pnl_estimated": null,
+      "won": true,
+      "close_iso": "2026-12-03T15:58:54Z",
+      "rehearsal": false,
+      "close_cause": null,
+      "margin_usd": 204.0981,
+      "leverage": 3,
+      "venue": "kraken"
+    },
     {
       "trade_id": "XLMUSDT_20261202_CB_001",
       "coin": "XLMUSDT",
@@ -5774,6 +5764,54 @@
   ],
   "recent_cancels": [
     {
+      "coin": "ADAUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "close_reason": "the feed cancelled it (CANCELLED: BTC entered full BEAR regime and ADAUSDT has 8",
+      "iso": "2026-12-03T16:07:18Z",
+      "venue": "kraken"
+    },
+    {
+      "coin": "APTUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "close_reason": "the feed cancelled it (CANCELLED: BTC entered full BEAR regime and APTUSDT has 8",
+      "iso": "2026-12-03T16:07:18Z",
+      "venue": "kraken"
+    },
+    {
+      "coin": "RENDERUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "close_reason": "the feed cancelled it (CANCELLED: Signal direction flipped to Short (5/8 signals",
+      "iso": "2026-12-03T16:07:18Z",
+      "venue": "kraken"
+    },
+    {
+      "coin": "ADAUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "close_reason": "BTC entered full BEAR regime and ADAUSDT has 85% BTC correlation \u2014 active Long n",
+      "iso": "2026-12-03T16:02:00Z",
+      "venue": "mexc"
+    },
+    {
+      "coin": "RENDERUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "close_reason": "Signal direction flipped to Short (5/8 signals) \u2014 original setup no longer valid",
+      "iso": "2026-12-03T16:02:00Z",
+      "venue": "mexc"
+    },
+    {
+      "coin": "APTUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "close_reason": "BTC entered full BEAR regime and APTUSDT has 82% BTC correlation \u2014 active Long n",
+      "iso": "2026-12-03T16:02:00Z",
+      "venue": "mexc"
+    },
+    {
       "coin": "ETHUSDT",
       "direction": "Short",
       "trading_system": "John",
@@ -5978,29 +6016,23 @@
       "direction": "Short",
       "trading_system": "Braam",
       "entry_price": 44.95061478
-    },
-    {
-      "coin": "APTUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 0.38564759
     }
   ],
   "stats": {
-    "realized_pnl_usd": -377.37,
-    "realized_pnl_pct": -0.62,
+    "realized_pnl_usd": -351.11,
+    "realized_pnl_pct": -0.57,
     "peak_capital_usd": 2458.61,
     "peak_concurrent": 13,
     "peak_date": "2026-12-02",
     "deployed_trades": 403,
-    "return_on_peak_pct": -15.35,
-    "win_rate_pct": 38.2,
-    "closed_count": 401,
+    "return_on_peak_pct": -14.28,
+    "win_rate_pct": 38.3,
+    "closed_count": 402,
     "per_system": {
       "Braam": {
-        "realized_pnl_usd": 113.4,
-        "win_rate_pct": 43.8,
-        "closed_count": 183
+        "realized_pnl_usd": 139.65,
+        "win_rate_pct": 44.1,
+        "closed_count": 184
       },
       "John": {
         "realized_pnl_usd": -345.69,
@@ -6013,9 +6045,9 @@
         "closed_count": 2
       }
     },
-    "live_trade_count_total": 636,
+    "live_trade_count_total": 639,
     "live_real_count": 560,
-    "live_rehearsal_count": 76,
+    "live_rehearsal_count": 79,
     "by_venue": {
       "mexc": {
         "realized_pnl_usd": -581.53,
@@ -6044,25 +6076,25 @@
             "closed_count": 2
           }
         },
-        "live_trade_count_total": 584,
+        "live_trade_count_total": 587,
         "live_real_count": 508,
-        "live_rehearsal_count": 76
+        "live_rehearsal_count": 79
       },
       "kraken": {
-        "realized_pnl_usd": 204.16,
-        "realized_pnl_pct": 3.1,
+        "realized_pnl_usd": 230.42,
+        "realized_pnl_pct": 3.39,
         "peak_capital_usd": 2458.61,
         "peak_concurrent": 13,
         "peak_date": "2026-12-02",
         "deployed_trades": 36,
-        "return_on_peak_pct": 8.3,
-        "win_rate_pct": 50.0,
-        "closed_count": 34,
+        "return_on_peak_pct": 9.37,
+        "win_rate_pct": 51.4,
+        "closed_count": 35,
         "per_system": {
           "Braam": {
-            "realized_pnl_usd": 247.03,
-            "win_rate_pct": 61.9,
-            "closed_count": 21
+            "realized_pnl_usd": 273.28,
+            "win_rate_pct": 63.6,
+            "closed_count": 22
           },
           "John": {
             "realized_pnl_usd": -42.86,
@@ -6079,30 +6111,82 @@
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-03T15:29Z",
-    "checked": 18,
-    "in_parity": 18,
+    "feed_generated_utc": "2026-12-03T16:06Z",
+    "checked": 17,
+    "in_parity": 17,
     "drifting": []
   },
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-03T15:29Z",
-    "checked": 18,
-    "in_parity": 18,
+    "feed_generated_utc": "2026-12-03T16:06Z",
+    "checked": 17,
+    "in_parity": 17,
     "drifting": []
   },
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-03T15:29Z",
-    "checked": 18,
-    "in_parity": 18,
+    "feed_generated_utc": "2026-12-03T16:06Z",
+    "checked": 17,
+    "in_parity": 17,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-03T15:31:41Z",
+    "updated_iso": "2026-12-03T16:08:02Z",
     "trades": [
+      {
+        "trade_id": "XRPUSDT_20261203_CB_001",
+        "coin": "XRPUSDT",
+        "direction": "Short",
+        "trading_system": "Braam",
+        "kraken": {
+          "status": "RESTING",
+          "ret_pct": null,
+          "pnl_usd": null,
+          "margin_usd": 218.37
+        },
+        "mexc": null
+      },
+      {
+        "trade_id": "SOLUSDT_20261203_CB_001",
+        "coin": "SOLUSDT",
+        "direction": "Short",
+        "trading_system": "Braam",
+        "kraken": {
+          "status": "RESTING",
+          "ret_pct": null,
+          "pnl_usd": null,
+          "margin_usd": 218.37
+        },
+        "mexc": null
+      },
+      {
+        "trade_id": "AVAXUSDT_20261203_CB_001",
+        "coin": "AVAXUSDT",
+        "direction": "Short",
+        "trading_system": "Braam",
+        "kraken": {
+          "status": "RESTING",
+          "ret_pct": null,
+          "pnl_usd": null,
+          "margin_usd": 218.37
+        },
+        "mexc": null
+      },
+      {
+        "trade_id": "APTUSDT_20261124_CB_001",
+        "coin": "APTUSDT",
+        "direction": "Short",
+        "trading_system": "Braam",
+        "kraken": {
+          "status": "CLOSED",
+          "ret_pct": 12.864,
+          "pnl_usd": 26.2555,
+          "margin_usd": 204.0981
+        },
+        "mexc": null
+      },
       {
         "trade_id": "XLMUSDT_20261203_CB_001",
         "coin": "XLMUSDT",
@@ -6148,7 +6232,7 @@
         "direction": "Long",
         "trading_system": "John",
         "kraken": {
-          "status": "RESTING",
+          "status": "CANCELLED",
           "ret_pct": null,
           "pnl_usd": null,
           "margin_usd": 218.83
@@ -6213,7 +6297,7 @@
         "direction": "Long",
         "trading_system": "John",
         "kraken": {
-          "status": "RESTING",
+          "status": "CANCELLED",
           "ret_pct": null,
           "pnl_usd": null,
           "margin_usd": 218.83
@@ -6239,7 +6323,7 @@
         "direction": "Long",
         "trading_system": "John",
         "kraken": {
-          "status": "RESTING",
+          "status": "CANCELLED",
           "ret_pct": null,
           "pnl_usd": null,
           "margin_usd": 218.83
@@ -6702,19 +6786,6 @@
         "mexc": null
       },
       {
-        "trade_id": "APTUSDT_20261124_CB_001",
-        "coin": "APTUSDT",
-        "direction": "Short",
-        "trading_system": "Braam",
-        "kraken": {
-          "status": "OPEN",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 204.0981
-        },
-        "mexc": null
-      },
-      {
         "trade_id": "BNBUSDT_20261123_CJ_001",
         "coin": "BNBUSDT",
         "direction": "Short",
@@ -7013,5 +7084,5 @@
     "mexc",
     "kraken"
   ],
-  "mexc_history_last_updated_iso": "2026-12-03T15:29:18Z"
+  "mexc_history_last_updated_iso": "2026-12-03T16:06:52Z"
 }
