@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-03T11:07:24Z",
+  "last_updated_iso": "2026-12-03T12:06:47Z",
   "mexc_account": null,
   "order_levels": {
     "checked": 0,
@@ -61,7 +61,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (1463 records)",
+      "value": "OK (1466 records)",
       "status": "ok",
       "action": null
     },
@@ -119,16 +119,16 @@
       "trade_id": "ETHUSDT_20261118_CJ_001",
       "coin": "ETHUSDT",
       "direction": "Short",
-      "entry_price": 1865.60092826,
-      "sl": 1908.12548822,
-      "tp1": 1555.34828767,
-      "tp2": 1507.00902356,
+      "entry_price": 1833.375,
+      "sl": 1873.05285677,
+      "tp1": 1238.54509257,
+      "tp2": 814.22428647,
       "capital_usd": 204.07,
       "leverage": 3,
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 1538.01,
+      "price_at_run": 1520.11,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-11-18",
@@ -147,22 +147,22 @@
       "live_tp1_pnl_usd": null,
       "rehearsal": true,
       "rehearsal_size_usd": 204.07,
-      "rehearsal_vol": 32
+      "rehearsal_vol": 33
     },
     {
       "trade_id": "BNBUSDT_20261123_CJ_001",
       "coin": "BNBUSDT",
       "direction": "Short",
-      "entry_price": 601.95488539,
-      "sl": 611.47202397,
-      "tp1": 453.97781026,
-      "tp2": 385.32595205,
+      "entry_price": 581.44,
+      "sl": 592.36234298,
+      "tp1": 428.80567826,
+      "tp2": 345.18531405,
       "capital_usd": 141.49,
       "leverage": 3,
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 519.59,
+      "price_at_run": 509.97,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-11-23",
@@ -181,7 +181,7 @@
       "live_tp1_pnl_usd": null,
       "rehearsal": true,
       "rehearsal_size_usd": 141.49,
-      "rehearsal_vol": 70
+      "rehearsal_vol": 73
     },
     {
       "trade_id": "TAOUSDT_20261124_CJ_001",
@@ -196,7 +196,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 167.8,
+      "price_at_run": 167.7,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-11-24",
@@ -230,7 +230,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "OPEN",
-      "price_at_run": 0.6198,
+      "price_at_run": 0.6081,
       "date_activated": "2026-11-27",
       "time_activated_utc": "04:00",
       "date_opened": "2026-11-25",
@@ -264,7 +264,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 8.364,
+      "price_at_run": 8.334,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-11-27",
@@ -4090,15 +4090,7 @@
       "rehearsal": false
     }
   ],
-  "recent_cancels": [
-    {
-      "coin": "TRXUSDT",
-      "direction": "Short",
-      "trading_system": "John",
-      "close_reason": "Entry window expired: unfilled 15.0d \u2265 90\u00d74H (360h) \u2014 mirrors backtest ENTRY_WIN",
-      "iso": "2026-12-03T00:02:00Z"
-    }
-  ],
+  "recent_cancels": [],
   "tp1_hits_open": [],
   "stats": {
     "realized_pnl_usd": -581.53,
