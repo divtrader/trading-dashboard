@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-03T03:40:26Z",
+  "last_updated_iso": "2026-12-03T04:07:25Z",
   "freshness": {
-    "engine_run_iso": "2026-12-03T03:39:45Z",
+    "engine_run_iso": "2026-12-03T04:06:44Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2026-12-03T02:06:00Z",
+    "feed_generated_iso": "2026-12-03T04:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-03T03:40:26Z",
+    "published_iso": "2026-12-03T04:07:25Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 152.1469,
-    "equity": 4116.5173,
-    "available": 3227.0813,
+    "unrealized_pnl": 136.8599,
+    "equity": 4099.9506,
+    "available": 3210.5147,
     "position_margin": 568.0051
   },
   "account_source": "live",
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "94 min old",
+      "value": "85s old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,116.52",
+      "value": "$4,099.95",
       "status": "ok",
       "action": null
     },
@@ -5391,7 +5391,7 @@
       "reason": "The engine runs one trade per coin on Kraken and SUI already has one (SUIUSDT_20261124_CB_001 is open).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-11-25T00:07:14Z",
-      "last_seen_iso": "2026-12-03T03:39:45Z"
+      "last_seen_iso": "2026-12-03T04:06:44Z"
     },
     {
       "trade_id": "TAOUSDT_20261124_CB_001",
@@ -5403,7 +5403,7 @@
       "reason": "The engine runs one trade per coin on Kraken and TAO already has one (TAOUSDT_20261124_CJ_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-11-24T20:07:17Z",
-      "last_seen_iso": "2026-12-03T03:39:45Z"
+      "last_seen_iso": "2026-12-03T04:06:44Z"
     },
     {
       "trade_id": "AVAXUSDT_20261123_CJ_002",
@@ -5651,7 +5651,7 @@
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-03T02:06Z",
+    "feed_generated_utc": "2026-12-03T04:06Z",
     "checked": 18,
     "in_parity": 18,
     "drifting": []
@@ -5659,7 +5659,7 @@
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-03T02:06Z",
+    "feed_generated_utc": "2026-12-03T04:06Z",
     "checked": 18,
     "in_parity": 18,
     "drifting": []
@@ -5667,13 +5667,13 @@
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-03T02:06Z",
+    "feed_generated_utc": "2026-12-03T04:06Z",
     "checked": 18,
     "in_parity": 18,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-03T03:40:26Z",
+    "updated_iso": "2026-12-03T04:07:25Z",
     "trades": [
       {
         "trade_id": "SOLUSDT_20261202_CB_001",
@@ -6416,5 +6416,5 @@
     "mexc",
     "kraken"
   ],
-  "mexc_history_last_updated_iso": "2026-12-03T02:06:29Z"
+  "mexc_history_last_updated_iso": "2026-12-03T04:06:23Z"
 }
