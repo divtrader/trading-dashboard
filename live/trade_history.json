@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:45:27Z",
+  "updated": "2026-12-03T20:08:18Z",
   "venue": "mexc+kraken",
   "positions": {
     "1414291495": {
@@ -7788,7 +7788,7 @@
         "118a6270-95b3-4d46-ad90-f5055df82591",
         "2cb909ce-0796-4f1d-9ab7-0d9a366d223f"
       ],
-      "unrealized_pnl": 34.29018053725602,
+      "unrealized_pnl": 37.35135392308802,
       "fee_asset": [
         "usd"
       ],
@@ -8270,6 +8270,38 @@
       "fill_ids": [
         "937c48c3-d3db-4ab4-a211-5a2af66aab98",
         "8333a871-f5ef-4f6f-8b2a-20e9feb9fa15"
+      ],
+      "fee_asset": [
+        "usd"
+      ],
+      "pnl_basis": "net",
+      "venue": "kraken"
+    },
+    "ONDOUSDT_20261203_CJ_001": {
+      "position_id": "ONDOUSDT_20261203_CJ_001",
+      "braam_trade_id": "ONDOUSDT_20261203_CJ_001",
+      "coin": "ONDOUSDT",
+      "direction": "Long",
+      "leverage": 3,
+      "entry_price": 0.2572,
+      "entry_size": 2552.0,
+      "exit_size": 2552.0,
+      "opened_at": "2026-12-03T20:06:21Z",
+      "closed_at": "2026-12-03T20:07:40Z",
+      "close_price": 0.2573,
+      "margin_usd": 218.791467,
+      "status": "CLOSED",
+      "close_reason": "engine_close",
+      "close_fills": 1,
+      "pnl_gross_usd": 0.2552,
+      "pnl_usd": -0.2052,
+      "tag": "LOSS",
+      "fees_usd": 0.4597,
+      "funding_usd": -0.0007,
+      "fill_ids": [
+        "46c6d749-5c69-469b-903b-af01437d2719",
+        "87b1c0ee-3da5-4a5c-86c4-3b12e74e4659",
+        "a4bcc145-188d-4e34-aa4a-43fc8030a889"
       ],
       "fee_asset": [
         "usd"
@@ -9221,6 +9253,60 @@
       "direction": "Short",
       "entry_price": 601.98,
       "resting_at": "2026-12-03T16:07:32Z",
+      "braam_trade_id": "BNBUSDT_20261123_CJ_001",
+      "status": "RESTING"
+    },
+    "a3600812-bfb7-42f6-b4f0-e245d0f049f1": {
+      "order_id": "a3600812-bfb7-42f6-b4f0-e245d0f049f1",
+      "coin": "SUIUSDT",
+      "direction": "Long",
+      "entry_price": 0.605,
+      "resting_at": "2026-12-03T20:07:56Z",
+      "braam_trade_id": "SUIUSDT_20261203_CJ_002",
+      "status": "RESTING"
+    },
+    "a360080f-51f7-4c5d-ba47-2d0d6ef0d79f": {
+      "order_id": "a360080f-51f7-4c5d-ba47-2d0d6ef0d79f",
+      "coin": "RENDERUSDT",
+      "direction": "Short",
+      "entry_price": 1.2716,
+      "resting_at": "2026-12-03T20:07:54Z",
+      "braam_trade_id": "RENDERUSDT_20261203_CB_001",
+      "status": "RESTING"
+    },
+    "a360080d-6e15-406a-bfdd-215ded4ac6a7": {
+      "order_id": "a360080d-6e15-406a-bfdd-215ded4ac6a7",
+      "coin": "ONDOUSDT",
+      "direction": "Short",
+      "entry_price": 0.2749,
+      "resting_at": "2026-12-03T20:07:52Z",
+      "braam_trade_id": "ONDOUSDT_20261203_CB_001",
+      "status": "RESTING"
+    },
+    "a360080a-5dbc-4cf7-a2d8-fbb9a1fb3ed1": {
+      "order_id": "a360080a-5dbc-4cf7-a2d8-fbb9a1fb3ed1",
+      "coin": "HBARUSDT",
+      "direction": "Long",
+      "entry_price": 0.04847,
+      "resting_at": "2026-12-03T20:07:50Z",
+      "braam_trade_id": "HBARUSDT_20261203_CJ_002",
+      "status": "RESTING"
+    },
+    "a3600808-7094-45ae-a792-a3b14fe5ce0c": {
+      "order_id": "a3600808-7094-45ae-a792-a3b14fe5ce0c",
+      "coin": "DOGEUSDT",
+      "direction": "Long",
+      "entry_price": 0.05347,
+      "resting_at": "2026-12-03T20:07:49Z",
+      "braam_trade_id": "DOGEUSDT_20261203_CJ_002",
+      "status": "RESTING"
+    },
+    "a3600800-ffc5-40ff-9b34-2a8153ec6864": {
+      "order_id": "a3600800-ffc5-40ff-9b34-2a8153ec6864",
+      "coin": "BNBUSDT",
+      "direction": "Short",
+      "entry_price": 581.62,
+      "resting_at": "2026-12-03T20:07:44Z",
       "braam_trade_id": "BNBUSDT_20261123_CJ_001",
       "status": "RESTING"
     }
