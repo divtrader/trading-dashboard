@@ -1,6 +1,6 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-04T21:04Z",
+  "generated_utc": "2026-12-04T22:07Z",
   "master": "braam",
   "retention_hours": 48,
   "trade_count": 51,
@@ -790,18 +790,18 @@
       "entry_price": 1648.69513661,
       "entry_lo": 1640.45166092,
       "entry_hi": 1656.93861229,
-      "sl": 1708.21192176,
+      "sl": 1598.84219918,
       "tp1": 1522.87,
       "tp2": 1418.59,
       "status": "OPEN",
-      "tp1_hit": false,
+      "tp1_hit": true,
       "tp2_hit": false,
       "sl_hit": false,
       "close_reason": null,
       "date_opened": "2026-12-03",
       "time_opened_utc": "15:25",
       "code_sha": "0e2250c989d4",
-      "sl_mode": "initial",
+      "sl_mode": "breakeven",
       "feed_updated_utc": "2026-12-04T08:02Z",
       "activated_utc": "2026-12-03T21:23Z"
     },
@@ -993,16 +993,16 @@
       "sl": 0.26589115,
       "tp1": 0.2568,
       "tp2": 0.244,
-      "status": "OPEN",
+      "status": "TP2_HIT",
       "tp1_hit": true,
-      "tp2_hit": false,
+      "tp2_hit": true,
       "sl_hit": false,
-      "close_reason": null,
+      "close_reason": "live Kraken exit: tp2 @ 0.244",
       "date_opened": "2026-12-03",
       "time_opened_utc": "20:02",
       "code_sha": "4217c80f01ff",
       "sl_mode": "breakeven",
-      "feed_updated_utc": "2026-12-04T08:02Z",
+      "feed_updated_utc": "2026-12-04T20:22Z",
       "activated_utc": "2026-12-03T21:24Z"
     },
     {
@@ -1218,16 +1218,16 @@
       "sl": 0.05072188,
       "tp1": 0.0570556,
       "tp2": 0.06013625,
-      "status": "PENDING",
+      "status": "CANCELLED",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
-      "close_reason": null,
+      "close_reason": "BTC entered full BEAR regime and DOGEUSDT has 82% BTC correlation \u2014 active Long not advised",
       "date_opened": "2026-12-04",
       "time_opened_utc": "20:02",
       "code_sha": "2d89675b229c",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-04T20:02Z",
+      "feed_updated_utc": "2026-12-04T22:03Z",
       "activated_utc": null
     },
     {
@@ -1243,7 +1243,7 @@
       "sl": 0.34107202,
       "tp1": 0.3845,
       "tp2": 0.4101,
-      "status": "PENDING",
+      "status": "OPEN",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
@@ -1252,8 +1252,8 @@
       "time_opened_utc": "20:02",
       "code_sha": "2d89675b229c",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-04T20:02Z",
-      "activated_utc": null
+      "feed_updated_utc": "2026-12-04T20:31Z",
+      "activated_utc": "2026-12-04T20:31Z"
     },
     {
       "trade_id": "NEARUSDT_20261204_CB_001",
@@ -1268,7 +1268,7 @@
       "sl": 3.47717921,
       "tp1": 3.034,
       "tp2": 2.888,
-      "status": "PENDING",
+      "status": "OPEN",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
@@ -1277,8 +1277,8 @@
       "time_opened_utc": "20:02",
       "code_sha": "2d89675b229c",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-04T20:02Z",
-      "activated_utc": null
+      "feed_updated_utc": "2026-12-04T20:35Z",
+      "activated_utc": "2026-12-04T20:35Z"
     }
   ]
 }
