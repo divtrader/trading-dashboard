@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-12-04T18:08:23+00:00",
+  "generated_at_utc": "2026-12-04T18:18:17+00:00",
   "venue": "Kraken",
   "all_time": {
-    "total_trades": 40,
-    "wins": 19,
+    "total_trades": 41,
+    "wins": 20,
     "losses": 21,
-    "win_rate": 47.5,
-    "total_pnl_usd": 240.6,
-    "avg_pnl_usd": 6.02,
+    "win_rate": 48.8,
+    "total_pnl_usd": 299.14,
+    "avg_pnl_usd": 7.3,
     "best_usd": 79.26,
     "worst_usd": -44.3,
-    "avg_win_usd": 35.29,
+    "avg_win_usd": 36.46,
     "avg_loss_usd": -20.48,
-    "expectancy_usd": 6.02,
-    "profit_factor": 1.56,
+    "expectancy_usd": 7.3,
+    "profit_factor": 1.7,
     "longest_win_streak": 8,
     "longest_loss_streak": 5,
-    "current_streak_type": "loss",
+    "current_streak_type": "win",
     "current_streak_count": 1,
-    "avg_hold_hours": 55.0,
-    "median_hold_hours": 24.9
+    "avg_hold_hours": 54.1,
+    "median_hold_hours": 22.5
   },
   "by_system": {
     "John": {
@@ -36,16 +36,16 @@
       "pending": 5
     },
     "Braam": {
-      "n": 23,
-      "wins": 15,
-      "wr": 65.2,
-      "pnl": 331.04,
-      "avg": 14.39,
+      "n": 24,
+      "wins": 16,
+      "wr": 66.7,
+      "pnl": 389.58,
+      "avg": 16.23,
       "inception": "2026-11-22",
       "days_active": 13,
-      "pnl_per_day": 25.46,
+      "pnl_per_day": 29.97,
       "status": "active",
-      "open": 3,
+      "open": 2,
       "pending": 5
     },
     "Mong": {
@@ -80,12 +80,12 @@
       "name": "Braam",
       "inception": "2026-11-22",
       "days_active": 13,
-      "closed": 23,
-      "wins": 15,
-      "wr": 65.2,
-      "pnl": 331.04,
-      "pnl_per_day": 25.46,
-      "open": 3,
+      "closed": 24,
+      "wins": 16,
+      "wr": 66.7,
+      "pnl": 389.58,
+      "pnl_per_day": 29.97,
+      "open": 2,
       "pending": 5
     },
     {
@@ -112,11 +112,11 @@
     },
     {
       "month": "2026-12",
-      "n": 20,
-      "wins": 13,
-      "wr": 65.0,
-      "pnl": 388.73,
-      "cumulative_pnl": 240.61
+      "n": 21,
+      "wins": 14,
+      "wr": 66.7,
+      "pnl": 447.26,
+      "cumulative_pnl": 299.14
     }
   ],
   "equity_curve": [
@@ -359,6 +359,12 @@
       "pnl": -18.58,
       "cumulative": 240.6,
       "won": false
+    },
+    {
+      "iso": "2026-12-04T18:17:57Z",
+      "pnl": 58.53,
+      "cumulative": 299.14,
+      "won": true
     }
   ],
   "benchmark": {
@@ -525,10 +531,14 @@
       {
         "iso": "2026-12-04",
         "pct": 5.901
+      },
+      {
+        "iso": "2026-12-04",
+        "pct": 7.337
       }
     ],
     "spx": [],
-    "ours_pct": 5.901,
+    "ours_pct": 7.337,
     "spx_pct": null,
     "spx_last_close_iso": null
   },
@@ -541,20 +551,20 @@
       "avg": -7.26
     },
     "Short": {
-      "n": 29,
-      "wins": 17,
-      "wr": 58.6,
-      "pnl": 320.45,
-      "avg": 11.05
+      "n": 30,
+      "wins": 18,
+      "wr": 60.0,
+      "pnl": 378.99,
+      "avg": 12.63
     }
   },
   "by_conviction": {
     "HIGH": {
-      "n": 13,
-      "wins": 8,
-      "wr": 61.5,
-      "pnl": 261.09,
-      "avg": 20.08
+      "n": 14,
+      "wins": 9,
+      "wr": 64.3,
+      "pnl": 319.62,
+      "avg": 22.83
     },
     "MEDIUM": {
       "n": 27,
@@ -604,12 +614,12 @@
       "avg": 57.76
     },
     {
-      "coin": "ETH",
-      "n": 1,
-      "wins": 1,
-      "wr": 100.0,
-      "pnl": 44.08,
-      "avg": 44.08
+      "coin": "SOL",
+      "n": 5,
+      "wins": 3,
+      "wr": 60.0,
+      "pnl": 50.92,
+      "avg": 10.18
     }
   ],
   "worst_coins": [
@@ -677,6 +687,16 @@
     "conviction": "HIGH"
   },
   "recent_closes": [
+    {
+      "trade_id": "SOLUSDT_20261203_CB_001",
+      "coin": "SOL",
+      "direction": "Short",
+      "system": "Braam",
+      "pnl_usd": 58.53,
+      "won": true,
+      "close_reason": "tp1_tp2",
+      "iso": "2026-12-04T18:17:57+00:00"
+    },
     {
       "trade_id": "CAKEUSDT_20261203_CJ_001",
       "coin": "CAKE",
@@ -766,24 +786,14 @@
       "won": true,
       "close_reason": "tp1_tp2",
       "iso": "2026-12-03T12:10:57+00:00"
-    },
-    {
-      "trade_id": "UNIUSDT_20261202_CB_001",
-      "coin": "UNI",
-      "direction": "Short",
-      "system": "Braam",
-      "pnl_usd": 47.95,
-      "won": true,
-      "close_reason": "tp1_tp2",
-      "iso": "2026-12-03T12:10:04+00:00"
     }
   ],
   "live_positions": {
-    "open_count": 4,
+    "open_count": 3,
     "open_long": 1,
-    "open_short": 3,
+    "open_short": 2,
     "pending_count": 10,
-    "capital_open_usd": 871.76,
+    "capital_open_usd": 653.45,
     "capital_pending_usd": 2156.72
   },
   "macro": {
