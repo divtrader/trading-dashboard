@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-04T14:57:38Z",
+  "last_updated_iso": "2026-12-04T16:07:22Z",
   "mexc_account": null,
   "order_levels": {
     "checked": 0,
@@ -61,7 +61,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (1502 records)",
+      "value": "OK (1503 records)",
       "status": "ok",
       "action": null
     },
@@ -128,7 +128,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 507.86,
+      "price_at_run": 498.8,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-11-23",
@@ -162,7 +162,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 169.2,
+      "price_at_run": 164.6,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-11-24",
@@ -196,7 +196,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "OPEN",
-      "price_at_run": 0.638,
+      "price_at_run": 0.6187,
       "date_activated": "2026-11-27",
       "time_activated_utc": "04:00",
       "date_opened": "2026-11-25",
@@ -230,7 +230,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 8.538,
+      "price_at_run": 8.325,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-03",
@@ -264,7 +264,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 4.298,
+      "price_at_run": 4.151,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-03",
@@ -400,7 +400,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.638,
+      "price_at_run": 0.6187,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-03",
@@ -468,7 +468,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.1005,
+      "price_at_run": 0.0984,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-04",
@@ -522,9 +522,57 @@
       "rehearsal": true,
       "rehearsal_size_usd": 219.29,
       "rehearsal_vol": 435
+    },
+    {
+      "trade_id": "DOGEUSDT_20261204_CJ_001",
+      "coin": "DOGEUSDT",
+      "direction": "Long",
+      "entry_price": 0.05347618,
+      "sl": 0.05172062,
+      "tp1": 0.06056319,
+      "tp2": 0.06301528,
+      "capital_usd": 223.74,
+      "leverage": 3,
+      "trading_system": "John",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": 0.05479,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-04",
+      "time_opened_utc": "16:03",
+      "conviction": "MEDIUM",
+      "tp1_hit": false,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": false,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": true,
+      "rehearsal_size_usd": 223.74,
+      "rehearsal_vol": 125
     }
   ],
-  "recent_signals": [],
+  "recent_signals": [
+    {
+      "trade_id": "DOGEUSDT_20261204_CJ_001",
+      "coin": "DOGEUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "entry_price": 0.05347618,
+      "tp1": 0.06056319,
+      "sl": 0.05172062,
+      "conviction": "MEDIUM",
+      "track_only": false,
+      "iso": "2026-12-04T16:03:00Z",
+      "rehearsal": true
+    }
+  ],
   "recent_opens": [],
   "recent_closes": [
     {
@@ -4330,13 +4378,6 @@
   ],
   "recent_cancels": [
     {
-      "coin": "RENDERUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "close_reason": "Signal direction flipped to Short (5/8 signals) \u2014 original setup no longer valid",
-      "iso": "2026-12-04T04:02:00Z"
-    },
-    {
       "coin": "ADAUSDT",
       "direction": "Long",
       "trading_system": "John",
@@ -4379,8 +4420,8 @@
         "closed_count": 2
       }
     },
-    "live_trade_count_total": 568,
+    "live_trade_count_total": 569,
     "live_real_count": 504,
-    "live_rehearsal_count": 64
+    "live_rehearsal_count": 65
   }
 }
