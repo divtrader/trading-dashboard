@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T17:18:25Z",
+  "updated": "2026-12-04T18:08:22Z",
   "venue": "mexc+kraken",
   "positions": {
     "1414291495": {
@@ -8335,7 +8335,7 @@
         "eb1d2996-e275-4940-8fa8-9a4df91fbfeb",
         "5ba8ecef-8f9e-44fe-a6c9-14bb582a92ee"
       ],
-      "unrealized_pnl": 39.81219187195178,
+      "unrealized_pnl": 41.92607215845333,
       "fee_asset": [
         "usd"
       ],
@@ -8369,7 +8369,7 @@
         "4705fce9-eaf0-41ea-9d1a-b63978ff24ea",
         "6c0a6048-f2e5-4566-9fa7-b92fb9cffdd8"
       ],
-      "unrealized_pnl": 28.466293724000003,
+      "unrealized_pnl": 32.42289387851997,
       "fee_asset": [
         "usd"
       ],
@@ -8402,7 +8402,7 @@
         "a74dab39-e33e-4ee2-9edb-e8e6cee175d1",
         "c909c684-555f-4d63-9c85-7fe27fe5027f"
       ],
-      "unrealized_pnl": 28.64103004453441,
+      "unrealized_pnl": 33.05583470081442,
       "fee_asset": [
         "usd"
       ],
@@ -8417,31 +8417,32 @@
       "leverage": 3,
       "entry_price": 1.3995,
       "entry_size": 469.0,
-      "exit_size": 0,
+      "exit_size": 469.0,
       "opened_at": "2026-12-04T08:22:29Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-04T18:00:48Z",
+      "close_price": 1.3603,
       "margin_usd": 218.7885,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": null,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.1311,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "stopped_out",
+      "close_fills": 1,
+      "pnl_gross_usd": -18.3848,
+      "pnl_usd": -18.5784,
+      "tag": "LOSS",
+      "fees_usd": 0.4501,
+      "funding_usd": 0.2565,
       "fill_ids": [
         "e937d9e0-3576-41e3-9dbd-b151af92ec95",
         "0aae6655-a963-4a92-a9e4-00feb7250e7d",
         "7314536f-2092-4e93-8413-488d6ecd65d4",
         "762bfaf0-3b11-4652-8273-f7c897d23ebd",
-        "8afb1867-898e-4c4d-97f4-add37eaf52e0"
+        "8afb1867-898e-4c4d-97f4-add37eaf52e0",
+        "a86ac266-ea36-4663-a172-14b1db38739a"
       ],
       "unrealized_pnl": -4.9529578272300085,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
+      "pnl_basis": "net",
       "venue": "kraken"
     },
     "SUIUSDT_20261203_CJ_002": {
@@ -8468,10 +8469,11 @@
       "fill_ids": [
         "93974cb1-b2b1-4cc3-b2b4-ea4932f6a92b"
       ],
-      "unrealized_pnl": 3.7947234362000493,
+      "unrealized_pnl": -7.064275829599936,
       "fee_asset": [
         "usd"
       ],
+      "pnl_basis": null,
       "venue": "kraken"
     }
   },
