@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:18:18Z",
+  "updated": "2026-12-04T21:06:03Z",
   "venue": "mexc+kraken",
   "positions": {
     "1414291495": {
@@ -8318,7 +8318,7 @@
       "leverage": 3,
       "entry_price": 1648.7,
       "entry_size": 0.398,
-      "exit_size": 0,
+      "exit_size": 0.199,
       "opened_at": "2026-12-03T21:23:10Z",
       "closed_at": null,
       "close_price": null,
@@ -8326,20 +8326,21 @@
       "status": "OPEN",
       "close_reason": null,
       "close_fills": null,
-      "pnl_gross_usd": null,
+      "pnl_gross_usd": 25.3924,
       "pnl_usd": null,
       "tag": null,
-      "fees_usd": 0.1312,
+      "fees_usd": 0.2826,
       "funding_usd": null,
       "fill_ids": [
         "eb1d2996-e275-4940-8fa8-9a4df91fbfeb",
-        "5ba8ecef-8f9e-44fe-a6c9-14bb582a92ee"
+        "5ba8ecef-8f9e-44fe-a6c9-14bb582a92ee",
+        "8a534180-c8fb-449a-9157-752279a6cf08",
+        "c039037e-fe1e-4261-bffd-afa842f118c2"
       ],
-      "unrealized_pnl": 46.31554753664425,
+      "unrealized_pnl": 24.05684639238937,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
       "venue": "kraken"
     },
     "ONDOUSDT_20261203_CB_001": {
@@ -8350,30 +8351,31 @@
       "leverage": 3,
       "entry_price": 0.2749,
       "entry_size": 2372.0,
-      "exit_size": 1186.0,
+      "exit_size": 2372.0,
       "opened_at": "2026-12-03T21:24:27Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-04T20:22:54Z",
+      "close_price": 0.2506,
       "margin_usd": 217.354267,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": 20.9922,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.283,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "tp1_tp2",
+      "close_fills": 2,
+      "pnl_gross_usd": 57.6396,
+      "pnl_usd": 57.0873,
+      "tag": "WIN",
+      "fees_usd": 0.4277,
+      "funding_usd": -0.1246,
       "fill_ids": [
         "b89c0d97-3bdd-4dc5-b06e-83f57bdbb7b6",
         "2a0131ee-86b3-4432-900d-94fea85cd8d4",
         "4705fce9-eaf0-41ea-9d1a-b63978ff24ea",
-        "6c0a6048-f2e5-4566-9fa7-b92fb9cffdd8"
+        "6c0a6048-f2e5-4566-9fa7-b92fb9cffdd8",
+        "3f75cb49-7a7a-4e0e-a179-6b691c11ae3e"
       ],
       "unrealized_pnl": 35.205456491579966,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
+      "pnl_basis": "net",
       "venue": "kraken"
     },
     "SOLUSDT_20261203_CB_001": {
@@ -8471,11 +8473,71 @@
       "fill_ids": [
         "93974cb1-b2b1-4cc3-b2b4-ea4932f6a92b"
       ],
-      "unrealized_pnl": -12.513515868999924,
+      "unrealized_pnl": -0.04753443859991213,
       "fee_asset": [
         "usd"
       ],
       "pnl_basis": null,
+      "venue": "kraken"
+    },
+    "APTUSDT_20261204_CJ_001": {
+      "position_id": "APTUSDT_20261204_CJ_001",
+      "braam_trade_id": "APTUSDT_20261204_CJ_001",
+      "coin": "APTUSDT",
+      "direction": "Long",
+      "leverage": 3,
+      "entry_price": 0.355,
+      "entry_size": 1886.2,
+      "exit_size": 0,
+      "opened_at": "2026-12-04T20:31:38Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 223.200333,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.1339,
+      "funding_usd": null,
+      "fill_ids": [
+        "22092e39-814c-43fd-9db1-42cb4595025b"
+      ],
+      "unrealized_pnl": 19.372834208053995,
+      "fee_asset": [
+        "usd"
+      ],
+      "venue": "kraken"
+    },
+    "NEARUSDT_20261204_CB_001": {
+      "position_id": "NEARUSDT_20261204_CB_001",
+      "braam_trade_id": "NEARUSDT_20261204_CB_001",
+      "coin": "NEARUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 3.2253,
+      "entry_size": 207.0,
+      "exit_size": 0,
+      "opened_at": "2026-12-04T20:35:28Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 222.5457,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.1335,
+      "funding_usd": null,
+      "fill_ids": [
+        "a228f913-8950-482c-8aab-7b41f11b12b9"
+      ],
+      "unrealized_pnl": -1.3374183184200734,
+      "fee_asset": [
+        "usd"
+      ],
       "venue": "kraken"
     }
   },

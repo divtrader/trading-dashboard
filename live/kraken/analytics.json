@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-12-04T20:18:19+00:00",
+  "generated_at_utc": "2026-12-04T21:06:04+00:00",
   "venue": "Kraken",
   "all_time": {
-    "total_trades": 41,
-    "wins": 20,
+    "total_trades": 42,
+    "wins": 21,
     "losses": 21,
-    "win_rate": 48.8,
-    "total_pnl_usd": 299.14,
-    "avg_pnl_usd": 7.3,
+    "win_rate": 50.0,
+    "total_pnl_usd": 356.22,
+    "avg_pnl_usd": 8.48,
     "best_usd": 79.26,
     "worst_usd": -44.3,
-    "avg_win_usd": 36.46,
+    "avg_win_usd": 37.44,
     "avg_loss_usd": -20.48,
-    "expectancy_usd": 7.3,
-    "profit_factor": 1.7,
+    "expectancy_usd": 8.48,
+    "profit_factor": 1.83,
     "longest_win_streak": 8,
     "longest_loss_streak": 5,
     "current_streak_type": "win",
-    "current_streak_count": 1,
-    "avg_hold_hours": 54.1,
-    "median_hold_hours": 22.5
+    "current_streak_count": 2,
+    "avg_hold_hours": 53.4,
+    "median_hold_hours": 22.7
   },
   "by_system": {
     "John": {
@@ -32,21 +32,21 @@
       "days_active": 12,
       "pnl_per_day": -7.54,
       "status": "active",
-      "open": 1,
-      "pending": 7
-    },
-    "Braam": {
-      "n": 24,
-      "wins": 16,
-      "wr": 66.7,
-      "pnl": 389.58,
-      "avg": 16.23,
-      "inception": "2026-11-22",
-      "days_active": 13,
-      "pnl_per_day": 29.97,
-      "status": "active",
       "open": 2,
       "pending": 6
+    },
+    "Braam": {
+      "n": 25,
+      "wins": 17,
+      "wr": 68.0,
+      "pnl": 446.66,
+      "avg": 17.87,
+      "inception": "2026-11-22",
+      "days_active": 13,
+      "pnl_per_day": 34.36,
+      "status": "active",
+      "open": 2,
+      "pending": 5
     },
     "Mong": {
       "n": 0,
@@ -73,20 +73,20 @@
       "wr": 23.5,
       "pnl": -90.44,
       "pnl_per_day": -7.54,
-      "open": 1,
-      "pending": 7
+      "open": 2,
+      "pending": 6
     },
     {
       "name": "Braam",
       "inception": "2026-11-22",
       "days_active": 13,
-      "closed": 24,
-      "wins": 16,
-      "wr": 66.7,
-      "pnl": 389.58,
-      "pnl_per_day": 29.97,
+      "closed": 25,
+      "wins": 17,
+      "wr": 68.0,
+      "pnl": 446.66,
+      "pnl_per_day": 34.36,
       "open": 2,
-      "pending": 6
+      "pending": 5
     },
     {
       "name": "Mong",
@@ -112,11 +112,11 @@
     },
     {
       "month": "2026-12",
-      "n": 21,
-      "wins": 14,
-      "wr": 66.7,
-      "pnl": 447.26,
-      "cumulative_pnl": 299.14
+      "n": 22,
+      "wins": 15,
+      "wr": 68.2,
+      "pnl": 504.35,
+      "cumulative_pnl": 356.23
     }
   ],
   "equity_curve": [
@@ -365,6 +365,12 @@
       "pnl": 58.53,
       "cumulative": 299.14,
       "won": true
+    },
+    {
+      "iso": "2026-12-04T20:22:54Z",
+      "pnl": 57.09,
+      "cumulative": 356.22,
+      "won": true
     }
   ],
   "benchmark": {
@@ -535,10 +541,14 @@
       {
         "iso": "2026-12-04",
         "pct": 7.337
+      },
+      {
+        "iso": "2026-12-04",
+        "pct": 8.737
       }
     ],
     "spx": [],
-    "ours_pct": 7.337,
+    "ours_pct": 8.737,
     "spx_pct": null,
     "spx_last_close_iso": null
   },
@@ -551,20 +561,20 @@
       "avg": -7.26
     },
     "Short": {
-      "n": 30,
-      "wins": 18,
-      "wr": 60.0,
-      "pnl": 378.99,
-      "avg": 12.63
+      "n": 31,
+      "wins": 19,
+      "wr": 61.3,
+      "pnl": 436.07,
+      "avg": 14.07
     }
   },
   "by_conviction": {
     "HIGH": {
-      "n": 14,
-      "wins": 9,
-      "wr": 64.3,
-      "pnl": 319.62,
-      "avg": 22.83
+      "n": 15,
+      "wins": 10,
+      "wr": 66.7,
+      "pnl": 376.71,
+      "avg": 25.11
     },
     "MEDIUM": {
       "n": 27,
@@ -582,20 +592,20 @@
   "by_hour": {},
   "best_coins": [
     {
+      "coin": "ONDO",
+      "n": 5,
+      "wins": 3,
+      "wr": 60.0,
+      "pnl": 132.66,
+      "avg": 26.53
+    },
+    {
       "coin": "CAKE",
       "n": 3,
       "wins": 2,
       "wr": 66.7,
       "pnl": 103.72,
       "avg": 34.57
-    },
-    {
-      "coin": "ONDO",
-      "n": 4,
-      "wins": 2,
-      "wr": 50.0,
-      "pnl": 75.57,
-      "avg": 18.89
     },
     {
       "coin": "BTC",
@@ -688,6 +698,16 @@
   },
   "recent_closes": [
     {
+      "trade_id": "ONDOUSDT_20261203_CB_001",
+      "coin": "ONDO",
+      "direction": "Short",
+      "system": "Braam",
+      "pnl_usd": 57.09,
+      "won": true,
+      "close_reason": "tp1_tp2",
+      "iso": "2026-12-04T20:22:54+00:00"
+    },
+    {
       "trade_id": "SOLUSDT_20261203_CB_001",
       "coin": "SOL",
       "direction": "Short",
@@ -776,25 +796,15 @@
       "won": true,
       "close_reason": "tp1_tp2",
       "iso": "2026-12-03T14:28:02+00:00"
-    },
-    {
-      "trade_id": "CAKEUSDT_20261118_CB_001",
-      "coin": "CAKE",
-      "direction": "Short",
-      "system": "Braam",
-      "pnl_usd": 79.26,
-      "won": true,
-      "close_reason": "tp1_tp2",
-      "iso": "2026-12-03T12:10:57+00:00"
     }
   ],
   "live_positions": {
-    "open_count": 3,
-    "open_long": 1,
+    "open_count": 4,
+    "open_long": 2,
     "open_short": 2,
-    "pending_count": 13,
-    "capital_open_usd": 653.45,
-    "capital_pending_usd": 2826.32
+    "pending_count": 11,
+    "capital_open_usd": 881.84,
+    "capital_pending_usd": 2379.92
   },
   "macro": {
     "vix": null,
