@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-04T22:07:25Z",
+  "last_updated_iso": "2026-12-05T00:07:01Z",
   "mexc_account": null,
   "order_levels": {
     "checked": 0,
@@ -15,28 +15,28 @@
       "label": "MEXC AlgoTrading sub-account (live orders)",
       "name": "MEXC_ALGO_KEY",
       "expires": "2026-08-27",
-      "days_left": -99,
+      "days_left": -100,
       "status": "urgent"
     },
     {
       "label": "GitHub PAT (dashboard deploy)",
       "name": "DASHBOARD_PAT",
       "expires": "2126-01-01",
-      "days_left": 36187,
+      "days_left": 36186,
       "status": "ok"
     },
     {
       "label": "Google Drive OAuth (journal sync)",
       "name": "GDRIVE_OAUTH_TOKEN",
       "expires": "2126-01-01",
-      "days_left": 36187,
+      "days_left": 36186,
       "status": "ok"
     },
     {
       "label": "Telegram Bot (trade alerts)",
       "name": "TELEGRAM_TOKEN",
       "expires": "2126-01-01",
-      "days_left": 36187,
+      "days_left": 36186,
       "status": "ok"
     }
   ],
@@ -61,7 +61,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (1507 records)",
+      "value": "OK (1509 records)",
       "status": "ok",
       "action": null
     },
@@ -85,7 +85,7 @@
       "key": "apikey_MEXC_ALGO_KEY",
       "tier": 1,
       "label": "MEXC AlgoTrading sub-account (live orders)",
-      "value": "-99d left (2026-08-27)",
+      "value": "-100d left (2026-08-27)",
       "status": "urgent",
       "action": "Rotate key + update GitHub/Cloudflare secret."
     },
@@ -93,7 +93,7 @@
       "key": "apikey_DASHBOARD_PAT",
       "tier": 1,
       "label": "GitHub PAT (dashboard deploy)",
-      "value": "36187d left (2126-01-01)",
+      "value": "36186d left (2126-01-01)",
       "status": "ok",
       "action": null
     },
@@ -101,7 +101,7 @@
       "key": "apikey_GDRIVE_OAUTH_TOKEN",
       "tier": 1,
       "label": "Google Drive OAuth (journal sync)",
-      "value": "36187d left (2126-01-01)",
+      "value": "36186d left (2126-01-01)",
       "status": "ok",
       "action": null
     },
@@ -109,7 +109,7 @@
       "key": "apikey_TELEGRAM_TOKEN",
       "tier": 1,
       "label": "Telegram Bot (trade alerts)",
-      "value": "36187d left (2126-01-01)",
+      "value": "36186d left (2126-01-01)",
       "status": "ok",
       "action": null
     }
@@ -128,7 +128,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 472.11,
+      "price_at_run": 429.26,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-11-23",
@@ -162,7 +162,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 158.4,
+      "price_at_run": 142.8,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-11-24",
@@ -188,7 +188,7 @@
       "coin": "SUIUSDT",
       "direction": "Short",
       "entry_price": 0.68955,
-      "sl": 0.71054113,
+      "sl": 0.68955,
       "tp1": 0.52665885,
       "tp2": 0.47761542,
       "capital_usd": 208.04,
@@ -196,15 +196,15 @@
       "trading_system": "John",
       "track_only": false,
       "status": "OPEN",
-      "price_at_run": 0.6023,
+      "price_at_run": 0.5503,
       "date_activated": "2026-11-27",
       "time_activated_utc": "04:00",
       "date_opened": "2026-11-25",
       "time_opened_utc": "00:02",
       "conviction": "MEDIUM",
-      "tp1_hit": false,
-      "sl_moved_to_be": null,
-      "pnl_tp1_realized_usd": null,
+      "tp1_hit": true,
+      "sl_moved_to_be": true,
+      "pnl_tp1_realized_usd": 154.43,
       "tp2_hit": false,
       "live_executed": null,
       "live_entry_fill": null,
@@ -230,7 +230,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 4.037,
+      "price_at_run": 3.693,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-03",
@@ -400,7 +400,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.0937,
+      "price_at_run": 0.1076,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-04",
@@ -468,7 +468,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.7694,
+      "price_at_run": 0.7305,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-04",
@@ -488,6 +488,74 @@
       "rehearsal": true,
       "rehearsal_size_usd": 223.06,
       "rehearsal_vol": 830
+    },
+    {
+      "trade_id": "NEARUSDT_20261205_CJ_001",
+      "coin": "NEARUSDT",
+      "direction": "Long",
+      "entry_price": 2.81426781,
+      "sl": 2.6180341,
+      "tp1": 3.27331281,
+      "tp2": 3.54793181,
+      "capital_usd": 223.95,
+      "leverage": 3,
+      "trading_system": "John",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": 2.928,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-05",
+      "time_opened_utc": "00:03",
+      "conviction": "MEDIUM",
+      "tp1_hit": false,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": false,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": true,
+      "rehearsal_size_usd": 223.95,
+      "rehearsal_vol": 238
+    },
+    {
+      "trade_id": "NEARUSDT_20261205_CB_001",
+      "coin": "NEARUSDT",
+      "direction": "Short",
+      "entry_price": 3.19895242,
+      "sl": 3.493303,
+      "tp1": 2.75196658,
+      "tp2": 1.78054439,
+      "capital_usd": 223.95,
+      "leverage": 3,
+      "trading_system": "Braam",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": 2.928,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-05",
+      "time_opened_utc": "00:03",
+      "conviction": "MEDIUM",
+      "tp1_hit": false,
+      "sl_moved_to_be": false,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": false,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": true,
+      "rehearsal_size_usd": 223.95,
+      "rehearsal_vol": 210
     }
   ],
   "recent_signals": [
@@ -502,6 +570,32 @@
       "conviction": "MEDIUM",
       "track_only": false,
       "iso": "2026-12-04T20:02:00Z",
+      "rehearsal": true
+    },
+    {
+      "trade_id": "NEARUSDT_20261205_CJ_001",
+      "coin": "NEARUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "entry_price": 2.81426781,
+      "tp1": 3.27331281,
+      "sl": 2.6180341,
+      "conviction": "MEDIUM",
+      "track_only": false,
+      "iso": "2026-12-05T00:03:00Z",
+      "rehearsal": true
+    },
+    {
+      "trade_id": "NEARUSDT_20261205_CB_001",
+      "coin": "NEARUSDT",
+      "direction": "Short",
+      "trading_system": "Braam",
+      "entry_price": 3.19895242,
+      "tp1": 2.75196658,
+      "sl": 3.493303,
+      "conviction": "MEDIUM",
+      "track_only": false,
+      "iso": "2026-12-05T00:03:00Z",
       "rehearsal": true
     }
   ],
@@ -4331,7 +4425,14 @@
       "iso": "2026-12-04T22:03:00Z"
     }
   ],
-  "tp1_hits_open": [],
+  "tp1_hits_open": [
+    {
+      "coin": "SUIUSDT",
+      "direction": "Short",
+      "trading_system": "John",
+      "entry_price": 0.68955
+    }
+  ],
   "stats": {
     "realized_pnl_usd": -581.53,
     "realized_pnl_pct": -1.07,
@@ -4359,8 +4460,8 @@
         "closed_count": 2
       }
     },
-    "live_trade_count_total": 570,
+    "live_trade_count_total": 572,
     "live_real_count": 504,
-    "live_rehearsal_count": 66
+    "live_rehearsal_count": 68
   }
 }
