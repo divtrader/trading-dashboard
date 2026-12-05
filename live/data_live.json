@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-05T12:17:34Z",
+  "last_updated_iso": "2026-12-05T13:17:35Z",
   "freshness": {
-    "engine_run_iso": "2026-12-05T12:17:18Z",
+    "engine_run_iso": "2026-12-05T13:17:17Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-05T12:07:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-05T12:17:34Z",
+    "published_iso": "2026-12-05T13:17:35Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,15 +18,15 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": -27.8008,
-    "equity": 4450.0058,
-    "available": 3781.6894,
-    "position_margin": 66.9803
+    "unrealized_pnl": 0.0,
+    "equity": 4429.3733,
+    "available": 3760.8557,
+    "position_margin": 0.0
   },
   "account_source": "live",
   "order_levels": {
-    "checked": 11,
-    "in_sync": 11,
+    "checked": 10,
+    "in_sync": 10,
     "drifted": [],
     "reconciling": [],
     "detail": []
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "16s ago",
+      "value": "18s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "10 min old",
+      "value": "70 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (89 records, 10 resting, 1 open, 47 closed)",
+      "value": "OK (89 records, 10 resting, 48 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,450.01",
+      "value": "$4,429.37",
       "status": "ok",
       "action": null
     },
@@ -93,7 +93,7 @@
       "key": "position_protection",
       "tier": 1,
       "label": "Position protection",
-      "value": "all protected (1 open)",
+      "value": "all protected (0 open)",
       "status": "ok",
       "action": null
     },
@@ -422,40 +422,6 @@
       "live_filled_ts": null
     },
     {
-      "trade_id": "NEARUSDT_20261205_CJ_001",
-      "coin": "NEARUSDT",
-      "direction": "Long",
-      "entry_price": 2.81426781,
-      "sl": 2.6180341,
-      "tp1": 3.012,
-      "tp2": 3.441,
-      "capital_usd": 223.27,
-      "leverage": 3,
-      "trading_system": "John",
-      "track_only": false,
-      "status": "OPEN",
-      "price_at_run": null,
-      "date_activated": "2026-12-05",
-      "time_activated_utc": "00:37",
-      "date_opened": "2026-12-05",
-      "time_opened_utc": "00:03",
-      "conviction": "MEDIUM",
-      "tp1_hit": false,
-      "sl_moved_to_be": null,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": true,
-      "live_entry_fill": 2.8143,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": -0.0,
-      "live_fees_usd": 0.0,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
-      "rehearsal": false,
-      "live_filled_ts": "2026-12-05T00:37:05.899000+00:00"
-    },
-    {
       "trade_id": "BTCUSDT_20261205_CJ_001",
       "coin": "BTCUSDT",
       "direction": "Short",
@@ -665,6 +631,30 @@
     }
   ],
   "recent_closes": [
+    {
+      "trade_id": "NEARUSDT_20261205_CJ_001",
+      "coin": "NEARUSDT",
+      "direction": "Long",
+      "status": "STOPPED",
+      "pnl_usd": -48.93,
+      "close_reason": "stopped_out",
+      "date_closed": "2026-12-05",
+      "time_closed_utc": "12:47",
+      "trading_system": "John",
+      "live_entry_fill": 2.8143,
+      "live_exit_fill": 2.6100113445,
+      "live_entry_slippage_pct": -0.0,
+      "live_fees_usd": 0.4446,
+      "live_funding_usd": 0.1307,
+      "pnl_estimated": null,
+      "won": false,
+      "close_iso": "2026-12-05T12:47:35Z",
+      "rehearsal": false,
+      "close_cause": null,
+      "margin_usd": 223.2678,
+      "leverage": 3,
+      "venue": "kraken"
+    },
     {
       "trade_id": "NEARUSDT_20261204_CB_001",
       "coin": "NEARUSDT",
@@ -5935,7 +5925,7 @@
       "reason": "The engine runs one trade per coin on Kraken and XRP already has one (XRPUSDT_20261203_CB_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-04T20:07:14Z",
-      "last_seen_iso": "2026-12-05T12:17:18Z"
+      "last_seen_iso": "2026-12-05T13:17:17Z"
     },
     {
       "trade_id": "UNIUSDT_20261125_CJ_001",
@@ -6096,15 +6086,15 @@
   ],
   "tp1_hits_open": [],
   "stats": {
-    "realized_pnl_usd": -180.5,
-    "realized_pnl_pct": -0.28,
+    "realized_pnl_usd": -229.43,
+    "realized_pnl_pct": -0.36,
     "peak_capital_usd": 2458.61,
     "peak_concurrent": 13,
     "peak_date": "2026-12-02",
     "deployed_trades": 415,
-    "return_on_peak_pct": -7.34,
-    "win_rate_pct": 38.4,
-    "closed_count": 414,
+    "return_on_peak_pct": -9.33,
+    "win_rate_pct": 38.3,
+    "closed_count": 415,
     "per_system": {
       "Braam": {
         "realized_pnl_usd": 437.73,
@@ -6112,9 +6102,9 @@
         "closed_count": 189
       },
       "John": {
-        "realized_pnl_usd": -473.16,
-        "win_rate_pct": 32.7,
-        "closed_count": 223
+        "realized_pnl_usd": -522.09,
+        "win_rate_pct": 32.6,
+        "closed_count": 224
       },
       "Mong": {
         "realized_pnl_usd": -145.07,
@@ -6158,15 +6148,15 @@
         "live_rehearsal_count": 68
       },
       "kraken": {
-        "realized_pnl_usd": 401.03,
-        "realized_pnl_pct": 4.26,
+        "realized_pnl_usd": 352.1,
+        "realized_pnl_pct": 3.65,
         "peak_capital_usd": 2458.61,
         "peak_concurrent": 13,
         "peak_date": "2026-12-02",
         "deployed_trades": 48,
-        "return_on_peak_pct": 16.31,
-        "win_rate_pct": 48.9,
-        "closed_count": 47,
+        "return_on_peak_pct": 14.32,
+        "win_rate_pct": 47.9,
+        "closed_count": 48,
         "per_system": {
           "Braam": {
             "realized_pnl_usd": 571.36,
@@ -6174,9 +6164,9 @@
             "closed_count": 27
           },
           "John": {
-            "realized_pnl_usd": -170.33,
-            "win_rate_pct": 20.0,
-            "closed_count": 20
+            "realized_pnl_usd": -219.26,
+            "win_rate_pct": 19.0,
+            "closed_count": 21
           }
         },
         "live_trade_count_total": 58,
@@ -6189,29 +6179,42 @@
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-05T12:07Z",
-    "checked": 11,
-    "in_parity": 11,
+    "checked": 10,
+    "in_parity": 10,
     "drifting": []
   },
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-05T12:07Z",
-    "checked": 11,
-    "in_parity": 11,
+    "checked": 10,
+    "in_parity": 10,
     "drifting": []
   },
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-05T12:07Z",
-    "checked": 11,
-    "in_parity": 11,
+    "checked": 10,
+    "in_parity": 10,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-05T12:17:34Z",
+    "updated_iso": "2026-12-05T13:17:35Z",
     "trades": [
+      {
+        "trade_id": "NEARUSDT_20261205_CJ_001",
+        "coin": "NEARUSDT",
+        "direction": "Long",
+        "trading_system": "John",
+        "kraken": {
+          "status": "CLOSED",
+          "ret_pct": -21.917,
+          "pnl_usd": -48.9346,
+          "margin_usd": 223.2678
+        },
+        "mexc": null
+      },
       {
         "trade_id": "BTCUSDT_20261205_CJ_001",
         "coin": "BTCUSDT",
@@ -6222,19 +6225,6 @@
           "ret_pct": null,
           "pnl_usd": null,
           "margin_usd": 223.55
-        },
-        "mexc": null
-      },
-      {
-        "trade_id": "NEARUSDT_20261205_CJ_001",
-        "coin": "NEARUSDT",
-        "direction": "Long",
-        "trading_system": "John",
-        "kraken": {
-          "status": "OPEN",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 223.2678
         },
         "mexc": null
       },
