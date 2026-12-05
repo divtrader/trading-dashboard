@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-05T06:57:31Z",
+  "last_updated_iso": "2026-12-05T07:04:52Z",
   "freshness": {
-    "engine_run_iso": "2026-12-05T06:57:14Z",
+    "engine_run_iso": "2026-12-05T07:04:34Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2026-12-05T06:05:00Z",
+    "feed_generated_iso": "2026-12-05T07:04:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-05T06:57:31Z",
+    "published_iso": "2026-12-05T07:04:52Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": -1.0218,
-    "equity": 4476.427,
-    "available": 3742.391,
+    "unrealized_pnl": -1.2952,
+    "equity": 4476.4659,
+    "available": 3742.43,
     "position_margin": 66.9803
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "17s ago",
+      "value": "18s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "52 min old",
+      "value": "52s old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,476.43",
+      "value": "$4,476.47",
       "status": "ok",
       "action": null
     },
@@ -461,8 +461,8 @@
       "direction": "Long",
       "entry_price": 2.81426781,
       "sl": 2.6180341,
-      "tp1": 3.27331281,
-      "tp2": 3.54793181,
+      "tp1": 3.012,
+      "tp2": 3.441,
       "capital_usd": 223.27,
       "leverage": 3,
       "trading_system": "John",
@@ -1905,7 +1905,7 @@
       "reason": "The engine runs one trade per coin on Kraken and XRP already has one (XRPUSDT_20261203_CB_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-04T20:07:14Z",
-      "last_seen_iso": "2026-12-05T06:57:14Z"
+      "last_seen_iso": "2026-12-05T07:04:34Z"
     },
     {
       "trade_id": "UNIUSDT_20261125_CJ_001",
@@ -2094,7 +2094,7 @@
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-05T06:05Z",
+    "feed_generated_utc": "2026-12-05T07:04Z",
     "checked": 12,
     "in_parity": 12,
     "drifting": []
@@ -2102,7 +2102,7 @@
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-05T06:05Z",
+    "feed_generated_utc": "2026-12-05T07:04Z",
     "checked": 12,
     "in_parity": 12,
     "drifting": []
@@ -2110,13 +2110,13 @@
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-05T06:05Z",
+    "feed_generated_utc": "2026-12-05T07:04Z",
     "checked": 12,
     "in_parity": 12,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-05T06:57:31Z",
+    "updated_iso": "2026-12-05T07:04:52Z",
     "trades": [
       {
         "trade_id": "BTCUSDT_20261205_CJ_001",
