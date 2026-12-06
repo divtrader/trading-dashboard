@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-06T06:06:49Z",
+  "last_updated_iso": "2026-12-06T08:06:49Z",
   "mexc_account": null,
   "order_levels": {
     "checked": 0,
@@ -61,7 +61,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (1518 records)",
+      "value": "OK (1520 records)",
       "status": "ok",
       "action": null
     },
@@ -128,7 +128,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "OPEN",
-      "price_at_run": 0.5609,
+      "price_at_run": 0.5749,
       "date_activated": "2026-11-27",
       "time_activated_utc": "04:00",
       "date_opened": "2026-11-25",
@@ -230,7 +230,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.7407,
+      "price_at_run": 0.752,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-04",
@@ -298,7 +298,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 2.823,
+      "price_at_run": 2.87,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-05",
@@ -366,7 +366,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 437.76,
+      "price_at_run": 441.56,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-06",
@@ -386,35 +386,43 @@
       "rehearsal": true,
       "rehearsal_size_usd": 219.68,
       "rehearsal_vol": 144
+    },
+    {
+      "trade_id": "HBARUSDT_20261206_CJ_002",
+      "coin": "HBARUSDT",
+      "direction": "Long",
+      "entry_price": 0.0471795,
+      "sl": 0.0443189,
+      "tp1": 0.05900919,
+      "tp2": 0.06530192,
+      "capital_usd": 218.05,
+      "leverage": 3,
+      "trading_system": "John",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": 0.04861,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-06",
+      "time_opened_utc": "08:02",
+      "conviction": "MEDIUM",
+      "tp1_hit": false,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": false,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": true,
+      "rehearsal_size_usd": 218.05,
+      "rehearsal_vol": 13865
     }
   ],
   "recent_signals": [
-    {
-      "trade_id": "NEARUSDT_20261205_CJ_002",
-      "coin": "NEARUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "entry_price": 2.63638961,
-      "tp1": 3.03810293,
-      "sl": 2.42656519,
-      "conviction": "MEDIUM",
-      "track_only": false,
-      "iso": "2026-12-05T20:02:00Z",
-      "rehearsal": true
-    },
-    {
-      "trade_id": "ONDOUSDT_20261205_CB_001",
-      "coin": "ONDOUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 0.24491098,
-      "tp1": 0.20227336,
-      "sl": 0.26450175,
-      "conviction": "VERY HIGH",
-      "track_only": false,
-      "iso": "2026-12-05T20:02:00Z",
-      "rehearsal": true
-    },
     {
       "trade_id": "BNBUSDT_20261206_CJ_001",
       "coin": "BNBUSDT",
@@ -426,6 +434,19 @@
       "conviction": "MEDIUM",
       "track_only": false,
       "iso": "2026-12-06T04:02:00Z",
+      "rehearsal": true
+    },
+    {
+      "trade_id": "HBARUSDT_20261206_CJ_002",
+      "coin": "HBARUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "entry_price": 0.0471795,
+      "tp1": 0.05900919,
+      "sl": 0.0443189,
+      "conviction": "MEDIUM",
+      "track_only": false,
+      "iso": "2026-12-06T08:02:00Z",
       "rehearsal": true
     }
   ],
@@ -4290,8 +4311,8 @@
         "closed_count": 2
       }
     },
-    "live_trade_count_total": 574,
+    "live_trade_count_total": 575,
     "live_real_count": 504,
-    "live_rehearsal_count": 70
+    "live_rehearsal_count": 71
   }
 }
