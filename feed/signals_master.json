@@ -1,6 +1,6 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-07T06:06Z",
+  "generated_utc": "2026-12-07T08:06Z",
   "master": "braam",
   "retention_hours": 48,
   "trade_count": 30,
@@ -79,31 +79,6 @@
       "sl_mode": "breakeven",
       "feed_updated_utc": "2026-11-27T04:00Z",
       "activated_utc": "2026-11-27T04:00Z"
-    },
-    {
-      "trade_id": "UNIUSDT_20261203_CJ_001",
-      "coin": "UNIUSDT",
-      "direction": "Short",
-      "trading_system": "John",
-      "conviction": "MEDIUM",
-      "leverage": 3,
-      "entry_price": 4.98495441,
-      "entry_lo": 4.5016478,
-      "entry_hi": 5.14605661,
-      "sl": 5.13802151,
-      "tp1": 4.27083423,
-      "tp2": 3.49395697,
-      "status": "CANCELLED",
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": "Stale 26.0h \u2265 24h grace: Price $3.8190 is 30.5% below entry $4.9850",
-      "date_opened": "2026-12-03",
-      "time_opened_utc": "15:25",
-      "code_sha": "0e2250c989d4",
-      "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-05T08:02Z",
-      "activated_utc": null
     },
     {
       "trade_id": "XLMUSDT_20261203_CB_001",
@@ -693,7 +668,7 @@
       "sl": 1.16302258,
       "tp1": 0.96848488,
       "tp2": 0.70585891,
-      "status": "PENDING",
+      "status": "OPEN",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
@@ -702,8 +677,8 @@
       "time_opened_utc": "00:02",
       "code_sha": "aac735357eb9",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-07T00:02Z",
-      "activated_utc": null
+      "feed_updated_utc": "2026-12-07T06:40Z",
+      "activated_utc": "2026-12-07T06:40Z"
     },
     {
       "trade_id": "DOGEUSDT_20261207_CJ_001",
@@ -753,6 +728,31 @@
       "code_sha": "fd5787cbf97e",
       "sl_mode": "initial",
       "feed_updated_utc": "2026-12-07T06:02Z",
+      "activated_utc": null
+    },
+    {
+      "trade_id": "APTUSDT_20261207_CJ_003",
+      "coin": "APTUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "conviction": "MEDIUM",
+      "leverage": 3,
+      "entry_price": 0.35429206,
+      "entry_lo": 0.34858412,
+      "entry_hi": 0.37141588,
+      "sl": 0.33675933,
+      "tp1": 0.43824729,
+      "tp2": 0.48498191,
+      "status": "PENDING",
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "sl_hit": false,
+      "close_reason": null,
+      "date_opened": "2026-12-07",
+      "time_opened_utc": "08:02",
+      "code_sha": "4bf160562f8d",
+      "sl_mode": "initial",
+      "feed_updated_utc": "2026-12-07T08:02Z",
       "activated_utc": null
     }
   ]
