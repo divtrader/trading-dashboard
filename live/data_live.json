@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-07T12:17:44Z",
+  "last_updated_iso": "2026-12-07T13:17:55Z",
   "freshness": {
-    "engine_run_iso": "2026-12-07T12:17:19Z",
+    "engine_run_iso": "2026-12-07T13:17:23Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-07T12:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-07T12:17:44Z",
+    "published_iso": "2026-12-07T13:17:55Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,10 +18,10 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 11.0805,
-    "equity": 4279.7491,
-    "available": 3606.8229,
-    "position_margin": 261.559
+    "unrealized_pnl": 31.4155,
+    "equity": 4299.6293,
+    "available": 3626.8385,
+    "position_margin": 325.5693
   },
   "account_source": "live",
   "order_levels": {
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "25s ago",
+      "value": "32s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "11 min old",
+      "value": "71 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (110 records, 10 resting, 4 open, 52 closed)",
+      "value": "OK (110 records, 9 resting, 5 open, 52 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,279.75",
+      "value": "$4,299.63",
       "status": "ok",
       "action": null
     },
@@ -85,7 +85,7 @@
       "key": "orphan_orders",
       "tier": 1,
       "label": "Order reconciliation",
-      "value": "in sync (10 resting = journal)",
+      "value": "in sync (9 resting = journal)",
       "status": "ok",
       "action": null
     },
@@ -93,7 +93,7 @@
       "key": "position_protection",
       "tier": 1,
       "label": "Position protection",
-      "value": "all protected (4 open)",
+      "value": "all protected (5 open)",
       "status": "ok",
       "action": null
     },
@@ -395,31 +395,31 @@
       "sl": 1.26963149,
       "tp1": 1.521814,
       "tp2": 1.53773702,
-      "capital_usd": 213.66,
+      "capital_usd": 213.37,
       "leverage": 3,
       "trading_system": "John",
       "track_only": false,
-      "status": "PENDING",
+      "status": "OPEN",
       "price_at_run": null,
-      "date_activated": null,
-      "time_activated_utc": null,
+      "date_activated": "2026-12-07",
+      "time_activated_utc": "12:48",
       "date_opened": "2026-12-06",
       "time_opened_utc": "20:02",
       "conviction": "MEDIUM",
-      "tp1_hit": null,
+      "tp1_hit": false,
       "sl_moved_to_be": null,
       "pnl_tp1_realized_usd": null,
       "tp2_hit": null,
       "pnl_tp1_estimated": null,
-      "live_executed": null,
-      "live_entry_fill": null,
+      "live_executed": true,
+      "live_entry_fill": 1.3198,
       "live_exit_fill": null,
-      "live_entry_slippage_pct": null,
-      "live_fees_usd": null,
+      "live_entry_slippage_pct": 0.0,
+      "live_fees_usd": 0.0,
       "live_funding_usd": null,
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
-      "live_filled_ts": null
+      "live_filled_ts": "2026-12-07T12:48:31.814000+00:00"
     },
     {
       "trade_id": "LINKUSDT_20261207_CB_001",
@@ -635,6 +635,19 @@
     }
   ],
   "recent_opens": [
+    {
+      "trade_id": "CAKEUSDT_20261206_CJ_001",
+      "coin": "CAKEUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "entry_price": 1.31975,
+      "live_entry_fill": 1.3198,
+      "tp1_hit": false,
+      "iso": "2026-12-07T12:48:31Z",
+      "_iso_ms": 1796647711000,
+      "rehearsal": false,
+      "venue": "kraken"
+    },
     {
       "trade_id": "XRPUSDT_20261204_CJ_001",
       "coin": "XRPUSDT",
@@ -6293,7 +6306,7 @@
     "peak_capital_usd": 2458.61,
     "peak_concurrent": 13,
     "peak_date": "2026-12-02",
-    "deployed_trades": 423,
+    "deployed_trades": 424,
     "return_on_peak_pct": -15.77,
     "win_rate_pct": 38.0,
     "closed_count": 419,
@@ -6355,7 +6368,7 @@
         "peak_capital_usd": 2458.61,
         "peak_concurrent": 13,
         "peak_date": "2026-12-02",
-        "deployed_trades": 56,
+        "deployed_trades": 57,
         "return_on_peak_pct": 7.88,
         "win_rate_pct": 44.2,
         "closed_count": 52,
@@ -6402,8 +6415,21 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-07T12:17:44Z",
+    "updated_iso": "2026-12-07T13:17:55Z",
     "trades": [
+      {
+        "trade_id": "CAKEUSDT_20261206_CJ_001",
+        "coin": "CAKEUSDT",
+        "direction": "Long",
+        "trading_system": "John",
+        "kraken": {
+          "status": "OPEN",
+          "ret_pct": null,
+          "pnl_usd": null,
+          "margin_usd": 213.3677
+        },
+        "mexc": null
+      },
       {
         "trade_id": "XLMUSDT_20261207_CJ_001",
         "coin": "XLMUSDT",
@@ -6531,19 +6557,6 @@
           "ret_pct": null,
           "pnl_usd": null,
           "margin_usd": 213.78
-        },
-        "mexc": null
-      },
-      {
-        "trade_id": "CAKEUSDT_20261206_CJ_001",
-        "coin": "CAKEUSDT",
-        "direction": "Long",
-        "trading_system": "John",
-        "kraken": {
-          "status": "RESTING",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 213.66
         },
         "mexc": null
       },
