@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-07T07:17:42Z",
+  "last_updated_iso": "2026-12-07T08:07:40Z",
   "freshness": {
-    "engine_run_iso": "2026-12-07T07:17:20Z",
+    "engine_run_iso": "2026-12-07T08:07:09Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2026-12-07T06:06:00Z",
+    "feed_generated_iso": "2026-12-07T08:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-07T07:17:42Z",
+    "published_iso": "2026-12-07T08:07:40Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,15 +18,15 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 0.824,
-    "equity": 4270.6024,
-    "available": 3661.9902,
+    "unrealized_pnl": 1.3443,
+    "equity": 4271.0151,
+    "available": 3598.3309,
     "position_margin": 195.2976
   },
   "account_source": "live",
   "order_levels": {
-    "checked": 11,
-    "in_sync": 11,
+    "checked": 12,
+    "in_sync": 12,
     "drifted": [],
     "reconciling": [],
     "detail": []
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "22s ago",
+      "value": "31s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "71 min old",
+      "value": "1 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (106 records, 8 resting, 3 open, 52 closed)",
+      "value": "OK (107 records, 9 resting, 3 open, 52 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,270.60",
+      "value": "$4,271.02",
       "status": "ok",
       "action": null
     },
@@ -85,7 +85,7 @@
       "key": "orphan_orders",
       "tier": 1,
       "label": "Order reconciliation",
-      "value": "in sync (8 resting = journal)",
+      "value": "in sync (9 resting = journal)",
       "status": "ok",
       "action": null
     },
@@ -488,23 +488,44 @@
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
       "live_filled_ts": "2026-12-07T06:40:05.083000+00:00"
+    },
+    {
+      "trade_id": "APTUSDT_20261207_CJ_003",
+      "coin": "APTUSDT",
+      "direction": "Long",
+      "entry_price": 0.35429206,
+      "sl": 0.33675933,
+      "tp1": 0.43824729,
+      "tp2": 0.48498191,
+      "capital_usd": 213.57,
+      "leverage": 3,
+      "trading_system": "John",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": null,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-07",
+      "time_opened_utc": "08:02",
+      "conviction": "MEDIUM",
+      "tp1_hit": null,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": null,
+      "pnl_tp1_estimated": null,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": false,
+      "live_filled_ts": null
     }
   ],
   "dry_run_plans": [],
   "recent_signals": [
-    {
-      "trade_id": "CAKEUSDT_20261206_CJ_001",
-      "coin": "CAKEUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "entry_price": 1.31975,
-      "tp1": 1.521814,
-      "sl": 1.26963149,
-      "conviction": "MEDIUM",
-      "track_only": false,
-      "iso": "2026-12-06T20:02:00Z",
-      "rehearsal": true
-    },
     {
       "trade_id": "LINKUSDT_20261207_CB_001",
       "coin": "LINKUSDT",
@@ -519,16 +540,16 @@
       "rehearsal": true
     },
     {
-      "trade_id": "RENDERUSDT_20261207_CB_001",
-      "coin": "RENDERUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 1.09214908,
-      "tp1": 0.96848488,
-      "sl": 1.16302258,
-      "conviction": "HIGH",
+      "trade_id": "APTUSDT_20261207_CJ_003",
+      "coin": "APTUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "entry_price": 0.35429206,
+      "tp1": 0.43824729,
+      "sl": 0.33675933,
+      "conviction": "MEDIUM",
       "track_only": false,
-      "iso": "2026-12-07T00:02:00Z",
+      "iso": "2026-12-07T08:02:00Z",
       "rehearsal": true
     }
   ],
@@ -6003,14 +6024,6 @@
       "close_reason": "the feed cancelled it (CANCELLED: Stale 26.0h \u2265 24h grace: Price $0.7432 is 24.8",
       "iso": "2026-12-05T18:06:59Z",
       "venue": "kraken"
-    },
-    {
-      "coin": "UNIUSDT",
-      "direction": "Short",
-      "trading_system": "John",
-      "close_reason": "the feed cancelled it (CANCELLED: Stale 26.0h \u2265 24h grace: Price $3.8190 is 30.5",
-      "iso": "2026-12-05T08:07:15Z",
-      "venue": "kraken"
     }
   ],
   "recent_skips": [
@@ -6199,8 +6212,8 @@
         "closed_count": 2
       }
     },
-    "live_trade_count_total": 645,
-    "live_real_count": 567,
+    "live_trade_count_total": 646,
+    "live_real_count": 568,
     "live_rehearsal_count": 78,
     "by_venue": {
       "mexc": {
@@ -6256,8 +6269,8 @@
             "closed_count": 25
           }
         },
-        "live_trade_count_total": 63,
-        "live_real_count": 63,
+        "live_trade_count_total": 64,
+        "live_real_count": 64,
         "live_rehearsal_count": 0
       }
     }
@@ -6265,30 +6278,43 @@
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-07T06:06Z",
-    "checked": 11,
-    "in_parity": 11,
+    "feed_generated_utc": "2026-12-07T08:06Z",
+    "checked": 12,
+    "in_parity": 12,
     "drifting": []
   },
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-07T06:06Z",
-    "checked": 11,
-    "in_parity": 11,
+    "feed_generated_utc": "2026-12-07T08:06Z",
+    "checked": 12,
+    "in_parity": 12,
     "drifting": []
   },
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-07T06:06Z",
-    "checked": 11,
-    "in_parity": 11,
+    "feed_generated_utc": "2026-12-07T08:06Z",
+    "checked": 12,
+    "in_parity": 12,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-07T07:17:42Z",
+    "updated_iso": "2026-12-07T08:07:40Z",
     "trades": [
+      {
+        "trade_id": "APTUSDT_20261207_CJ_003",
+        "coin": "APTUSDT",
+        "direction": "Long",
+        "trading_system": "John",
+        "kraken": {
+          "status": "RESTING",
+          "ret_pct": null,
+          "pnl_usd": null,
+          "margin_usd": 213.57
+        },
+        "mexc": null
+      },
       {
         "trade_id": "RENDERUSDT_20261207_CB_001",
         "coin": "RENDERUSDT",
@@ -7680,5 +7706,5 @@
     "mexc",
     "kraken"
   ],
-  "mexc_history_last_updated_iso": "2026-12-07T06:06:26Z"
+  "mexc_history_last_updated_iso": "2026-12-07T08:06:44Z"
 }
