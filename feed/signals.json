@@ -1,6 +1,6 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-08T08:24Z",
+  "generated_utc": "2026-12-08T10:06Z",
   "master": "braam",
   "retention_hours": 48,
   "trade_count": 36,
@@ -90,19 +90,19 @@
       "entry_price": 0.8061183,
       "entry_lo": 0.7727634,
       "entry_hi": 0.8172366,
-      "sl": 0.83224898,
+      "sl": 0.8061,
       "tp1": 0.7097,
       "tp2": 0.6592,
       "status": "OPEN",
-      "tp1_hit": false,
+      "tp1_hit": true,
       "tp2_hit": false,
       "sl_hit": false,
       "close_reason": null,
       "date_opened": "2026-12-04",
       "time_opened_utc": "20:02",
       "code_sha": "2d89675b229c",
-      "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-07T08:36Z",
+      "sl_mode": "breakeven",
+      "feed_updated_utc": "2026-12-08T10:02Z",
       "activated_utc": "2026-12-07T08:36Z"
     },
     {
@@ -302,7 +302,7 @@
       "time_opened_utc": "08:02",
       "code_sha": "71654cfb2fb8",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-07T22:13Z",
+      "feed_updated_utc": "2026-12-08T10:02Z",
       "activated_utc": "2026-12-07T22:13Z"
     },
     {
@@ -718,7 +718,7 @@
       "sl": 0.09745231,
       "tp1": 0.1178,
       "tp2": 0.1347,
-      "status": "PENDING",
+      "status": "OPEN",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
@@ -727,8 +727,8 @@
       "time_opened_utc": "20:03",
       "code_sha": "3b58a23047ad",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-07T20:03Z",
-      "activated_utc": null
+      "feed_updated_utc": "2026-12-08T08:15Z",
+      "activated_utc": "2026-12-08T08:15Z"
     },
     {
       "trade_id": "DOGEUSDT_20261207_CJ_003",
@@ -868,16 +868,16 @@
       "sl": 0.11310774,
       "tp1": 0.1304128,
       "tp2": 0.14158452,
-      "status": "PENDING",
+      "status": "CANCELLED",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
-      "close_reason": null,
+      "close_reason": "BTC entered full BEAR regime and XLMUSDT has 82% BTC correlation \u2014 active Long not advised",
       "date_opened": "2026-12-08",
       "time_opened_utc": "08:02",
       "code_sha": "e5a23003b63f",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-08T08:02Z",
+      "feed_updated_utc": "2026-12-08T10:02Z",
       "activated_utc": null
     },
     {
@@ -893,16 +893,16 @@
       "sl": 0.3399191,
       "tp1": 0.4362891,
       "tp2": 0.4828149,
-      "status": "PENDING",
+      "status": "CANCELLED",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
-      "close_reason": null,
+      "close_reason": "BTC entered full BEAR regime and APTUSDT has 82% BTC correlation \u2014 active Long not advised",
       "date_opened": "2026-12-08",
       "time_opened_utc": "08:02",
       "code_sha": "e5a23003b63f",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-08T08:02Z",
+      "feed_updated_utc": "2026-12-08T10:02Z",
       "activated_utc": null
     }
   ]
