@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-08T21:18:19Z",
+  "last_updated_iso": "2026-12-08T22:07:53Z",
   "freshness": {
-    "engine_run_iso": "2026-12-08T21:17:45Z",
+    "engine_run_iso": "2026-12-08T22:07:19Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2026-12-08T20:06:00Z",
+    "feed_generated_iso": "2026-12-08T22:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-08T21:18:19Z",
+    "published_iso": "2026-12-08T22:07:53Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,15 +18,15 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": -40.3655,
-    "equity": 4214.3954,
-    "available": 3482.6849,
-    "position_margin": 386.8922
+    "unrealized_pnl": 3.6575,
+    "equity": 4203.8462,
+    "available": 3535.885,
+    "position_margin": 322.7812
   },
   "account_source": "live",
   "order_levels": {
-    "checked": 15,
-    "in_sync": 15,
+    "checked": 13,
+    "in_sync": 13,
     "drifted": [],
     "reconciling": [],
     "detail": []
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "72 min old",
+      "value": "1 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (125 records, 9 resting, 6 open, 54 closed)",
+      "value": "OK (125 records, 8 resting, 5 open, 55 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,214.40",
+      "value": "$4,203.85",
       "status": "ok",
       "action": null
     },
@@ -85,7 +85,7 @@
       "key": "orphan_orders",
       "tier": 1,
       "label": "Order reconciliation",
-      "value": "in sync (9 resting = journal)",
+      "value": "in sync (8 resting = journal)",
       "status": "ok",
       "action": null
     },
@@ -93,7 +93,7 @@
       "key": "position_protection",
       "tier": 1,
       "label": "Position protection",
-      "value": "all protected (6 open)",
+      "value": "all protected (5 open)",
       "status": "ok",
       "action": null
     },
@@ -101,7 +101,7 @@
       "key": "fee_tier",
       "tier": 1,
       "label": "Fee tier",
-      "value": "measured 0.035% per side",
+      "value": "measured 0.034% per side",
       "status": "ok",
       "action": null
     },
@@ -456,40 +456,6 @@
       "live_filled_ts": null
     },
     {
-      "trade_id": "ALGOUSDT_20261207_CJ_001",
-      "coin": "ALGOUSDT",
-      "direction": "Long",
-      "entry_price": 0.106325,
-      "sl": 0.09745231,
-      "tp1": 0.1178,
-      "tp2": 0.1347,
-      "capital_usd": 213.7,
-      "leverage": 3,
-      "trading_system": "John",
-      "track_only": false,
-      "status": "OPEN",
-      "price_at_run": null,
-      "date_activated": "2026-12-08",
-      "time_activated_utc": "08:15",
-      "date_opened": "2026-12-07",
-      "time_opened_utc": "20:03",
-      "conviction": "HIGH",
-      "tp1_hit": false,
-      "sl_moved_to_be": null,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": true,
-      "live_entry_fill": 0.10632,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": 0.0,
-      "live_fees_usd": 0.0,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
-      "rehearsal": false,
-      "live_filled_ts": "2026-12-08T08:15:12.959000+00:00"
-    },
-    {
       "trade_id": "DOGEUSDT_20261208_CJ_001",
       "coin": "DOGEUSDT",
       "direction": "Short",
@@ -590,40 +556,6 @@
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
       "live_filled_ts": "2026-12-08T17:24:15.144000+00:00"
-    },
-    {
-      "trade_id": "XLMUSDT_20261208_CJ_003",
-      "coin": "XLMUSDT",
-      "direction": "Long",
-      "entry_price": 0.11731304,
-      "sl": 0.11327047,
-      "tp1": 0.1304128,
-      "tp2": 0.14065907,
-      "capital_usd": 210.77,
-      "leverage": 3,
-      "trading_system": "John",
-      "track_only": false,
-      "status": "PENDING",
-      "price_at_run": null,
-      "date_activated": null,
-      "time_activated_utc": null,
-      "date_opened": "2026-12-08",
-      "time_opened_utc": "20:02",
-      "conviction": "MEDIUM",
-      "tp1_hit": null,
-      "sl_moved_to_be": null,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": null,
-      "live_entry_fill": null,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": null,
-      "live_fees_usd": null,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
-      "rehearsal": false,
-      "live_filled_ts": null
     }
   ],
   "dry_run_plans": [],
@@ -639,19 +571,6 @@
       "conviction": "MEDIUM",
       "track_only": false,
       "iso": "2026-12-08T16:02:00Z",
-      "rehearsal": false
-    },
-    {
-      "trade_id": "XLMUSDT_20261208_CJ_003",
-      "coin": "XLMUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "entry_price": 0.11731304,
-      "tp1": 0.1304128,
-      "sl": 0.11327047,
-      "conviction": "MEDIUM",
-      "track_only": false,
-      "iso": "2026-12-08T20:02:00Z",
       "rehearsal": false
     }
   ],
@@ -1971,16 +1890,32 @@
       "close_cause": null,
       "margin_usd": 220.8714,
       "leverage": 3
+    },
+    {
+      "trade_id": "ALGOUSDT_20261207_CJ_001",
+      "coin": "ALGOUSDT",
+      "direction": "Long",
+      "status": "STOPPED",
+      "pnl_usd": -55.0,
+      "close_reason": "stopped_out",
+      "date_closed": "2026-12-08",
+      "time_closed_utc": "21:31",
+      "trading_system": "John",
+      "live_entry_fill": 0.10632,
+      "live_exit_fill": 0.0973,
+      "live_entry_slippage_pct": 0.0,
+      "live_fees_usd": 0.4216,
+      "live_funding_usd": -0.1897,
+      "pnl_estimated": null,
+      "won": false,
+      "close_iso": "2026-12-08T21:31:19Z",
+      "rehearsal": false,
+      "close_cause": null,
+      "margin_usd": 213.7032,
+      "leverage": 3
     }
   ],
   "recent_cancels": [
-    {
-      "coin": "APTUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "close_reason": "the feed cancelled it (CANCELLED: BTC entered full BEAR regime and APTUSDT has 8",
-      "iso": "2026-12-06T22:06:46Z"
-    },
     {
       "coin": "APTUSDT",
       "direction": "Long",
@@ -2092,6 +2027,13 @@
       "trading_system": "John",
       "close_reason": "the feed cancelled it (CANCELLED: BTC entered full BEAR regime and APTUSDT has 8",
       "iso": "2026-12-08T14:07:14Z"
+    },
+    {
+      "coin": "XLMUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "close_reason": "the feed cancelled it (CANCELLED: BTC entered full BEAR regime and XLMUSDT has 8",
+      "iso": "2026-12-08T22:07:19Z"
     }
   ],
   "recent_skips": [
@@ -2254,15 +2196,15 @@
   ],
   "tp1_hits_open": [],
   "stats": {
-    "realized_pnl_usd": 179.67,
-    "realized_pnl_pct": 1.64,
+    "realized_pnl_usd": 124.67,
+    "realized_pnl_pct": 1.11,
     "peak_capital_usd": 2458.61,
     "peak_concurrent": 13,
     "peak_date": "2026-12-02",
     "deployed_trades": 60,
-    "return_on_peak_pct": 7.31,
-    "win_rate_pct": 44.4,
-    "closed_count": 54,
+    "return_on_peak_pct": 5.07,
+    "win_rate_pct": 43.6,
+    "closed_count": 55,
     "per_system": {
       "Braam": {
         "realized_pnl_usd": 548.27,
@@ -2270,49 +2212,62 @@
         "closed_count": 28
       },
       "John": {
-        "realized_pnl_usd": -368.6,
-        "win_rate_pct": 19.2,
-        "closed_count": 26
+        "realized_pnl_usd": -423.6,
+        "win_rate_pct": 18.5,
+        "closed_count": 27
       }
     },
-    "live_trade_count_total": 69,
-    "live_real_count": 69,
+    "live_trade_count_total": 68,
+    "live_real_count": 68,
     "live_rehearsal_count": 0
   },
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-08T20:06Z",
-    "checked": 15,
-    "in_parity": 15,
+    "feed_generated_utc": "2026-12-08T22:06Z",
+    "checked": 13,
+    "in_parity": 13,
     "drifting": []
   },
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-08T20:06Z",
-    "checked": 15,
-    "in_parity": 15,
+    "feed_generated_utc": "2026-12-08T22:06Z",
+    "checked": 13,
+    "in_parity": 13,
     "drifting": []
   },
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-08T20:06Z",
-    "checked": 15,
-    "in_parity": 15,
+    "feed_generated_utc": "2026-12-08T22:06Z",
+    "checked": 13,
+    "in_parity": 13,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-08T21:18:19Z",
+    "updated_iso": "2026-12-08T22:07:53Z",
     "trades": [
+      {
+        "trade_id": "ALGOUSDT_20261207_CJ_001",
+        "coin": "ALGOUSDT",
+        "direction": "Long",
+        "trading_system": "John",
+        "kraken": {
+          "status": "CLOSED",
+          "ret_pct": -25.738,
+          "pnl_usd": -55.0019,
+          "margin_usd": 213.7032
+        },
+        "mexc": null
+      },
       {
         "trade_id": "XLMUSDT_20261208_CJ_003",
         "coin": "XLMUSDT",
         "direction": "Long",
         "trading_system": "John",
         "kraken": {
-          "status": "RESTING",
+          "status": "CANCELLED",
           "ret_pct": null,
           "pnl_usd": null,
           "margin_usd": 210.77
@@ -2368,19 +2323,6 @@
           "ret_pct": null,
           "pnl_usd": null,
           "margin_usd": 213.48
-        },
-        "mexc": null
-      },
-      {
-        "trade_id": "ALGOUSDT_20261207_CJ_001",
-        "coin": "ALGOUSDT",
-        "direction": "Long",
-        "trading_system": "John",
-        "kraken": {
-          "status": "OPEN",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 213.7032
         },
         "mexc": null
       },
