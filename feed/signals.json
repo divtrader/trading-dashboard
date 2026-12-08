@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-08T20:06Z",
+  "generated_utc": "2026-12-08T22:06Z",
   "master": "braam",
   "retention_hours": 48,
-  "trade_count": 35,
+  "trade_count": 34,
   "trades": [
     {
       "trade_id": "SUIUSDT_20261125_CJ_001",
@@ -254,31 +254,6 @@
       "sl_mode": "initial",
       "feed_updated_utc": "2026-12-07T12:48Z",
       "activated_utc": "2026-12-07T12:48Z"
-    },
-    {
-      "trade_id": "APTUSDT_20261206_CJ_002",
-      "coin": "APTUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "conviction": "MEDIUM",
-      "leverage": 3,
-      "entry_price": 0.35397414,
-      "entry_lo": 0.34794828,
-      "entry_hi": 0.37205172,
-      "sl": 0.33426959,
-      "tp1": 0.44193408,
-      "tp2": 0.48906186,
-      "status": "CANCELLED",
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": "BTC entered full BEAR regime and APTUSDT has 82% BTC correlation \u2014 active Long not advised",
-      "date_opened": "2026-12-06",
-      "time_opened_utc": "20:02",
-      "code_sha": "f6e6eaa7a8f1",
-      "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-06T22:02Z",
-      "activated_utc": null
     },
     {
       "trade_id": "APTUSDT_20261207_CJ_001",
@@ -868,16 +843,16 @@
       "sl": 0.11327047,
       "tp1": 0.1304128,
       "tp2": 0.14065907,
-      "status": "PENDING",
+      "status": "CANCELLED",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
-      "close_reason": null,
+      "close_reason": "BTC entered full BEAR regime and XLMUSDT has 82% BTC correlation \u2014 active Long not advised",
       "date_opened": "2026-12-08",
       "time_opened_utc": "20:02",
       "code_sha": "0a96ce6a8d95",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-08T20:02Z",
+      "feed_updated_utc": "2026-12-08T22:02Z",
       "activated_utc": null
     }
   ]
