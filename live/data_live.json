@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-08T08:17:55Z",
+  "last_updated_iso": "2026-12-08T08:18:55Z",
   "freshness": {
-    "engine_run_iso": "2026-12-08T08:17:23Z",
+    "engine_run_iso": "2026-12-08T08:18:21Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2026-12-08T08:06:00Z",
+    "feed_generated_iso": "2026-12-08T08:17:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-08T08:17:55Z",
+    "published_iso": "2026-12-08T08:18:55Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 5.4685,
-    "equity": 4251.3407,
-    "available": 3452.3566,
+    "unrealized_pnl": 7.8505,
+    "equity": 4253.5466,
+    "available": 3454.5626,
     "position_margin": 389.6247
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "32s ago",
+      "value": "34s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "11 min old",
+      "value": "1 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,251.34",
+      "value": "$4,253.55",
       "status": "ok",
       "action": null
     },
@@ -155,8 +155,8 @@
       "direction": "Short",
       "entry_price": 0.8061183,
       "sl": 0.83224898,
-      "tp1": 0.65752365,
-      "tp2": 0.5603,
+      "tp1": 0.7912,
+      "tp2": 0.65752365,
       "capital_usd": 220.87,
       "leverage": 3,
       "trading_system": "John",
@@ -291,8 +291,8 @@
       "direction": "Long",
       "entry_price": 0.04929795,
       "sl": 0.04707137,
-      "tp1": 0.05869669,
-      "tp2": 0.0649561,
+      "tp1": 0.05507,
+      "tp2": 0.05899,
       "capital_usd": 218.61,
       "leverage": 3,
       "trading_system": "John",
@@ -6451,126 +6451,27 @@
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-08T08:17Z",
     "checked": 15,
-    "in_parity": 13,
-    "drifting": [
-      {
-        "trade_id": "XRPUSDT_20261204_CJ_001",
-        "coin": "XRP",
-        "fields": [
-          {
-            "field": "tp1",
-            "journal": 0.65752365,
-            "feed": 0.7912
-          },
-          {
-            "field": "tp2",
-            "journal": 0.5603,
-            "feed": 0.65752365
-          }
-        ]
-      },
-      {
-        "trade_id": "HBARUSDT_20261206_CJ_002",
-        "coin": "HBAR",
-        "fields": [
-          {
-            "field": "tp1",
-            "journal": 0.05869669,
-            "feed": 0.05507
-          },
-          {
-            "field": "tp2",
-            "journal": 0.0649561,
-            "feed": 0.05899
-          }
-        ]
-      }
-    ]
+    "in_parity": 15,
+    "drifting": []
   },
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-08T08:17Z",
     "checked": 15,
-    "in_parity": 13,
-    "drifting": [
-      {
-        "trade_id": "XRPUSDT_20261204_CJ_001",
-        "coin": "XRP",
-        "fields": [
-          {
-            "field": "tp1",
-            "journal": 0.65752365,
-            "feed": 0.7912
-          },
-          {
-            "field": "tp2",
-            "journal": 0.5603,
-            "feed": 0.65752365
-          }
-        ]
-      },
-      {
-        "trade_id": "HBARUSDT_20261206_CJ_002",
-        "coin": "HBAR",
-        "fields": [
-          {
-            "field": "tp1",
-            "journal": 0.05869669,
-            "feed": 0.05507
-          },
-          {
-            "field": "tp2",
-            "journal": 0.0649561,
-            "feed": 0.05899
-          }
-        ]
-      }
-    ]
+    "in_parity": 15,
+    "drifting": []
   },
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-08T08:17Z",
     "checked": 15,
-    "in_parity": 13,
-    "drifting": [
-      {
-        "trade_id": "XRPUSDT_20261204_CJ_001",
-        "coin": "XRP",
-        "fields": [
-          {
-            "field": "tp1",
-            "journal": 0.65752365,
-            "feed": 0.7912
-          },
-          {
-            "field": "tp2",
-            "journal": 0.5603,
-            "feed": 0.65752365
-          }
-        ]
-      },
-      {
-        "trade_id": "HBARUSDT_20261206_CJ_002",
-        "coin": "HBAR",
-        "fields": [
-          {
-            "field": "tp1",
-            "journal": 0.05869669,
-            "feed": 0.05507
-          },
-          {
-            "field": "tp2",
-            "journal": 0.0649561,
-            "feed": 0.05899
-          }
-        ]
-      }
-    ]
+    "in_parity": 15,
+    "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-08T08:17:55Z",
+    "updated_iso": "2026-12-08T08:18:55Z",
     "trades": [
       {
         "trade_id": "ALGOUSDT_20261207_CJ_001",
