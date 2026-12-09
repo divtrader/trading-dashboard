@@ -1,37 +1,37 @@
 {
-  "generated_at_utc": "2026-12-08T22:06:49+00:00",
+  "generated_at_utc": "2026-12-09T00:06:53+00:00",
   "all_time": {
-    "total_trades": 950,
+    "total_trades": 951,
     "wins": 321,
-    "losses": 629,
+    "losses": 630,
     "win_rate": 33.8,
-    "total_pnl_usd": 1708.83,
-    "avg_pnl_usd": 1.8,
+    "total_pnl_usd": 1683.38,
+    "avg_pnl_usd": 1.77,
     "best_usd": 104.17,
     "worst_usd": -44.29,
     "avg_win_usd": 21.3,
-    "avg_loss_usd": -8.53,
-    "expectancy_usd": 1.8,
+    "avg_loss_usd": -8.56,
+    "expectancy_usd": 1.77,
     "profit_factor": 1.32,
     "longest_win_streak": 13,
     "longest_loss_streak": 15,
-    "current_streak_type": "win",
+    "current_streak_type": "loss",
     "current_streak_count": 1,
-    "avg_hold_hours": 63.8,
+    "avg_hold_hours": 63.7,
     "median_hold_hours": 29.7
   },
   "by_system": {
     "John": {
-      "n": 621,
+      "n": 622,
       "wins": 176,
       "wr": 28.3,
-      "pnl": 812.76,
-      "avg": 1.31,
+      "pnl": 787.31,
+      "avg": 1.27,
       "inception": "2026-04-25",
-      "days_active": 227,
-      "pnl_per_day": 3.58,
+      "days_active": 228,
+      "pnl_per_day": 3.45,
       "status": "active",
-      "open": 8,
+      "open": 7,
       "pending": 5
     },
     "Braam": {
@@ -41,11 +41,11 @@
       "pnl": 1023.32,
       "avg": 3.41,
       "inception": "2026-05-01",
-      "days_active": 221,
-      "pnl_per_day": 4.63,
+      "days_active": 222,
+      "pnl_per_day": 4.61,
       "status": "active",
       "open": 3,
-      "pending": 8
+      "pending": 9
     },
     "Mong": {
       "n": 6,
@@ -54,8 +54,8 @@
       "pnl": -172.49,
       "avg": -28.75,
       "inception": "2026-09-28",
-      "days_active": 71,
-      "pnl_per_day": -2.43,
+      "days_active": 72,
+      "pnl_per_day": -2.4,
       "status": "active",
       "open": 0,
       "pending": 0
@@ -75,36 +75,36 @@
     {
       "name": "John",
       "inception": "2026-04-25",
-      "days_active": 227,
-      "closed": 621,
+      "days_active": 228,
+      "closed": 622,
       "wins": 176,
       "wr": 28.3,
-      "pnl": 812.76,
-      "pnl_per_day": 3.58,
-      "open": 8,
+      "pnl": 787.31,
+      "pnl_per_day": 3.45,
+      "open": 7,
       "pending": 5
     },
     {
       "name": "Braam",
       "inception": "2026-05-01",
-      "days_active": 221,
+      "days_active": 222,
       "closed": 300,
       "wins": 136,
       "wr": 45.3,
       "pnl": 1023.32,
-      "pnl_per_day": 4.63,
+      "pnl_per_day": 4.61,
       "open": 3,
-      "pending": 8
+      "pending": 9
     },
     {
       "name": "Mong",
       "inception": "2026-09-28",
-      "days_active": 71,
+      "days_active": 72,
       "closed": 6,
       "wins": 0,
       "wr": 0.0,
       "pnl": -172.49,
-      "pnl_per_day": -2.43,
+      "pnl_per_day": -2.4,
       "open": 0,
       "pending": 0
     }
@@ -176,11 +176,11 @@
     },
     {
       "month": "2026-12",
-      "n": 58,
+      "n": 59,
       "wins": 33,
-      "wr": 56.9,
-      "pnl": 836.72,
-      "cumulative_pnl": 1708.83
+      "wr": 55.9,
+      "pnl": 811.27,
+      "cumulative_pnl": 1683.38
     }
   ],
   "equity_curve": [
@@ -5883,6 +5883,12 @@
       "pnl": 33.18,
       "cumulative": 1708.83,
       "won": true
+    },
+    {
+      "iso": "2026-12-08T21:31:00+00:00",
+      "pnl": -25.45,
+      "cumulative": 1683.38,
+      "won": false
     }
   ],
   "benchmark": {
@@ -9688,6 +9694,10 @@
       {
         "iso": "2026-12-08",
         "pct": 85.441
+      },
+      {
+        "iso": "2026-12-08",
+        "pct": 84.169
       }
     ],
     "spx": [
@@ -9948,16 +9958,16 @@
         "pct": -4.967
       }
     ],
-    "ours_pct": 85.441,
+    "ours_pct": 84.169,
     "spx_pct": -4.967
   },
   "by_direction": {
     "Long": {
-      "n": 435,
+      "n": 436,
       "wins": 128,
       "wr": 29.4,
-      "pnl": 89.66,
-      "avg": 0.21
+      "pnl": 64.21,
+      "avg": 0.15
     },
     "Short": {
       "n": 515,
@@ -9983,20 +9993,20 @@
       "avg": 7.12
     },
     "HIGH": {
-      "n": 116,
+      "n": 117,
       "wins": 43,
-      "wr": 37.1,
-      "pnl": 518.47,
-      "avg": 4.47
+      "wr": 36.8,
+      "pnl": 493.02,
+      "avg": 4.21
     }
   },
   "by_entry_type": {
     "at_support": {
-      "n": 357,
+      "n": 358,
       "wins": 106,
-      "wr": 29.7,
-      "pnl": 67.87,
-      "avg": 0.19
+      "wr": 29.6,
+      "pnl": 42.42,
+      "avg": 0.12
     },
     "breakout_chase": {
       "n": 16,
@@ -10064,11 +10074,11 @@
       "avg": 1.62
     },
     "4": {
-      "n": 259,
+      "n": 260,
       "wins": 94,
-      "wr": 36.3,
-      "pnl": 393.31,
-      "avg": 1.52
+      "wr": 36.2,
+      "pnl": 367.86,
+      "avg": 1.41
     },
     "3": {
       "n": 337,
@@ -10101,11 +10111,11 @@
   },
   "by_session": {
     "europe": {
-      "n": 401,
+      "n": 402,
       "wins": 133,
-      "wr": 33.2,
-      "pnl": 253.41,
-      "avg": 0.63
+      "wr": 33.1,
+      "pnl": 227.96,
+      "avg": 0.57
     },
     "asia": {
       "n": 257,
@@ -10124,11 +10134,11 @@
   },
   "by_audit_verdict": {
     "PASS": {
-      "n": 768,
+      "n": 769,
       "wins": 272,
       "wr": 35.4,
-      "pnl": 1864.69,
-      "avg": 2.43
+      "pnl": 1839.24,
+      "avg": 2.39
     },
     "DEGRADED": {
       "n": 149,
@@ -10168,11 +10178,11 @@
       "avg": 2.42
     },
     "Tuesday": {
-      "n": 119,
+      "n": 120,
       "wins": 41,
-      "wr": 34.5,
-      "pnl": -8.39,
-      "avg": -0.07
+      "wr": 34.2,
+      "pnl": -33.84,
+      "avg": -0.28
     },
     "Saturday": {
       "n": 107,
@@ -10205,11 +10215,11 @@
       "avg": -0.31
     },
     "8": {
-      "n": 87,
+      "n": 88,
       "wins": 25,
-      "wr": 28.7,
-      "pnl": -230.26,
-      "avg": -2.65
+      "wr": 28.4,
+      "pnl": -255.71,
+      "avg": -2.91
     },
     "7": {
       "n": 10,
@@ -10474,6 +10484,16 @@
   },
   "recent_closes": [
     {
+      "trade_id": "ALGOUSDT_20261207_CJ_001",
+      "coin": "ALGO",
+      "direction": "Long",
+      "system": "John",
+      "pnl_usd": -25.45,
+      "won": false,
+      "close_reason": "live Kraken exit: sl @ 0.0973",
+      "iso": "2026-12-08T21:31:00+00:00"
+    },
+    {
       "trade_id": "XRPUSDT_20261204_CJ_001",
       "coin": "XRP",
       "direction": "Short",
@@ -10562,25 +10582,15 @@
       "won": true,
       "close_reason": "SL hit",
       "iso": "2026-12-05T20:00:00+00:00"
-    },
-    {
-      "trade_id": "NEARUSDT_20261205_CJ_001",
-      "coin": "NEAR",
-      "direction": "Long",
-      "system": "John",
-      "pnl_usd": -21.78,
-      "won": false,
-      "close_reason": "live Kraken exit: sl @ 2.6100113445",
-      "iso": "2026-12-05T12:47:00+00:00"
     }
   ],
   "live_positions": {
-    "open_count": 11,
-    "open_long": 3,
+    "open_count": 10,
+    "open_long": 2,
     "open_short": 8,
-    "pending_count": 13,
-    "capital_open_usd": 1200.0,
-    "capital_pending_usd": 1600.0
+    "pending_count": 14,
+    "capital_open_usd": 1100.0,
+    "capital_pending_usd": 1750.0
   },
   "macro": {
     "vix": 21.83,
@@ -10592,13 +10602,13 @@
       21.83
     ],
     "vix_ma14": 24.36,
-    "dxy": 104.74,
+    "dxy": 104.75,
     "dxy_5d": [
       104.84,
       105.04,
       104.9,
       104.64,
-      104.74
+      104.75
     ],
     "dxy_ma14": 104.46,
     "btc_price_last_seen": 47684.17,
