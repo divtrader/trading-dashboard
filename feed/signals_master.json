@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-09T10:06Z",
+  "generated_utc": "2026-12-09T12:06Z",
   "master": "braam",
   "retention_hours": 48,
-  "trade_count": 33,
+  "trade_count": 34,
   "trades": [
     {
       "trade_id": "SUIUSDT_20261125_CJ_001",
@@ -193,16 +193,16 @@
       "sl": 0.04707137,
       "tp1": 0.05507,
       "tp2": 0.05899,
-      "status": "OPEN",
+      "status": "STOPPED",
       "tp1_hit": false,
       "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": null,
+      "sl_hit": true,
+      "close_reason": "live Kraken exit: sl @ 0.04704",
       "date_opened": "2026-12-06",
       "time_opened_utc": "08:02",
       "code_sha": "71654cfb2fb8",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-08T10:02Z",
+      "feed_updated_utc": "2026-12-09T09:25Z",
       "activated_utc": "2026-12-07T22:13Z"
     },
     {
@@ -828,6 +828,31 @@
       "code_sha": "6bc6446351cc",
       "sl_mode": "initial",
       "feed_updated_utc": "2026-12-09T10:02Z",
+      "activated_utc": null
+    },
+    {
+      "trade_id": "HBARUSDT_20261209_CJ_001",
+      "coin": "HBARUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "conviction": "MEDIUM",
+      "leverage": 3,
+      "entry_price": 0.04635596,
+      "entry_lo": 0.04571191,
+      "entry_hi": 0.04828809,
+      "sl": 0.04476314,
+      "tp1": 0.05289444,
+      "tp2": 0.05554386,
+      "status": "PENDING",
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "sl_hit": false,
+      "close_reason": null,
+      "date_opened": "2026-12-09",
+      "time_opened_utc": "12:02",
+      "code_sha": "5910590826f3",
+      "sl_mode": "initial",
+      "feed_updated_utc": "2026-12-09T12:02Z",
       "activated_utc": null
     }
   ]
