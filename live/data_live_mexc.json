@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-09T18:05:44Z",
+  "last_updated_iso": "2026-12-09T20:07:03Z",
   "mexc_account": null,
   "order_levels": {
     "checked": 0,
@@ -61,7 +61,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (1555 records)",
+      "value": "OK (1556 records)",
       "status": "ok",
       "action": null
     },
@@ -128,7 +128,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "OPEN",
-      "price_at_run": 0.5976,
+      "price_at_run": 0.5927,
       "date_activated": "2026-11-27",
       "time_activated_utc": "04:00",
       "date_opened": "2026-11-25",
@@ -196,7 +196,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 2.819,
+      "price_at_run": 2.785,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-05",
@@ -264,7 +264,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.04823,
+      "price_at_run": 0.04795,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-06",
@@ -332,7 +332,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.0492,
+      "price_at_run": 0.04876,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-08",
@@ -400,7 +400,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.04823,
+      "price_at_run": 0.04795,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-09",
@@ -420,6 +420,40 @@
       "rehearsal": true,
       "rehearsal_size_usd": 209.43,
       "rehearsal_vol": 13553
+    },
+    {
+      "trade_id": "APTUSDT_20261209_CJ_003",
+      "coin": "APTUSDT",
+      "direction": "Long",
+      "entry_price": 0.34463141,
+      "sl": 0.33236022,
+      "tp1": 0.43431191,
+      "tp2": 0.48062687,
+      "capital_usd": 208.72,
+      "leverage": 3,
+      "trading_system": "John",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": 0.3515,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-09",
+      "time_opened_utc": "20:02",
+      "conviction": "MEDIUM",
+      "tp1_hit": false,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": false,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": true,
+      "rehearsal_size_usd": 208.72,
+      "rehearsal_vol": 18168
     }
   ],
   "recent_signals": [
@@ -434,6 +468,19 @@
       "conviction": "MEDIUM",
       "track_only": false,
       "iso": "2026-12-09T12:02:00Z",
+      "rehearsal": true
+    },
+    {
+      "trade_id": "APTUSDT_20261209_CJ_003",
+      "coin": "APTUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "entry_price": 0.34463141,
+      "tp1": 0.43431191,
+      "sl": 0.33236022,
+      "conviction": "MEDIUM",
+      "track_only": false,
+      "iso": "2026-12-09T20:02:00Z",
       "rehearsal": true
     }
   ],
@@ -4284,8 +4331,8 @@
         "closed_count": 2
       }
     },
-    "live_trade_count_total": 597,
+    "live_trade_count_total": 598,
     "live_real_count": 504,
-    "live_rehearsal_count": 93
+    "live_rehearsal_count": 94
   }
 }
