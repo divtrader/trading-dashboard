@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:17:48Z",
+  "updated": "2026-12-09T15:17:53Z",
   "venue": "mexc+kraken",
   "positions": {
     "1414291495": {
@@ -8800,7 +8800,7 @@
         "891eb2bf-ac36-4f26-9581-8b241208a913",
         "72a92a2d-1507-423c-a525-e008e3534b34"
       ],
-      "unrealized_pnl": -1.6803384515567994,
+      "unrealized_pnl": -10.920196404950392,
       "fee_asset": [
         "usd"
       ],
@@ -8871,7 +8871,7 @@
       "fill_ids": [
         "ba6676d6-159e-4c1d-8fb0-d239d39c2b78"
       ],
-      "unrealized_pnl": -0.06856400870397793,
+      "unrealized_pnl": -9.217069967488008,
       "fee_asset": [
         "usd"
       ],
@@ -8922,7 +8922,7 @@
       "leverage": 3,
       "entry_price": 1.3198,
       "entry_size": 485.0,
-      "exit_size": 0,
+      "exit_size": 388.0,
       "opened_at": "2026-12-07T12:46:51Z",
       "closed_at": null,
       "close_price": null,
@@ -8930,10 +8930,10 @@
       "status": "OPEN",
       "close_reason": null,
       "close_fills": null,
-      "pnl_gross_usd": null,
+      "pnl_gross_usd": 20.4658,
       "pnl_usd": null,
       "tag": null,
-      "fees_usd": 0.128,
+      "fees_usd": 0.3943,
       "funding_usd": null,
       "fill_ids": [
         "918dc312-4b40-4534-848f-60043016c4ae",
@@ -8941,13 +8941,14 @@
         "7734c79d-3dd2-4b68-99cb-9ee0bbc2d984",
         "09c3242c-7788-43e7-add8-94d5e6682ac4",
         "433672fd-27f2-4eac-a1ab-0600d9fb83f7",
-        "4c67fd7a-3b5e-47f0-9192-eeb3aa9a7077"
+        "4c67fd7a-3b5e-47f0-9192-eeb3aa9a7077",
+        "5c5d6605-56e0-4b97-8a70-11ed4f2e35da",
+        "ae0a61d7-f413-41cf-bddc-f2c968eaa6a2"
       ],
-      "unrealized_pnl": 0.24274297764000008,
+      "unrealized_pnl": 2.073681463190046,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
       "venue": "kraken"
     },
     "HBARUSDT_20261206_CJ_002": {
@@ -9024,28 +9025,29 @@
       "leverage": 3,
       "entry_price": 0.7882,
       "entry_size": 806.0,
-      "exit_size": 0,
+      "exit_size": 806.0,
       "opened_at": "2026-12-08T17:24:15Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-09T14:48:19Z",
+      "close_price": 0.8241,
       "margin_usd": 211.763067,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": null,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.127,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "stopped_out",
+      "close_fills": 1,
+      "pnl_gross_usd": -28.9354,
+      "pnl_usd": -29.4116,
+      "tag": "LOSS",
+      "fees_usd": 0.4591,
+      "funding_usd": -0.0171,
       "fill_ids": [
         "54c46efe-c5ff-4384-b07b-87fef0c33d51",
-        "e2edab06-d773-4e44-8ccc-cd98ce33114f"
+        "e2edab06-d773-4e44-8ccc-cd98ce33114f",
+        "d1d2a77e-397a-4f84-93fc-26fe47308e72"
       ],
       "unrealized_pnl": -16.38000067287999,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
+      "pnl_basis": "net",
       "venue": "kraken"
     },
     "CAKEUSDT_20261207_CB_001": {
@@ -9076,6 +9078,36 @@
         "usd"
       ],
       "pnl_basis": null,
+      "venue": "kraken"
+    },
+    "TAOUSDT_20261209_CB_001": {
+      "position_id": "TAOUSDT_20261209_CB_001",
+      "braam_trade_id": "TAOUSDT_20261209_CB_001",
+      "coin": "TAOUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 154.19,
+      "entry_size": 4.08,
+      "exit_size": 0,
+      "opened_at": "2026-12-09T14:54:09Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 209.6984,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.1258,
+      "funding_usd": null,
+      "fill_ids": [
+        "0f20992c-dd61-4164-adab-5a08604de773"
+      ],
+      "unrealized_pnl": 0.19976884130393502,
+      "fee_asset": [
+        "usd"
+      ],
       "venue": "kraken"
     }
   },
