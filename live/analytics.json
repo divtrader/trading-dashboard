@@ -1,38 +1,38 @@
 {
-  "generated_at_utc": "2026-12-09T09:17:51+00:00",
+  "generated_at_utc": "2026-12-09T10:07:26+00:00",
   "all_time": {
-    "total_trades": 422,
+    "total_trades": 423,
     "wins": 161,
-    "losses": 261,
-    "win_rate": 38.2,
-    "total_pnl_usd": -452.64,
-    "avg_pnl_usd": -1.07,
+    "losses": 262,
+    "win_rate": 38.1,
+    "total_pnl_usd": -483.1,
+    "avg_pnl_usd": -1.14,
     "best_usd": 81.75,
     "worst_usd": -78.7,
     "avg_win_usd": 21.1,
-    "avg_loss_usd": -14.75,
-    "expectancy_usd": -1.07,
+    "avg_loss_usd": -14.81,
+    "expectancy_usd": -1.14,
     "profit_factor": 0.88,
     "longest_win_streak": 8,
     "longest_loss_streak": 14,
     "current_streak_type": "loss",
-    "current_streak_count": 1,
-    "avg_hold_hours": 46.8,
-    "median_hold_hours": 25.6
+    "current_streak_count": 2,
+    "avg_hold_hours": 46.7,
+    "median_hold_hours": 25.9
   },
   "by_system": {
     "John": {
-      "n": 230,
+      "n": 231,
       "wins": 75,
-      "wr": 32.6,
-      "pnl": -727.59,
-      "avg": -3.16,
+      "wr": 32.5,
+      "pnl": -758.05,
+      "avg": -3.28,
       "inception": "2026-06-14",
       "days_active": 178,
-      "pnl_per_day": -4.09,
+      "pnl_per_day": -4.26,
       "status": "active",
-      "open": 3,
-      "pending": 4
+      "open": 2,
+      "pending": 3
     },
     "Braam": {
       "n": 190,
@@ -76,13 +76,13 @@
       "name": "John",
       "inception": "2026-06-14",
       "days_active": 178,
-      "closed": 230,
+      "closed": 231,
       "wins": 75,
-      "wr": 32.6,
-      "pnl": -727.59,
-      "pnl_per_day": -4.09,
-      "open": 3,
-      "pending": 4
+      "wr": 32.5,
+      "pnl": -758.05,
+      "pnl_per_day": -4.26,
+      "open": 2,
+      "pending": 3
     },
     {
       "name": "Braam",
@@ -160,11 +160,11 @@
     },
     {
       "month": "2026-12",
-      "n": 35,
+      "n": 36,
       "wins": 18,
-      "wr": 51.4,
-      "pnl": 276.79,
-      "cumulative_pnl": -452.64
+      "wr": 50.0,
+      "pnl": 246.33,
+      "cumulative_pnl": -483.1
     }
   ],
   "equity_curve": [
@@ -2699,6 +2699,12 @@
       "pnl": -54.99,
       "cumulative": -452.64,
       "won": false
+    },
+    {
+      "iso": "2026-12-09T09:25:00+00:00",
+      "pnl": -30.46,
+      "cumulative": -483.1,
+      "won": false
     }
   ],
   "benchmark": {
@@ -4392,10 +4398,14 @@
       {
         "iso": "2026-12-08",
         "pct": -27.257
+      },
+      {
+        "iso": "2026-12-09",
+        "pct": -29.091
       }
     ],
     "spx": [],
-    "ours_pct": -27.257,
+    "ours_pct": -29.091,
     "spx_pct": null
   },
   "by_direction": {
@@ -4407,20 +4417,20 @@
       "avg": 2.18
     },
     "Long": {
-      "n": 186,
+      "n": 187,
       "wins": 57,
-      "wr": 30.6,
-      "pnl": -966.61,
-      "avg": -5.2
+      "wr": 30.5,
+      "pnl": -997.07,
+      "avg": -5.33
     }
   },
   "by_conviction": {
     "MEDIUM": {
-      "n": 346,
+      "n": 347,
       "wins": 131,
-      "wr": 37.9,
-      "pnl": -725.59,
-      "avg": -2.1
+      "wr": 37.8,
+      "pnl": -756.05,
+      "avg": -2.18
     },
     "HIGH": {
       "n": 75,
@@ -4869,11 +4879,11 @@
     },
     {
       "coin": "HBAR",
-      "n": 22,
+      "n": 23,
       "wins": 9,
-      "wr": 40.9,
-      "pnl": -72.02,
-      "avg": -3.27
+      "wr": 39.1,
+      "pnl": -102.48,
+      "avg": -4.46
     }
   ],
   "best_trade": {
@@ -4899,6 +4909,16 @@
     "conviction": "HIGH"
   },
   "recent_closes": [
+    {
+      "trade_id": "HBARUSDT_20261206_CJ_002",
+      "coin": "HBAR",
+      "direction": "Long",
+      "system": "John",
+      "pnl_usd": -30.46,
+      "won": false,
+      "close_reason": "live Kraken exit: sl @ 0.04704",
+      "iso": "2026-12-09T09:25:00+00:00"
+    },
     {
       "trade_id": "ALGOUSDT_20261207_CJ_001",
       "coin": "ALGO",
@@ -4988,25 +5008,15 @@
       "won": true,
       "close_reason": "live Kraken exit: tp2 @ 2.8861116504854367",
       "iso": "2026-12-04T22:48:00+00:00"
-    },
-    {
-      "trade_id": "APTUSDT_20261204_CJ_001",
-      "coin": "APT",
-      "direction": "Long",
-      "system": "John",
-      "pnl_usd": -28.87,
-      "won": false,
-      "close_reason": "live Kraken exit: sl @ 0.3399241278761531",
-      "iso": "2026-12-04T22:46:00+00:00"
     }
   ],
   "live_positions": {
-    "open_count": 5,
-    "open_long": 2,
+    "open_count": 4,
+    "open_long": 1,
     "open_short": 3,
-    "pending_count": 10,
-    "capital_open_usd": 500,
-    "capital_pending_usd": 1000
+    "pending_count": 9,
+    "capital_open_usd": 400,
+    "capital_pending_usd": 900
   },
   "macro": {
     "btc_price_last_seen": 62410.67,
