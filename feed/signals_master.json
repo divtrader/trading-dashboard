@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-10T04:06Z",
+  "generated_utc": "2026-12-10T06:06Z",
   "master": "braam",
   "retention_hours": 48,
-  "trade_count": 27,
+  "trade_count": 26,
   "trades": [
     {
       "trade_id": "SUIUSDT_20261125_CJ_001",
@@ -356,31 +356,6 @@
       "activated_utc": null
     },
     {
-      "trade_id": "XLMUSDT_20261208_CJ_001",
-      "coin": "XLMUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "conviction": "MEDIUM",
-      "leverage": 3,
-      "entry_price": 0.1173559,
-      "entry_lo": 0.11401179,
-      "entry_hi": 0.12738821,
-      "sl": 0.11296076,
-      "tp1": 0.1304128,
-      "tp2": 0.14247848,
-      "status": "CANCELLED",
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": "BTC entered full BEAR regime and XLMUSDT has 82% BTC correlation \u2014 active Long not advised",
-      "date_opened": "2026-12-08",
-      "time_opened_utc": "04:02",
-      "code_sha": "f8d6f844187e",
-      "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-08T06:02Z",
-      "activated_utc": null
-    },
-    {
       "trade_id": "XLMUSDT_20261208_CJ_002",
       "coin": "XLMUSDT",
       "direction": "Long",
@@ -668,16 +643,16 @@
       "sl": 0.04587259,
       "tp1": 0.05384977,
       "tp2": 0.0574,
-      "status": "PENDING",
+      "status": "CANCELLED",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
-      "close_reason": null,
+      "close_reason": "BTC entered full BEAR regime and DOGEUSDT has 82% BTC correlation \u2014 active Long not advised",
       "date_opened": "2026-12-10",
       "time_opened_utc": "04:02",
       "code_sha": "7690cf2304d4",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-10T04:02Z",
+      "feed_updated_utc": "2026-12-10T06:02Z",
       "activated_utc": null
     }
   ]
