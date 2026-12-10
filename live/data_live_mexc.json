@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-10T10:06:40Z",
+  "last_updated_iso": "2026-12-10T12:06:35Z",
   "mexc_account": null,
   "order_levels": {
     "checked": 0,
@@ -61,7 +61,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (1558 records)",
+      "value": "OK (1560 records)",
       "status": "ok",
       "action": null
     },
@@ -128,7 +128,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "OPEN",
-      "price_at_run": 0.5923,
+      "price_at_run": 0.5949,
       "date_activated": "2026-11-27",
       "time_activated_utc": "04:00",
       "date_opened": "2026-11-25",
@@ -196,7 +196,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 2.747,
+      "price_at_run": 2.775,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-05",
@@ -264,7 +264,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.04827,
+      "price_at_run": 0.04849,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-06",
@@ -332,7 +332,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.04815,
+      "price_at_run": 0.04837,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-08",
@@ -400,7 +400,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.04827,
+      "price_at_run": 0.04849,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-09",
@@ -420,9 +420,57 @@
       "rehearsal": true,
       "rehearsal_size_usd": 209.43,
       "rehearsal_vol": 13281
+    },
+    {
+      "trade_id": "DOGEUSDT_20261210_CJ_002",
+      "coin": "DOGEUSDT",
+      "direction": "Long",
+      "entry_price": 0.0474164,
+      "sl": 0.04596869,
+      "tp1": 0.05285358,
+      "tp2": 0.0574,
+      "capital_usd": 208.61,
+      "leverage": 3,
+      "trading_system": "John",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": 0.04837,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-10",
+      "time_opened_utc": "12:02",
+      "conviction": "MEDIUM",
+      "tp1_hit": false,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": false,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": true,
+      "rehearsal_size_usd": 208.61,
+      "rehearsal_vol": 131
     }
   ],
-  "recent_signals": [],
+  "recent_signals": [
+    {
+      "trade_id": "DOGEUSDT_20261210_CJ_002",
+      "coin": "DOGEUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "entry_price": 0.0474164,
+      "tp1": 0.05285358,
+      "sl": 0.04596869,
+      "conviction": "MEDIUM",
+      "track_only": false,
+      "iso": "2026-12-10T12:02:00Z",
+      "rehearsal": true
+    }
+  ],
   "recent_opens": [],
   "recent_closes": [
     {
@@ -4277,8 +4325,8 @@
         "closed_count": 2
       }
     },
-    "live_trade_count_total": 600,
+    "live_trade_count_total": 601,
     "live_real_count": 504,
-    "live_rehearsal_count": 96
+    "live_rehearsal_count": 97
   }
 }
