@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-10T08:07:02Z",
+  "last_updated_iso": "2026-12-10T10:06:40Z",
   "mexc_account": null,
   "order_levels": {
     "checked": 0,
@@ -128,7 +128,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "OPEN",
-      "price_at_run": 0.6044,
+      "price_at_run": 0.5923,
       "date_activated": "2026-11-27",
       "time_activated_utc": "04:00",
       "date_opened": "2026-11-25",
@@ -196,7 +196,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 2.832,
+      "price_at_run": 2.747,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-05",
@@ -264,7 +264,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.04897,
+      "price_at_run": 0.04827,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-06",
@@ -332,7 +332,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.04897,
+      "price_at_run": 0.04815,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-08",
@@ -400,7 +400,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.04897,
+      "price_at_run": 0.04827,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-09",
@@ -420,57 +420,9 @@
       "rehearsal": true,
       "rehearsal_size_usd": 209.43,
       "rehearsal_vol": 13281
-    },
-    {
-      "trade_id": "APTUSDT_20261210_CJ_001",
-      "coin": "APTUSDT",
-      "direction": "Long",
-      "entry_price": 0.35108131,
-      "sl": 0.33948083,
-      "tp1": 0.43134351,
-      "tp2": 0.47734191,
-      "capital_usd": 206.9,
-      "leverage": 3,
-      "trading_system": "John",
-      "track_only": false,
-      "status": "PENDING",
-      "price_at_run": 0.3607,
-      "date_activated": null,
-      "time_activated_utc": null,
-      "date_opened": "2026-12-10",
-      "time_opened_utc": "08:02",
-      "conviction": "MEDIUM",
-      "tp1_hit": false,
-      "sl_moved_to_be": null,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": false,
-      "live_executed": null,
-      "live_entry_fill": null,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": null,
-      "live_fees_usd": null,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
-      "rehearsal": true,
-      "rehearsal_size_usd": 206.9,
-      "rehearsal_vol": 17679
     }
   ],
-  "recent_signals": [
-    {
-      "trade_id": "APTUSDT_20261210_CJ_001",
-      "coin": "APTUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "entry_price": 0.35108131,
-      "tp1": 0.43134351,
-      "sl": 0.33948083,
-      "conviction": "MEDIUM",
-      "track_only": false,
-      "iso": "2026-12-10T08:02:00Z",
-      "rehearsal": true
-    }
-  ],
+  "recent_signals": [],
   "recent_opens": [],
   "recent_closes": [
     {
@@ -4276,18 +4228,18 @@
   ],
   "recent_cancels": [
     {
-      "coin": "APTUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "close_reason": "BTC entered full BEAR regime and APTUSDT has 82% BTC correlation \u2014 active Long n",
-      "iso": "2026-12-09T22:02:00Z"
-    },
-    {
       "coin": "DOGEUSDT",
       "direction": "Long",
       "trading_system": "John",
       "close_reason": "BTC entered full BEAR regime and DOGEUSDT has 82% BTC correlation \u2014 active Long ",
       "iso": "2026-12-10T06:02:00Z"
+    },
+    {
+      "coin": "APTUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "close_reason": "BTC entered full BEAR regime and APTUSDT has 82% BTC correlation \u2014 active Long n",
+      "iso": "2026-12-10T10:02:00Z"
     }
   ],
   "tp1_hits_open": [
