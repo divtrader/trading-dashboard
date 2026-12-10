@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-09T22:07:03Z",
+  "last_updated_iso": "2026-12-10T00:06:25Z",
   "mexc_account": null,
   "order_levels": {
     "checked": 0,
@@ -15,28 +15,28 @@
       "label": "MEXC AlgoTrading sub-account (live orders)",
       "name": "MEXC_ALGO_KEY",
       "expires": "2026-08-27",
-      "days_left": -104,
+      "days_left": -105,
       "status": "urgent"
     },
     {
       "label": "GitHub PAT (dashboard deploy)",
       "name": "DASHBOARD_PAT",
       "expires": "2126-01-01",
-      "days_left": 36182,
+      "days_left": 36181,
       "status": "ok"
     },
     {
       "label": "Google Drive OAuth (journal sync)",
       "name": "GDRIVE_OAUTH_TOKEN",
       "expires": "2126-01-01",
-      "days_left": 36182,
+      "days_left": 36181,
       "status": "ok"
     },
     {
       "label": "Telegram Bot (trade alerts)",
       "name": "TELEGRAM_TOKEN",
       "expires": "2126-01-01",
-      "days_left": 36182,
+      "days_left": 36181,
       "status": "ok"
     }
   ],
@@ -85,7 +85,7 @@
       "key": "apikey_MEXC_ALGO_KEY",
       "tier": 1,
       "label": "MEXC AlgoTrading sub-account (live orders)",
-      "value": "-104d left (2026-08-27)",
+      "value": "-105d left (2026-08-27)",
       "status": "urgent",
       "action": "Rotate key + update GitHub/Cloudflare secret."
     },
@@ -93,7 +93,7 @@
       "key": "apikey_DASHBOARD_PAT",
       "tier": 1,
       "label": "GitHub PAT (dashboard deploy)",
-      "value": "36182d left (2126-01-01)",
+      "value": "36181d left (2126-01-01)",
       "status": "ok",
       "action": null
     },
@@ -101,7 +101,7 @@
       "key": "apikey_GDRIVE_OAUTH_TOKEN",
       "tier": 1,
       "label": "Google Drive OAuth (journal sync)",
-      "value": "36182d left (2126-01-01)",
+      "value": "36181d left (2126-01-01)",
       "status": "ok",
       "action": null
     },
@@ -109,7 +109,7 @@
       "key": "apikey_TELEGRAM_TOKEN",
       "tier": 1,
       "label": "Telegram Bot (trade alerts)",
-      "value": "36182d left (2126-01-01)",
+      "value": "36181d left (2126-01-01)",
       "status": "ok",
       "action": null
     }
@@ -128,7 +128,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "OPEN",
-      "price_at_run": 0.5949,
+      "price_at_run": 0.5999,
       "date_activated": "2026-11-27",
       "time_activated_utc": "04:00",
       "date_opened": "2026-11-25",
@@ -196,7 +196,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 2.769,
+      "price_at_run": 2.804,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-05",
@@ -264,7 +264,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.04865,
+      "price_at_run": 0.04896,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-06",
@@ -332,7 +332,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.04906,
+      "price_at_run": 0.04927,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-08",
@@ -400,7 +400,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.04865,
+      "price_at_run": 0.04896,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-09",
@@ -422,21 +422,7 @@
       "rehearsal_vol": 13553
     }
   ],
-  "recent_signals": [
-    {
-      "trade_id": "HBARUSDT_20261209_CJ_001",
-      "coin": "HBARUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "entry_price": 0.04635596,
-      "tp1": 0.05289444,
-      "sl": 0.04476314,
-      "conviction": "MEDIUM",
-      "track_only": false,
-      "iso": "2026-12-09T12:02:00Z",
-      "rehearsal": true
-    }
-  ],
+  "recent_signals": [],
   "recent_opens": [],
   "recent_closes": [
     {
