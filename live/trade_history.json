@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T07:17:50Z",
+  "updated": "2026-12-11T08:08:00Z",
   "venue": "mexc+kraken",
   "positions": {
     "1414291495": {
@@ -8800,7 +8800,7 @@
         "891eb2bf-ac36-4f26-9581-8b241208a913",
         "72a92a2d-1507-423c-a525-e008e3534b34"
       ],
-      "unrealized_pnl": 22.122931049740753,
+      "unrealized_pnl": 25.94030730341762,
       "fee_asset": [
         "usd"
       ],
@@ -8871,7 +8871,7 @@
       "fill_ids": [
         "ba6676d6-159e-4c1d-8fb0-d239d39c2b78"
       ],
-      "unrealized_pnl": 17.80383943148808,
+      "unrealized_pnl": 19.22518828227202,
       "fee_asset": [
         "usd"
       ],
@@ -8922,19 +8922,19 @@
       "leverage": 3,
       "entry_price": 1.3198,
       "entry_size": 485.0,
-      "exit_size": 388.0,
+      "exit_size": 485.0,
       "opened_at": "2026-12-07T12:46:51Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-11T08:03:54Z",
+      "close_price": 1.3617575258,
       "margin_usd": 213.367667,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": 20.4658,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.3943,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "tp1_breakeven",
+      "close_fills": 2,
+      "pnl_gross_usd": 20.3494,
+      "pnl_usd": 21.79992,
+      "tag": "WIN",
+      "fees_usd": 0.4583,
+      "funding_usd": 1.90882,
       "fill_ids": [
         "918dc312-4b40-4534-848f-60043016c4ae",
         "59a34f41-8a38-48c5-986e-b9ea2f8ca5ce",
@@ -8943,13 +8943,14 @@
         "433672fd-27f2-4eac-a1ab-0600d9fb83f7",
         "4c67fd7a-3b5e-47f0-9192-eeb3aa9a7077",
         "5c5d6605-56e0-4b97-8a70-11ed4f2e35da",
-        "ae0a61d7-f413-41cf-bddc-f2c968eaa6a2"
+        "ae0a61d7-f413-41cf-bddc-f2c968eaa6a2",
+        "6f991485-f9ae-4dfe-857b-1ba8a433770b"
       ],
       "unrealized_pnl": 13.936503364750074,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
+      "pnl_basis": "net",
       "venue": "kraken"
     },
     "HBARUSDT_20261206_CJ_002": {
@@ -9079,6 +9080,7 @@
         "usd"
       ],
       "pnl_basis": null,
+      "unrealized_pnl": 18.931011240760057,
       "venue": "kraken"
     },
     "TAOUSDT_20261209_CB_001": {
@@ -9105,7 +9107,7 @@
       "fill_ids": [
         "0f20992c-dd61-4164-adab-5a08604de773"
       ],
-      "unrealized_pnl": 47.6093303581728,
+      "unrealized_pnl": 51.46957379401438,
       "fee_asset": [
         "usd"
       ],
@@ -9170,7 +9172,7 @@
       "fill_ids": [
         "7f8d4f7c-0552-40dd-94fe-99231392d0c9"
       ],
-      "unrealized_pnl": -17.389983421440036,
+      "unrealized_pnl": -18.781691337360066,
       "fee_asset": [
         "usd"
       ],
@@ -9201,7 +9203,7 @@
       "fill_ids": [
         "507b73bb-9011-47fe-b4af-ae4ecb3321de"
       ],
-      "unrealized_pnl": 5.693170285500018,
+      "unrealized_pnl": 1.1862797162799796,
       "fee_asset": [
         "usd"
       ],
@@ -10936,6 +10938,24 @@
       "entry_price": 0.3305,
       "resting_at": "2026-12-11T04:06:59Z",
       "braam_trade_id": "APTUSDT_20261211_CJ_002",
+      "status": "RESTING"
+    },
+    "a36f1e45-b751-4114-9093-6f3107f845ec": {
+      "order_id": "a36f1e45-b751-4114-9093-6f3107f845ec",
+      "coin": "ETHUSDT",
+      "direction": "Short",
+      "entry_price": 1460.0,
+      "resting_at": "2026-12-11T08:07:25Z",
+      "braam_trade_id": "ETHUSDT_20261211_CB_001",
+      "status": "RESTING"
+    },
+    "a36f1e41-cab4-4de2-a65f-9a9ba8dfd2e2": {
+      "order_id": "a36f1e41-cab4-4de2-a65f-9a9ba8dfd2e2",
+      "coin": "BTCUSDT",
+      "direction": "Short",
+      "entry_price": 47536.0,
+      "resting_at": "2026-12-11T08:07:23Z",
+      "braam_trade_id": "BTCUSDT_20261211_CJ_001",
       "status": "RESTING"
     }
   },
