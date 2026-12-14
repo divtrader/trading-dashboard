@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-14T00:06Z",
+  "generated_utc": "2026-12-14T02:06Z",
   "master": "braam",
   "retention_hours": 48,
-  "trade_count": 42,
+  "trade_count": 41,
   "trades": [
     {
       "trade_id": "SUIUSDT_20261125_CJ_001",
@@ -428,31 +428,6 @@
       "code_sha": "d5a0468aae2c",
       "sl_mode": "initial",
       "feed_updated_utc": "2026-12-11T16:03Z",
-      "activated_utc": null
-    },
-    {
-      "trade_id": "UNIUSDT_20261212_CJ_001",
-      "coin": "UNIUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "conviction": "MEDIUM",
-      "leverage": 3,
-      "entry_price": 3.60832538,
-      "entry_lo": 3.47165076,
-      "entry_hi": 4.01834924,
-      "sl": 3.49157094,
-      "tp1": 3.9436324,
-      "tp2": 4.33885813,
-      "status": "CANCELLED",
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": "BTC entered full BEAR regime and UNIUSDT has 82% BTC correlation \u2014 active Long not advised",
-      "date_opened": "2026-12-12",
-      "time_opened_utc": "00:02",
-      "code_sha": "6174957366ab",
-      "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-12T02:02Z",
       "activated_utc": null
     },
     {
@@ -1018,16 +993,16 @@
       "sl": 0.75846922,
       "tp1": 0.83816145,
       "tp2": 0.90704451,
-      "status": "PENDING",
+      "status": "CANCELLED",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
-      "close_reason": null,
+      "close_reason": "BTC entered full BEAR regime and XRPUSDT has 91% BTC correlation \u2014 active Long not advised",
       "date_opened": "2026-12-14",
       "time_opened_utc": "00:02",
       "code_sha": "9ba4d1c0117e",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-14T00:02Z",
+      "feed_updated_utc": "2026-12-14T02:02Z",
       "activated_utc": null
     },
     {
@@ -1043,7 +1018,7 @@
       "sl": 5.92415448,
       "tp1": 5.48550716,
       "tp2": 4.56235907,
-      "status": "PENDING",
+      "status": "OPEN",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
@@ -1052,8 +1027,8 @@
       "time_opened_utc": "00:02",
       "code_sha": "9ba4d1c0117e",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-14T00:02Z",
-      "activated_utc": null
+      "feed_updated_utc": "2026-12-14T00:12Z",
+      "activated_utc": "2026-12-14T00:12Z"
     }
   ]
 }
