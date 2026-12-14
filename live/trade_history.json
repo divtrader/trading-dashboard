@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T16:17:58Z",
+  "updated": "2026-12-14T17:18:17Z",
   "venue": "mexc+kraken",
   "positions": {
     "1414291495": {
@@ -8800,7 +8800,7 @@
         "891eb2bf-ac36-4f26-9581-8b241208a913",
         "72a92a2d-1507-423c-a525-e008e3534b34"
       ],
-      "unrealized_pnl": 10.14516175540317,
+      "unrealized_pnl": 16.983730784304008,
       "fee_asset": [
         "usd"
       ],
@@ -8871,7 +8871,7 @@
       "fill_ids": [
         "ba6676d6-159e-4c1d-8fb0-d239d39c2b78"
       ],
-      "unrealized_pnl": 25.72410204516807,
+      "unrealized_pnl": 38.38744111446403,
       "fee_asset": [
         "usd"
       ],
@@ -9108,7 +9108,7 @@
       "fill_ids": [
         "0f20992c-dd61-4164-adab-5a08604de773"
       ],
-      "unrealized_pnl": -10.778536270113634,
+      "unrealized_pnl": 5.104602327923951,
       "fee_asset": [
         "usd"
       ],
@@ -9157,27 +9157,28 @@
       "leverage": 3,
       "entry_price": 2.6364,
       "entry_size": 252.0,
-      "exit_size": 0,
+      "exit_size": 252.0,
       "opened_at": "2026-12-10T21:20:42Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-14T16:33:23Z",
+      "close_price": 2.4244,
       "margin_usd": 221.4576,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": null,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.1329,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "stopped_out",
+      "close_fills": 1,
+      "pnl_gross_usd": -53.424,
+      "pnl_usd": -54.0621,
+      "tag": "LOSS",
+      "fees_usd": 0.4384,
+      "funding_usd": -0.1997,
       "fill_ids": [
-        "7f8d4f7c-0552-40dd-94fe-99231392d0c9"
+        "7f8d4f7c-0552-40dd-94fe-99231392d0c9",
+        "fb2501e2-256c-4ba1-8d64-26300b9c75fa"
       ],
       "unrealized_pnl": -44.960369983200025,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
+      "pnl_basis": "net",
       "venue": "kraken"
     },
     "HBARUSDT_20261209_CJ_001": {
@@ -9204,7 +9205,7 @@
       "fill_ids": [
         "507b73bb-9011-47fe-b4af-ae4ecb3321de"
       ],
-      "unrealized_pnl": 11.806683447979935,
+      "unrealized_pnl": 4.315647929060014,
       "fee_asset": [
         "usd"
       ],
@@ -9236,7 +9237,7 @@
         "4ae6d2ec-ab5f-4a1d-bdae-ce53f3895a36",
         "b9f85e8f-d288-4697-aac8-32943021650a"
       ],
-      "unrealized_pnl": -1.2153350443292081,
+      "unrealized_pnl": 8.229821113477428,
       "fee_asset": [
         "usd"
       ],
@@ -9272,7 +9273,7 @@
         "2a00dc8c-0206-4d34-bda5-dab3979a79e7",
         "c5565fdc-9789-4a64-8c27-85cdabe93834"
       ],
-      "unrealized_pnl": -0.3554587231769674,
+      "unrealized_pnl": 8.271817813287575,
       "fee_asset": [
         "usd"
       ],
@@ -9286,24 +9287,25 @@
       "direction": "Short",
       "leverage": 3,
       "entry_price": 0.09528,
-      "entry_size": 2838.0,
+      "entry_size": 6435.0,
       "exit_size": 0,
       "opened_at": "2026-12-14T16:17:52Z",
       "closed_at": null,
       "close_price": null,
-      "margin_usd": 90.13488,
+      "margin_usd": 204.3756,
       "status": "OPEN",
       "close_reason": null,
       "close_fills": null,
       "pnl_gross_usd": null,
       "pnl_usd": null,
       "tag": null,
-      "fees_usd": 0.0541,
+      "fees_usd": 0.1226,
       "funding_usd": null,
       "fill_ids": [
-        "f02ededd-9ca3-4a49-aa53-d4188531042e"
+        "f02ededd-9ca3-4a49-aa53-d4188531042e",
+        "1ac5c2b9-cd91-489a-8698-db45020115e3"
       ],
-      "unrealized_pnl": -0.013725334260007493,
+      "unrealized_pnl": 15.82768597410006,
       "resting_at": "2026-12-14T16:07:25Z",
       "fee_asset": [
         "usd"
@@ -11461,6 +11463,15 @@
       "entry_price": 1.3608,
       "resting_at": "2026-12-14T16:07:22Z",
       "braam_trade_id": "CAKEUSDT_20261212_CJ_001",
+      "status": "RESTING"
+    },
+    "a375ec03-ad3a-464d-b78d-27602342a5cc": {
+      "order_id": "a375ec03-ad3a-464d-b78d-27602342a5cc",
+      "coin": "LTCUSDT",
+      "direction": "Long",
+      "entry_price": 38.71,
+      "resting_at": "2026-12-14T17:17:41Z",
+      "braam_trade_id": "LTCUSDT_20261214_CJ_001",
       "status": "RESTING"
     }
   },
