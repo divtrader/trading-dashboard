@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-15T09:17:55Z",
+  "last_updated_iso": "2026-12-15T10:08:09Z",
   "freshness": {
-    "engine_run_iso": "2026-12-15T09:17:20Z",
+    "engine_run_iso": "2026-12-15T10:07:13Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2026-12-15T08:06:00Z",
+    "feed_generated_iso": "2026-12-15T10:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-15T09:17:55Z",
+    "published_iso": "2026-12-15T10:08:09Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 137.481,
-    "equity": 4246.6896,
-    "available": 3277.1596,
+    "unrealized_pnl": 128.8935,
+    "equity": 4237.835,
+    "available": 3204.7748,
     "position_margin": 379.0937
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "35s ago",
+      "value": "56s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "71 min old",
+      "value": "2 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (182 records, 12 resting, 8 open, 61 closed)",
+      "value": "OK (183 records, 12 resting, 8 open, 61 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,246.69",
+      "value": "$4,237.84",
       "status": "ok",
       "action": null
     },
@@ -109,7 +109,7 @@
       "key": "signals_skipped",
       "tier": 1,
       "label": "Feed trades not taken",
-      "value": "22 (9 margin cap, 6 coin slot taken, 3 coin not listed, 2 source past tp1)",
+      "value": "21 (8 margin cap, 6 coin slot taken, 3 coin not listed, 2 source past tp1)",
       "status": "info",
       "action": null
     }
@@ -762,23 +762,23 @@
       "live_filled_ts": null
     },
     {
-      "trade_id": "TAOUSDT_20261215_CJ_001",
-      "coin": "TAOUSDT",
-      "direction": "Long",
-      "entry_price": 137.85537187,
-      "sl": 133.59038534,
-      "tp1": 160.84831394,
-      "tp2": 168.21074374,
-      "capital_usd": 212.74,
+      "trade_id": "LTCUSDT_20261215_CB_001",
+      "coin": "LTCUSDT",
+      "direction": "Short",
+      "entry_price": 39.24227423,
+      "sl": 40.79122065,
+      "tp1": 36.23635267,
+      "tp2": 29.64626223,
+      "capital_usd": 211.81,
       "leverage": 3,
-      "trading_system": "John",
+      "trading_system": "Braam",
       "track_only": false,
       "status": "PENDING",
       "price_at_run": null,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-15",
-      "time_opened_utc": "00:02",
+      "time_opened_utc": "08:02",
       "conviction": "MEDIUM",
       "tp1_hit": null,
       "sl_moved_to_be": null,
@@ -798,19 +798,6 @@
   ],
   "dry_run_plans": [],
   "recent_signals": [
-    {
-      "trade_id": "TAOUSDT_20261215_CJ_001",
-      "coin": "TAOUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "entry_price": 137.85537187,
-      "tp1": 160.84831394,
-      "sl": 133.59038534,
-      "conviction": "MEDIUM",
-      "track_only": false,
-      "iso": "2026-12-15T00:02:00Z",
-      "rehearsal": true
-    },
     {
       "trade_id": "LTCUSDT_20261215_CB_001",
       "coin": "LTCUSDT",
@@ -864,19 +851,6 @@
       "_iso_ms": 1797207173000,
       "rehearsal": false,
       "venue": "kraken"
-    },
-    {
-      "trade_id": "HBARUSDT_20261211_CB_001",
-      "coin": "HBARUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 0.04806474,
-      "live_entry_fill": null,
-      "tp1_hit": false,
-      "iso": "2026-12-13T10:02:00Z",
-      "_iso_ms": 1797156120000,
-      "rehearsal": true,
-      "venue": "mexc"
     }
   ],
   "recent_closes": [
@@ -6347,6 +6321,22 @@
   ],
   "recent_cancels": [
     {
+      "coin": "TAOUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "close_reason": "the feed cancelled it (CANCELLED: Signal direction flipped to Short (5/8 signals",
+      "iso": "2026-12-15T10:07:13Z",
+      "venue": "kraken"
+    },
+    {
+      "coin": "TAOUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "close_reason": "Signal direction flipped to Short (5/8 signals) \u2014 original setup no longer valid",
+      "iso": "2026-12-15T10:02:00Z",
+      "venue": "mexc"
+    },
+    {
       "coin": "UNIUSDT",
       "direction": "Long",
       "trading_system": "John",
@@ -6453,18 +6443,6 @@
   ],
   "recent_skips": [
     {
-      "trade_id": "LTCUSDT_20261215_CB_001",
-      "coin": "LTCUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 39.24227423,
-      "reason_code": "margin_cap",
-      "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
-      "reason_short": "20-trade limit reached",
-      "iso": "2026-12-15T08:06:58Z",
-      "last_seen_iso": "2026-12-15T09:17:20Z"
-    },
-    {
       "trade_id": "UNIUSDT_20261215_CJ_002",
       "coin": "UNIUSDT",
       "direction": "Long",
@@ -6534,7 +6512,7 @@
       "reason": "THETA has no perpetual contract on Kraken.",
       "reason_short": "coin not on Kraken",
       "iso": "2026-12-12T04:07:00Z",
-      "last_seen_iso": "2026-12-15T09:17:20Z"
+      "last_seen_iso": "2026-12-15T10:07:13Z"
     },
     {
       "trade_id": "HBARUSDT_20261211_CB_001",
@@ -6546,7 +6524,7 @@
       "reason": "The engine runs one trade per coin on Kraken and HBAR already has one (HBARUSDT_20261206_CJ_003 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-11T04:06:46Z",
-      "last_seen_iso": "2026-12-15T09:17:20Z"
+      "last_seen_iso": "2026-12-15T10:07:13Z"
     },
     {
       "trade_id": "DOGEUSDT_20261211_CB_001",
@@ -6558,7 +6536,7 @@
       "reason": "The feed trade had already reached its first target before Kraken filled, so it was not taken.",
       "reason_short": "feed trade already past TP1",
       "iso": "2026-12-11T00:07:41Z",
-      "last_seen_iso": "2026-12-15T09:17:20Z"
+      "last_seen_iso": "2026-12-15T10:07:13Z"
     },
     {
       "trade_id": "UNIUSDT_20261125_CJ_001",
@@ -6836,37 +6814,50 @@
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-15T08:06Z",
-    "checked": 20,
-    "in_parity": 20,
+    "feed_generated_utc": "2026-12-15T10:06Z",
+    "checked": 19,
+    "in_parity": 19,
     "drifting": []
   },
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-15T08:06Z",
-    "checked": 20,
-    "in_parity": 20,
+    "feed_generated_utc": "2026-12-15T10:06Z",
+    "checked": 19,
+    "in_parity": 19,
     "drifting": []
   },
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-15T08:06Z",
-    "checked": 20,
-    "in_parity": 20,
+    "feed_generated_utc": "2026-12-15T10:06Z",
+    "checked": 19,
+    "in_parity": 19,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-15T09:17:55Z",
+    "updated_iso": "2026-12-15T10:08:09Z",
     "trades": [
+      {
+        "trade_id": "LTCUSDT_20261215_CB_001",
+        "coin": "LTCUSDT",
+        "direction": "Short",
+        "trading_system": "Braam",
+        "kraken": {
+          "status": "RESTING",
+          "ret_pct": null,
+          "pnl_usd": null,
+          "margin_usd": 211.81
+        },
+        "mexc": null
+      },
       {
         "trade_id": "TAOUSDT_20261215_CJ_001",
         "coin": "TAOUSDT",
         "direction": "Long",
         "trading_system": "John",
         "kraken": {
-          "status": "RESTING",
+          "status": "CANCELLED",
           "ret_pct": null,
           "pnl_usd": null,
           "margin_usd": 212.74
@@ -9239,5 +9230,5 @@
     "mexc",
     "kraken"
   ],
-  "mexc_history_last_updated_iso": "2026-12-15T08:06:39Z"
+  "mexc_history_last_updated_iso": "2026-12-15T10:06:50Z"
 }
