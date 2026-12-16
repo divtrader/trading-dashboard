@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-16T00:07:49Z",
+  "last_updated_iso": "2026-12-16T00:17:52Z",
   "freshness": {
-    "engine_run_iso": "2026-12-16T00:07:02Z",
+    "engine_run_iso": "2026-12-16T00:17:19Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-16T00:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-16T00:07:49Z",
+    "published_iso": "2026-12-16T00:17:52Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 161.121,
-    "equity": 4221.725,
-    "available": 3098.2237,
+    "unrealized_pnl": 157.7111,
+    "equity": 4218.3902,
+    "available": 3094.8888,
     "position_margin": 285.5737
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "47s ago",
+      "value": "33s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "1 min old",
+      "value": "11 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,221.73",
+      "value": "$4,218.39",
       "status": "ok",
       "action": null
     },
@@ -852,18 +852,6 @@
     }
   ],
   "recent_opens": [
-    {
-      "trade_id": "AVAXUSDT_20261214_CB_001",
-      "coin": "AVAXUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 5.75831205,
-      "live_entry_fill": 5.758,
-      "tp1_hit": true,
-      "iso": "2026-12-14T00:12:53Z",
-      "_iso_ms": 1797207173000,
-      "rehearsal": false
-    },
     {
       "trade_id": "ALGOUSDT_20261214_CB_001",
       "coin": "ALGOUSDT",
@@ -2523,7 +2511,7 @@
       "reason": "The engine runs one trade per coin on Kraken and HBAR already has one (HBARUSDT_20261206_CJ_003 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-11T04:06:46Z",
-      "last_seen_iso": "2026-12-16T00:07:02Z"
+      "last_seen_iso": "2026-12-16T00:17:19Z"
     },
     {
       "trade_id": "DOGEUSDT_20261211_CB_001",
@@ -2535,7 +2523,7 @@
       "reason": "The feed trade had already reached its first target before Kraken filled, so it was not taken.",
       "reason_short": "feed trade already past TP1",
       "iso": "2026-12-11T00:07:41Z",
-      "last_seen_iso": "2026-12-16T00:07:02Z"
+      "last_seen_iso": "2026-12-16T00:17:19Z"
     },
     {
       "trade_id": "UNIUSDT_20261125_CJ_001",
@@ -2765,7 +2753,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-16T00:07:49Z",
+    "updated_iso": "2026-12-16T00:17:52Z",
     "trades": [
       {
         "trade_id": "LTCUSDT_20261216_CJ_001",
