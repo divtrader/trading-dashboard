@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-16T20:06Z",
+  "generated_utc": "2026-12-16T22:07Z",
   "master": "braam",
   "retention_hours": 48,
-  "trade_count": 38,
+  "trade_count": 39,
   "trades": [
     {
       "trade_id": "SUIUSDT_20261125_CJ_001",
@@ -418,16 +418,16 @@
       "sl": 2.90212656,
       "tp1": 2.24589441,
       "tp2": 1.46137576,
-      "status": "PENDING",
+      "status": "CANCELLED",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
-      "close_reason": null,
+      "close_reason": "Stale 24.0h \u2265 24h grace: Price $2.2240 is 23.0% below entry $2.7353",
       "date_opened": "2026-12-11",
       "time_opened_utc": "16:03",
       "code_sha": "d5a0468aae2c",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-11T16:03Z",
+      "feed_updated_utc": "2026-12-16T22:02Z",
       "activated_utc": null
     },
     {
@@ -954,6 +954,31 @@
       "sl_mode": "initial",
       "feed_updated_utc": "2026-12-16T18:58Z",
       "activated_utc": "2026-12-16T18:58Z"
+    },
+    {
+      "trade_id": "ETHUSDT_20261216_CB_001",
+      "coin": "ETHUSDT",
+      "direction": "Short",
+      "trading_system": "Braam",
+      "conviction": "MEDIUM",
+      "leverage": 3,
+      "entry_price": 1401.3267515,
+      "entry_lo": 1394.32011775,
+      "entry_hi": 1408.33338526,
+      "sl": 1457.06758609,
+      "tp1": 1269.70383643,
+      "tp2": 1017.2358067,
+      "status": "PENDING",
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "sl_hit": false,
+      "close_reason": null,
+      "date_opened": "2026-12-16",
+      "time_opened_utc": "20:02",
+      "code_sha": "050704d0126a",
+      "sl_mode": "initial",
+      "feed_updated_utc": "2026-12-16T20:02Z",
+      "activated_utc": null
     }
   ]
 }
