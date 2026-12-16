@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-15T22:06:46Z",
+  "last_updated_iso": "2026-12-16T00:06:43Z",
   "mexc_account": null,
   "order_levels": {
     "checked": 0,
@@ -15,28 +15,28 @@
       "label": "MEXC AlgoTrading sub-account (live orders)",
       "name": "MEXC_ALGO_KEY",
       "expires": "2026-08-27",
-      "days_left": -110,
+      "days_left": -111,
       "status": "urgent"
     },
     {
       "label": "GitHub PAT (dashboard deploy)",
       "name": "DASHBOARD_PAT",
       "expires": "2126-01-01",
-      "days_left": 36176,
+      "days_left": 36175,
       "status": "ok"
     },
     {
       "label": "Google Drive OAuth (journal sync)",
       "name": "GDRIVE_OAUTH_TOKEN",
       "expires": "2126-01-01",
-      "days_left": 36176,
+      "days_left": 36175,
       "status": "ok"
     },
     {
       "label": "Telegram Bot (trade alerts)",
       "name": "TELEGRAM_TOKEN",
       "expires": "2126-01-01",
-      "days_left": 36176,
+      "days_left": 36175,
       "status": "ok"
     }
   ],
@@ -61,7 +61,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (1630 records)",
+      "value": "OK (1633 records)",
       "status": "ok",
       "action": null
     },
@@ -85,7 +85,7 @@
       "key": "apikey_MEXC_ALGO_KEY",
       "tier": 1,
       "label": "MEXC AlgoTrading sub-account (live orders)",
-      "value": "-110d left (2026-08-27)",
+      "value": "-111d left (2026-08-27)",
       "status": "urgent",
       "action": "Rotate key + update GitHub/Cloudflare secret."
     },
@@ -93,7 +93,7 @@
       "key": "apikey_DASHBOARD_PAT",
       "tier": 1,
       "label": "GitHub PAT (dashboard deploy)",
-      "value": "36176d left (2126-01-01)",
+      "value": "36175d left (2126-01-01)",
       "status": "ok",
       "action": null
     },
@@ -101,7 +101,7 @@
       "key": "apikey_GDRIVE_OAUTH_TOKEN",
       "tier": 1,
       "label": "Google Drive OAuth (journal sync)",
-      "value": "36176d left (2126-01-01)",
+      "value": "36175d left (2126-01-01)",
       "status": "ok",
       "action": null
     },
@@ -109,7 +109,7 @@
       "key": "apikey_TELEGRAM_TOKEN",
       "tier": 1,
       "label": "Telegram Bot (trade alerts)",
-      "value": "36176d left (2126-01-01)",
+      "value": "36175d left (2126-01-01)",
       "status": "ok",
       "action": null
     }
@@ -128,7 +128,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "OPEN",
-      "price_at_run": 0.5368,
+      "price_at_run": 0.5283,
       "date_activated": "2026-11-27",
       "time_activated_utc": "04:00",
       "date_opened": "2026-11-25",
@@ -162,7 +162,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.04542,
+      "price_at_run": 0.04488,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-06",
@@ -230,7 +230,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.04478,
+      "price_at_run": 0.04407,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-08",
@@ -298,7 +298,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 45144.56,
+      "price_at_run": 44352.7,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-11",
@@ -332,7 +332,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.7518,
+      "price_at_run": 0.7404,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-11",
@@ -358,7 +358,7 @@
       "coin": "DOGEUSDT",
       "direction": "Short",
       "entry_price": 0.04856026,
-      "sl": 0.04630059,
+      "sl": 0.04615842,
       "tp1": 0.04488937,
       "tp2": 0.03563416,
       "capital_usd": 149.16,
@@ -468,7 +468,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 3.872,
+      "price_at_run": 3.795,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-13",
@@ -604,7 +604,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.1,
+      "price_at_run": 0.0996,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-15",
@@ -638,7 +638,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.2801,
+      "price_at_run": 0.2793,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-15",
@@ -658,6 +658,40 @@
       "rehearsal": true,
       "rehearsal_size_usd": 200.47,
       "rehearsal_vol": 218
+    },
+    {
+      "trade_id": "LTCUSDT_20261216_CJ_001",
+      "coin": "LTCUSDT",
+      "direction": "Short",
+      "entry_price": 43.6625,
+      "sl": 44.72690057,
+      "tp1": 38.50955313,
+      "tp2": 32.94619886,
+      "capital_usd": 210.9,
+      "leverage": 3,
+      "trading_system": "John",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": 40.8,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-16",
+      "time_opened_utc": "00:02",
+      "conviction": "MEDIUM",
+      "tp1_hit": false,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": false,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": true,
+      "rehearsal_size_usd": 210.9,
+      "rehearsal_vol": 1449
     }
   ],
   "recent_signals": [
@@ -698,6 +732,19 @@
       "conviction": "MEDIUM",
       "track_only": false,
       "iso": "2026-12-15T20:02:00Z",
+      "rehearsal": true
+    },
+    {
+      "trade_id": "LTCUSDT_20261216_CJ_001",
+      "coin": "LTCUSDT",
+      "direction": "Short",
+      "trading_system": "John",
+      "entry_price": 43.6625,
+      "tp1": 38.50955313,
+      "sl": 44.72690057,
+      "conviction": "MEDIUM",
+      "track_only": false,
+      "iso": "2026-12-16T00:02:00Z",
       "rehearsal": true
     }
   ],
@@ -4575,8 +4622,8 @@
         "closed_count": 2
       }
     },
-    "live_trade_count_total": 656,
+    "live_trade_count_total": 657,
     "live_real_count": 504,
-    "live_rehearsal_count": 152
+    "live_rehearsal_count": 153
   }
 }

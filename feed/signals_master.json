@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-15T22:06Z",
+  "generated_utc": "2026-12-16T00:06Z",
   "master": "braam",
   "retention_hours": 48,
-  "trade_count": 38,
+  "trade_count": 39,
   "trades": [
     {
       "trade_id": "SUIUSDT_20261125_CJ_001",
@@ -243,16 +243,16 @@
       "sl": 0.04489344,
       "tp1": 0.05290378,
       "tp2": 0.05503,
-      "status": "OPEN",
+      "status": "STOPPED",
       "tp1_hit": false,
       "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": null,
+      "sl_hit": true,
+      "close_reason": "live Kraken exit: sl @ 0.04486",
       "date_opened": "2026-12-09",
       "time_opened_utc": "12:02",
       "code_sha": "5910590826f3",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-10T23:00Z",
+      "feed_updated_utc": "2026-12-16T00:01Z",
       "activated_utc": "2026-12-10T23:00Z"
     },
     {
@@ -340,7 +340,7 @@
       "entry_price": 0.04856026,
       "entry_lo": 0.04831746,
       "entry_hi": 0.04880306,
-      "sl": 0.04630059,
+      "sl": 0.04615842,
       "tp1": 0.04488937,
       "tp2": 0.03563416,
       "status": "OPEN",
@@ -953,6 +953,31 @@
       "code_sha": "7626e47b54f6",
       "sl_mode": "initial",
       "feed_updated_utc": "2026-12-15T20:02Z",
+      "activated_utc": null
+    },
+    {
+      "trade_id": "LTCUSDT_20261216_CJ_001",
+      "coin": "LTCUSDT",
+      "direction": "Short",
+      "trading_system": "John",
+      "conviction": "MEDIUM",
+      "leverage": 3,
+      "entry_price": 43.6625,
+      "entry_lo": 40.89861964,
+      "entry_hi": 44.58379345,
+      "sl": 44.72690057,
+      "tp1": 38.50955313,
+      "tp2": 32.94619886,
+      "status": "PENDING",
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "sl_hit": false,
+      "close_reason": null,
+      "date_opened": "2026-12-16",
+      "time_opened_utc": "00:02",
+      "code_sha": "14ea01421441",
+      "sl_mode": "initial",
+      "feed_updated_utc": "2026-12-16T00:02Z",
       "activated_utc": null
     }
   ]
