@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-16T19:18:04Z",
+  "last_updated_iso": "2026-12-16T20:07:42Z",
   "freshness": {
-    "engine_run_iso": "2026-12-16T19:17:21Z",
+    "engine_run_iso": "2026-12-16T20:07:05Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2026-12-16T18:06:00Z",
+    "feed_generated_iso": "2026-12-16T20:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-16T19:18:04Z",
+    "published_iso": "2026-12-16T20:07:42Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 116.9622,
-    "equity": 4184.529,
-    "available": 3093.9369,
+    "unrealized_pnl": 107.1495,
+    "equity": 4174.8148,
+    "available": 3084.2225,
     "position_margin": 316.9408
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "43s ago",
+      "value": "37s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "72 min old",
+      "value": "1 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,184.53",
+      "value": "$4,174.81",
       "status": "ok",
       "action": null
     },
@@ -109,7 +109,7 @@
       "key": "signals_skipped",
       "tier": 1,
       "label": "Feed trades not taken",
-      "value": "21 (8 margin cap, 5 coin slot taken, 3 coin not listed, 3 source past tp1)",
+      "value": "22 (9 margin cap, 5 coin slot taken, 3 coin not listed, 3 source past tp1)",
       "status": "info",
       "action": null
     }
@@ -2414,6 +2414,18 @@
   ],
   "recent_skips": [
     {
+      "trade_id": "ETHUSDT_20261214_CJ_001",
+      "coin": "ETHUSDT",
+      "direction": "Short",
+      "trading_system": "John",
+      "entry_price": 1526.83934611,
+      "reason_code": "margin_cap",
+      "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
+      "reason_short": "20-trade limit reached",
+      "iso": "2026-12-16T20:07:05Z",
+      "last_seen_iso": "2026-12-16T20:07:05Z"
+    },
+    {
       "trade_id": "UNIUSDT_20261215_CJ_002",
       "coin": "UNIUSDT",
       "direction": "Long",
@@ -2495,7 +2507,7 @@
       "reason": "The feed trade had already reached its first target before Kraken filled, so it was not taken.",
       "reason_short": "feed trade already past TP1",
       "iso": "2026-12-11T04:06:46Z",
-      "last_seen_iso": "2026-12-16T19:17:21Z"
+      "last_seen_iso": "2026-12-16T20:07:05Z"
     },
     {
       "trade_id": "DOGEUSDT_20261211_CB_001",
@@ -2507,7 +2519,7 @@
       "reason": "The feed trade had already reached its first target before Kraken filled, so it was not taken.",
       "reason_short": "feed trade already past TP1",
       "iso": "2026-12-11T00:07:41Z",
-      "last_seen_iso": "2026-12-16T19:17:21Z"
+      "last_seen_iso": "2026-12-16T20:07:05Z"
     },
     {
       "trade_id": "UNIUSDT_20261125_CJ_001",
@@ -2709,7 +2721,7 @@
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-16T18:06Z",
+    "feed_generated_utc": "2026-12-16T20:06Z",
     "checked": 20,
     "in_parity": 20,
     "drifting": []
@@ -2717,7 +2729,7 @@
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-16T18:06Z",
+    "feed_generated_utc": "2026-12-16T20:06Z",
     "checked": 20,
     "in_parity": 20,
     "drifting": []
@@ -2725,13 +2737,13 @@
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-16T18:06Z",
+    "feed_generated_utc": "2026-12-16T20:06Z",
     "checked": 20,
     "in_parity": 20,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-16T19:18:04Z",
+    "updated_iso": "2026-12-16T20:07:42Z",
     "trades": [
       {
         "trade_id": "ALGOUSDT_20261216_CB_001",
