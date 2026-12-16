@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:18:02Z",
+  "updated": "2026-12-16T17:18:06Z",
   "venue": "mexc+kraken",
   "positions": {
     "1414291495": {
@@ -8800,7 +8800,7 @@
         "891eb2bf-ac36-4f26-9581-8b241208a913",
         "72a92a2d-1507-423c-a525-e008e3534b34"
       ],
-      "unrealized_pnl": 54.200198013825585,
+      "unrealized_pnl": 51.86674631856959,
       "fee_asset": [
         "usd"
       ],
@@ -8872,7 +8872,7 @@
         "ba6676d6-159e-4c1d-8fb0-d239d39c2b78",
         "5548b1af-ee0b-442d-9562-e46ad630e50c"
       ],
-      "unrealized_pnl": 41.85124254027203,
+      "unrealized_pnl": 41.39256850340002,
       "fee_asset": [
         "usd"
       ],
@@ -9109,7 +9109,7 @@
       "fill_ids": [
         "0f20992c-dd61-4164-adab-5a08604de773"
       ],
-      "unrealized_pnl": 29.28226890185042,
+      "unrealized_pnl": 24.298297173275973,
       "fee_asset": [
         "usd"
       ],
@@ -9222,29 +9222,30 @@
       "leverage": 3,
       "entry_price": 1460.0,
       "entry_size": 0.433,
-      "exit_size": 0.216,
+      "exit_size": 0.433,
       "opened_at": "2026-12-11T10:02:25Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-16T16:33:55Z",
+      "close_price": 1360.2715935335,
       "margin_usd": 210.726667,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": 9.504,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.2794,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "tp1_tp2",
+      "close_fills": 2,
+      "pnl_gross_usd": 43.1824,
+      "pnl_usd": 42.7714,
+      "tag": "WIN",
+      "fees_usd": 0.421,
+      "funding_usd": 0.01,
       "fill_ids": [
         "4ae6d2ec-ab5f-4a1d-bdae-ce53f3895a36",
         "b9f85e8f-d288-4697-aac8-32943021650a",
-        "a3da0385-547e-41d3-aba9-30af76c103f2"
+        "a3da0385-547e-41d3-aba9-30af76c103f2",
+        "8532c380-24f0-4980-893a-509457fe70fe"
       ],
       "unrealized_pnl": 31.575197190092478,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
+      "pnl_basis": "net",
       "venue": "kraken"
     },
     "AVAXUSDT_20261214_CB_001": {
@@ -9277,7 +9278,7 @@
         "c5565fdc-9789-4a64-8c27-85cdabe93834",
         "d7622f9e-f704-42a2-b6c5-f71ce9741641"
       ],
-      "unrealized_pnl": 13.75815130864562,
+      "unrealized_pnl": 15.256334764162512,
       "fee_asset": [
         "usd"
       ],
@@ -9344,7 +9345,7 @@
         "2f3d6a25-dfde-4b7a-a263-cb258c699f79",
         "96eab4c2-3074-4e33-be55-0020f5721e6f"
       ],
-      "unrealized_pnl": 1.0624219761399643,
+      "unrealized_pnl": 1.0301382767199623,
       "fee_asset": [
         "usd"
       ],
@@ -11721,6 +11722,15 @@
       "entry_price": 0.3554,
       "resting_at": "2026-12-16T12:07:22Z",
       "braam_trade_id": "APTUSDT_20261210_CB_001",
+      "status": "RESTING"
+    },
+    "a379f1f3-08ca-4a57-9f12-bebda3d74043": {
+      "order_id": "a379f1f3-08ca-4a57-9f12-bebda3d74043",
+      "coin": "ALGOUSDT",
+      "direction": "Short",
+      "entry_price": 0.09617,
+      "resting_at": "2026-12-16T17:17:36Z",
+      "braam_trade_id": "ALGOUSDT_20261216_CB_001",
       "status": "RESTING"
     }
   },

@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-16T16:18:03Z",
+  "last_updated_iso": "2026-12-16T17:18:07Z",
   "freshness": {
-    "engine_run_iso": "2026-12-16T16:17:27Z",
+    "engine_run_iso": "2026-12-16T17:17:20Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-16T16:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-16T16:18:03Z",
+    "published_iso": "2026-12-16T17:18:07Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,10 +18,10 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 170.9311,
-    "equity": 4205.2848,
-    "available": 3146.0567,
-    "position_margin": 285.5737
+    "unrealized_pnl": 133.819,
+    "equity": 4202.2541,
+    "available": 3111.6585,
+    "position_margin": 253.8917
   },
   "account_source": "live",
   "order_levels": {
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "36s ago",
+      "value": "47s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "12 min old",
+      "value": "72 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (191 records, 14 resting, 6 open, 65 closed)",
+      "value": "OK (192 records, 15 resting, 5 open, 66 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,205.28",
+      "value": "$4,202.25",
       "status": "ok",
       "action": null
     },
@@ -85,7 +85,7 @@
       "key": "orphan_orders",
       "tier": 1,
       "label": "Order reconciliation",
-      "value": "in sync (14 resting = journal)",
+      "value": "in sync (15 resting = journal)",
       "status": "ok",
       "action": null
     },
@@ -93,7 +93,7 @@
       "key": "position_protection",
       "tier": 1,
       "label": "Position protection",
-      "value": "all protected (6 open)",
+      "value": "all protected (5 open)",
       "status": "ok",
       "action": null
     },
@@ -101,7 +101,7 @@
       "key": "fee_tier",
       "tier": 1,
       "label": "Fee tier",
-      "value": "measured 0.035% per side",
+      "value": "measured 0.024% per side",
       "status": "ok",
       "action": null
     },
@@ -109,7 +109,7 @@
       "key": "signals_skipped",
       "tier": 1,
       "label": "Feed trades not taken",
-      "value": "22 (9 margin cap, 5 coin slot taken, 3 coin not listed, 3 source past tp1)",
+      "value": "21 (8 margin cap, 5 coin slot taken, 3 coin not listed, 3 source past tp1)",
       "status": "info",
       "action": null
     }
@@ -420,40 +420,6 @@
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
       "live_filled_ts": null
-    },
-    {
-      "trade_id": "ETHUSDT_20261211_CB_001",
-      "coin": "ETHUSDT",
-      "direction": "Short",
-      "entry_price": 1460.00556118,
-      "sl": 1386.78350608,
-      "tp1": 1415.22,
-      "tp2": 1305.0,
-      "capital_usd": 210.73,
-      "leverage": 3,
-      "trading_system": "Braam",
-      "track_only": false,
-      "status": "OPEN",
-      "price_at_run": null,
-      "date_activated": "2026-12-11",
-      "time_activated_utc": "10:02",
-      "date_opened": "2026-12-11",
-      "time_opened_utc": "08:02",
-      "conviction": "MEDIUM",
-      "tp1_hit": true,
-      "sl_moved_to_be": true,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": true,
-      "live_entry_fill": 1460.0,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": -0.0,
-      "live_fees_usd": 0.0,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": 9.504,
-      "rehearsal": false,
-      "live_filled_ts": "2026-12-11T10:02:25.655000+00:00"
     },
     {
       "trade_id": "NEARUSDT_20261211_CB_001",
@@ -794,10 +760,58 @@
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
       "live_filled_ts": null
+    },
+    {
+      "trade_id": "ALGOUSDT_20261216_CB_001",
+      "coin": "ALGOUSDT",
+      "direction": "Short",
+      "entry_price": 0.09616649,
+      "sl": 0.10177304,
+      "tp1": 0.0811931,
+      "tp2": 0.05425344,
+      "capital_usd": 210.17,
+      "leverage": 3,
+      "trading_system": "Braam",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": null,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-16",
+      "time_opened_utc": "12:02",
+      "conviction": "HIGH",
+      "tp1_hit": null,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": null,
+      "pnl_tp1_estimated": null,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": false,
+      "live_filled_ts": null
     }
   ],
   "dry_run_plans": [],
-  "recent_signals": [],
+  "recent_signals": [
+    {
+      "trade_id": "ALGOUSDT_20261216_CB_001",
+      "coin": "ALGOUSDT",
+      "direction": "Short",
+      "trading_system": "Braam",
+      "entry_price": 0.09616649,
+      "tp1": 0.0811931,
+      "sl": 0.10177304,
+      "conviction": "HIGH",
+      "track_only": false,
+      "iso": "2026-12-16T12:02:00Z",
+      "rehearsal": false
+    }
+  ],
   "recent_opens": [
     {
       "trade_id": "CAKEUSDT_20261212_CJ_001",
@@ -2331,6 +2345,29 @@
       "close_cause": null,
       "margin_usd": 210.2335,
       "leverage": 3
+    },
+    {
+      "trade_id": "ETHUSDT_20261211_CB_001",
+      "coin": "ETHUSDT",
+      "direction": "Short",
+      "status": "TP2_HIT",
+      "pnl_usd": 42.77,
+      "close_reason": "tp1_tp2",
+      "date_closed": "2026-12-16",
+      "time_closed_utc": "16:33",
+      "trading_system": "Braam",
+      "live_entry_fill": 1460.0,
+      "live_exit_fill": 1304.8,
+      "live_entry_slippage_pct": -0.0,
+      "live_fees_usd": 0.421,
+      "live_funding_usd": 0.01,
+      "pnl_estimated": null,
+      "won": true,
+      "close_iso": "2026-12-16T16:33:55Z",
+      "rehearsal": false,
+      "close_cause": null,
+      "margin_usd": 210.7267,
+      "leverage": 3
     }
   ],
   "recent_cancels": [
@@ -2385,18 +2422,6 @@
     }
   ],
   "recent_skips": [
-    {
-      "trade_id": "ALGOUSDT_20261216_CB_001",
-      "coin": "ALGOUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 0.09616649,
-      "reason_code": "margin_cap",
-      "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
-      "reason_short": "20-trade limit reached",
-      "iso": "2026-12-16T16:07:20Z",
-      "last_seen_iso": "2026-12-16T16:17:27Z"
-    },
     {
       "trade_id": "UNIUSDT_20261215_CJ_002",
       "coin": "UNIUSDT",
@@ -2479,7 +2504,7 @@
       "reason": "The feed trade had already reached its first target before Kraken filled, so it was not taken.",
       "reason_short": "feed trade already past TP1",
       "iso": "2026-12-11T04:06:46Z",
-      "last_seen_iso": "2026-12-16T16:17:27Z"
+      "last_seen_iso": "2026-12-16T17:17:20Z"
     },
     {
       "trade_id": "DOGEUSDT_20261211_CB_001",
@@ -2491,7 +2516,7 @@
       "reason": "The feed trade had already reached its first target before Kraken filled, so it was not taken.",
       "reason_short": "feed trade already past TP1",
       "iso": "2026-12-11T00:07:41Z",
-      "last_seen_iso": "2026-12-16T16:17:27Z"
+      "last_seen_iso": "2026-12-16T17:17:20Z"
     },
     {
       "trade_id": "UNIUSDT_20261125_CJ_001",
@@ -2658,12 +2683,6 @@
       "entry_price": 1.09214908
     },
     {
-      "coin": "ETHUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 1460.00556118
-    },
-    {
       "coin": "AVAXUSDT",
       "direction": "Short",
       "trading_system": "Braam",
@@ -2671,20 +2690,20 @@
     }
   ],
   "stats": {
-    "realized_pnl_usd": -91.73,
-    "realized_pnl_pct": -0.69,
+    "realized_pnl_usd": -48.96,
+    "realized_pnl_pct": -0.36,
     "peak_capital_usd": 2458.61,
     "peak_concurrent": 13,
     "peak_date": "2026-12-02",
     "deployed_trades": 71,
-    "return_on_peak_pct": -3.73,
-    "win_rate_pct": 40.0,
-    "closed_count": 65,
+    "return_on_peak_pct": -1.99,
+    "win_rate_pct": 40.9,
+    "closed_count": 66,
     "per_system": {
       "Braam": {
-        "realized_pnl_usd": 440.71,
-        "win_rate_pct": 60.6,
-        "closed_count": 33
+        "realized_pnl_usd": 483.48,
+        "win_rate_pct": 61.8,
+        "closed_count": 34
       },
       "John": {
         "realized_pnl_usd": -532.44,
@@ -2692,8 +2711,8 @@
         "closed_count": 32
       }
     },
-    "live_trade_count_total": 85,
-    "live_real_count": 85,
+    "live_trade_count_total": 86,
+    "live_real_count": 86,
     "live_rehearsal_count": 0
   },
   "drift_vs_feed": {
@@ -2721,8 +2740,34 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-16T16:18:03Z",
+    "updated_iso": "2026-12-16T17:18:07Z",
     "trades": [
+      {
+        "trade_id": "ETHUSDT_20261211_CB_001",
+        "coin": "ETHUSDT",
+        "direction": "Short",
+        "trading_system": "Braam",
+        "kraken": {
+          "status": "CLOSED",
+          "ret_pct": 20.297,
+          "pnl_usd": 42.7714,
+          "margin_usd": 210.7267
+        },
+        "mexc": null
+      },
+      {
+        "trade_id": "ALGOUSDT_20261216_CB_001",
+        "coin": "ALGOUSDT",
+        "direction": "Short",
+        "trading_system": "Braam",
+        "kraken": {
+          "status": "RESTING",
+          "ret_pct": null,
+          "pnl_usd": null,
+          "margin_usd": 210.17
+        },
+        "mexc": null
+      },
       {
         "trade_id": "ALGOUSDT_20261215_CJ_001",
         "coin": "ALGOUSDT",
@@ -3370,19 +3415,6 @@
           "ret_pct": null,
           "pnl_usd": null,
           "margin_usd": 210.38
-        },
-        "mexc": null
-      },
-      {
-        "trade_id": "ETHUSDT_20261211_CB_001",
-        "coin": "ETHUSDT",
-        "direction": "Short",
-        "trading_system": "Braam",
-        "kraken": {
-          "status": "OPEN",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 210.7267
         },
         "mexc": null
       },
