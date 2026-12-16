@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-16T18:06Z",
+  "generated_utc": "2026-12-16T20:06Z",
   "master": "braam",
   "retention_hours": 48,
-  "trade_count": 37,
+  "trade_count": 38,
   "trades": [
     {
       "trade_id": "SUIUSDT_20261125_CJ_001",
@@ -506,6 +506,31 @@
       "activated_utc": null
     },
     {
+      "trade_id": "ETHUSDT_20261214_CJ_001",
+      "coin": "ETHUSDT",
+      "direction": "Short",
+      "trading_system": "John",
+      "conviction": "MEDIUM",
+      "leverage": 3,
+      "entry_price": 1526.83934611,
+      "entry_lo": 1472.84130778,
+      "entry_hi": 1544.83869222,
+      "sl": 1553.4337694,
+      "tp1": 1311.88683597,
+      "tp2": 1192.07546221,
+      "status": "PENDING",
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "sl_hit": false,
+      "close_reason": null,
+      "date_opened": "2026-12-14",
+      "time_opened_utc": "00:02",
+      "code_sha": "9ba4d1c0117e",
+      "sl_mode": "initial",
+      "feed_updated_utc": "2026-12-14T00:02Z",
+      "activated_utc": null
+    },
+    {
       "trade_id": "AVAXUSDT_20261214_CB_001",
       "coin": "AVAXUSDT",
       "direction": "Short",
@@ -918,7 +943,7 @@
       "sl": 0.10177304,
       "tp1": 0.0811931,
       "tp2": 0.05425344,
-      "status": "PENDING",
+      "status": "OPEN",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
@@ -927,8 +952,8 @@
       "time_opened_utc": "12:02",
       "code_sha": "ea0b25bc6b5a",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-16T12:02Z",
-      "activated_utc": null
+      "feed_updated_utc": "2026-12-16T18:58Z",
+      "activated_utc": "2026-12-16T18:58Z"
     }
   ]
 }
