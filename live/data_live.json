@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-17T00:07:36Z",
+  "last_updated_iso": "2026-12-17T00:17:57Z",
   "freshness": {
-    "engine_run_iso": "2026-12-17T00:07:04Z",
+    "engine_run_iso": "2026-12-17T00:17:23Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-17T00:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-17T00:07:36Z",
+    "published_iso": "2026-12-17T00:17:57Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 95.3209,
-    "equity": 4165.975,
-    "available": 3106.8729,
+    "unrealized_pnl": 98.9616,
+    "equity": 4169.627,
+    "available": 3110.5249,
     "position_margin": 286.0376
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "32s ago",
+      "value": "34s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "1 min old",
+      "value": "11 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,165.98",
+      "value": "$4,169.63",
       "status": "ok",
       "action": null
     },
@@ -6506,7 +6506,7 @@
       "reason": "The engine runs one trade per coin on Kraken and ETH already has one (ETHUSDT_20261214_CJ_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-16T22:07:36Z",
-      "last_seen_iso": "2026-12-17T00:07:04Z"
+      "last_seen_iso": "2026-12-17T00:17:23Z"
     },
     {
       "trade_id": "UNIUSDT_20261215_CJ_002",
@@ -6590,7 +6590,7 @@
       "reason": "The feed trade had already reached its first target before Kraken filled, so it was not taken.",
       "reason_short": "feed trade already past TP1",
       "iso": "2026-12-11T04:06:46Z",
-      "last_seen_iso": "2026-12-17T00:07:04Z"
+      "last_seen_iso": "2026-12-17T00:17:23Z"
     },
     {
       "trade_id": "DOGEUSDT_20261211_CB_001",
@@ -6602,7 +6602,7 @@
       "reason": "The feed trade had already reached its first target before Kraken filled, so it was not taken.",
       "reason_short": "feed trade already past TP1",
       "iso": "2026-12-11T00:07:41Z",
-      "last_seen_iso": "2026-12-17T00:07:04Z"
+      "last_seen_iso": "2026-12-17T00:17:23Z"
     },
     {
       "trade_id": "UNIUSDT_20261125_CJ_001",
@@ -6884,7 +6884,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-17T00:07:36Z",
+    "updated_iso": "2026-12-17T00:17:57Z",
     "trades": [
       {
         "trade_id": "AVAXUSDT_20261214_CB_001",
