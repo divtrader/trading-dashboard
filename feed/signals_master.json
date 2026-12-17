@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-17T12:07Z",
+  "generated_utc": "2026-12-17T14:06Z",
   "master": "braam",
   "retention_hours": 48,
-  "trade_count": 40,
+  "trade_count": 39,
   "trades": [
     {
       "trade_id": "SUIUSDT_20261125_CJ_001",
@@ -631,31 +631,6 @@
       "activated_utc": "2026-12-15T12:33Z"
     },
     {
-      "trade_id": "APTUSDT_20261215_CJ_001",
-      "coin": "APTUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "conviction": "MEDIUM",
-      "leverage": 3,
-      "entry_price": 0.31563822,
-      "entry_lo": 0.31127644,
-      "entry_hi": 0.32872356,
-      "sl": 0.30741694,
-      "tp1": 0.35704986,
-      "tp2": 0.36046612,
-      "status": "CANCELLED",
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": "BTC entered full BEAR regime and APTUSDT has 82% BTC correlation \u2014 active Long not advised",
-      "date_opened": "2026-12-15",
-      "time_opened_utc": "12:02",
-      "code_sha": "f62f11f91ccd",
-      "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-15T14:03Z",
-      "activated_utc": null
-    },
-    {
       "trade_id": "APTUSDT_20261215_CJ_002",
       "coin": "APTUSDT",
       "direction": "Long",
@@ -943,16 +918,16 @@
       "sl": 43450.01347739,
       "tp1": 51891.61532854,
       "tp2": 57425.3288344,
-      "status": "PENDING",
+      "status": "CANCELLED",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
-      "close_reason": null,
+      "close_reason": "BTC entered full BEAR regime and BTCUSDT has 100% BTC correlation \u2014 active Long not advised",
       "date_opened": "2026-12-17",
       "time_opened_utc": "12:02",
       "code_sha": "6e153fbb1e1c",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-17T12:02Z",
+      "feed_updated_utc": "2026-12-17T14:02Z",
       "activated_utc": null
     },
     {
@@ -993,7 +968,7 @@
       "sl": 0.28145262,
       "tp1": 0.27293901,
       "tp2": 0.25970824,
-      "status": "PENDING",
+      "status": "OPEN",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
@@ -1002,8 +977,8 @@
       "time_opened_utc": "12:02",
       "code_sha": "6e153fbb1e1c",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-17T12:02Z",
-      "activated_utc": null
+      "feed_updated_utc": "2026-12-17T14:02Z",
+      "activated_utc": "2026-12-17T14:02Z"
     }
   ]
 }
