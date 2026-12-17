@@ -1,6 +1,6 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-17T16:07Z",
+  "generated_utc": "2026-12-17T18:07Z",
   "master": "braam",
   "retention_hours": 48,
   "trade_count": 33,
@@ -243,7 +243,7 @@
       "sl": 0.37252967,
       "tp1": 0.31974262,
       "tp2": 0.23561449,
-      "status": "PENDING",
+      "status": "OPEN",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
@@ -252,8 +252,8 @@
       "time_opened_utc": "16:02",
       "code_sha": "282ad5b5d0ec",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-10T16:02Z",
-      "activated_utc": null
+      "feed_updated_utc": "2026-12-17T17:22Z",
+      "activated_utc": "2026-12-17T17:22Z"
     },
     {
       "trade_id": "BTCUSDT_20261211_CJ_001",
@@ -531,31 +531,6 @@
       "activated_utc": "2026-12-15T12:33Z"
     },
     {
-      "trade_id": "APTUSDT_20261215_CJ_002",
-      "coin": "APTUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "conviction": "MEDIUM",
-      "leverage": 3,
-      "entry_price": 0.31554929,
-      "entry_lo": 0.31109858,
-      "entry_hi": 0.32890142,
-      "sl": 0.3070581,
-      "tp1": 0.35660789,
-      "tp2": 0.3602838,
-      "status": "CANCELLED",
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": "BTC entered full BEAR regime and APTUSDT has 82% BTC correlation \u2014 active Long not advised",
-      "date_opened": "2026-12-15",
-      "time_opened_utc": "16:02",
-      "code_sha": "2662a63de24a",
-      "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-15T18:02Z",
-      "activated_utc": null
-    },
-    {
       "trade_id": "ONDOUSDT_20261215_CB_001",
       "coin": "ONDOUSDT",
       "direction": "Short",
@@ -718,16 +693,16 @@
       "sl": 0.10177304,
       "tp1": 0.0811931,
       "tp2": 0.05425344,
-      "status": "OPEN",
+      "status": "STOPPED",
       "tp1_hit": false,
       "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": null,
+      "sl_hit": true,
+      "close_reason": "live Kraken exit: sl @ 0.10194",
       "date_opened": "2026-12-16",
       "time_opened_utc": "12:02",
       "code_sha": "ea0b25bc6b5a",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-16T18:58Z",
+      "feed_updated_utc": "2026-12-17T15:47Z",
       "activated_utc": "2026-12-16T18:58Z"
     },
     {
@@ -829,6 +804,31 @@
       "sl_mode": "initial",
       "feed_updated_utc": "2026-12-17T12:02Z",
       "activated_utc": null
+    },
+    {
+      "trade_id": "TRXUSDT_20261217_CB_001",
+      "coin": "TRXUSDT",
+      "direction": "Short",
+      "trading_system": "Braam",
+      "conviction": "MEDIUM",
+      "leverage": 3,
+      "entry_price": 0.27882159,
+      "entry_lo": 0.27742748,
+      "entry_hi": 0.2802157,
+      "sl": 0.28145262,
+      "tp1": 0.27293901,
+      "tp2": 0.25970824,
+      "status": "STOPPED",
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "sl_hit": true,
+      "close_reason": "live Kraken exit: sl @ 0.28153",
+      "date_opened": "2026-12-17",
+      "time_opened_utc": "12:02",
+      "code_sha": "6e153fbb1e1c",
+      "sl_mode": "initial",
+      "feed_updated_utc": "2026-12-17T17:32Z",
+      "activated_utc": "2026-12-17T14:02Z"
     }
   ]
 }
