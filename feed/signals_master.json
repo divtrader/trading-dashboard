@@ -1,6 +1,6 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-17T02:07Z",
+  "generated_utc": "2026-12-17T04:06Z",
   "master": "braam",
   "retention_hours": 48,
   "trade_count": 38,
@@ -343,16 +343,16 @@
       "sl": 0.0449596,
       "tp1": 0.04488937,
       "tp2": 0.03563416,
-      "status": "OPEN",
+      "status": "STOPPED_AFTER_TP1",
       "tp1_hit": true,
       "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": null,
+      "sl_hit": true,
+      "close_reason": "SL hit",
       "date_opened": "2026-12-11",
       "time_opened_utc": "00:02",
       "code_sha": "846b44c835e7",
       "sl_mode": "breakeven",
-      "feed_updated_utc": "2026-12-13T06:02Z",
+      "feed_updated_utc": "2026-12-17T00:00Z",
       "activated_utc": "2026-12-13T06:02Z"
     },
     {
@@ -943,7 +943,7 @@
       "sl": 1457.06758609,
       "tp1": 1269.70383643,
       "tp2": 1017.2358067,
-      "status": "PENDING",
+      "status": "OPEN",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
@@ -952,8 +952,8 @@
       "time_opened_utc": "20:02",
       "code_sha": "050704d0126a",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-16T20:02Z",
-      "activated_utc": null
+      "feed_updated_utc": "2026-12-17T04:02Z",
+      "activated_utc": "2026-12-17T04:02Z"
     }
   ]
 }
