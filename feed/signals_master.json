@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-17T20:07Z",
+  "generated_utc": "2026-12-17T22:07Z",
   "master": "braam",
   "retention_hours": 48,
-  "trade_count": 38,
+  "trade_count": 37,
   "trades": [
     {
       "trade_id": "SUIUSDT_20261125_CJ_001",
@@ -293,7 +293,7 @@
       "sl": 0.79865975,
       "tp1": 0.71182599,
       "tp2": 0.61958616,
-      "status": "PENDING",
+      "status": "OPEN",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
@@ -302,8 +302,8 @@
       "time_opened_utc": "00:02",
       "code_sha": "846b44c835e7",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-11T00:02Z",
-      "activated_utc": null
+      "feed_updated_utc": "2026-12-17T20:20Z",
+      "activated_utc": "2026-12-17T20:20Z"
     },
     {
       "trade_id": "DOGEUSDT_20261211_CB_001",
@@ -554,31 +554,6 @@
       "sl_mode": "initial",
       "feed_updated_utc": "2026-12-17T14:54Z",
       "activated_utc": "2026-12-17T01:43Z"
-    },
-    {
-      "trade_id": "LTCUSDT_20261215_CB_001",
-      "coin": "LTCUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "conviction": "MEDIUM",
-      "leverage": 3,
-      "entry_price": 39.24227423,
-      "entry_lo": 39.04606286,
-      "entry_hi": 39.4384856,
-      "sl": 40.79122065,
-      "tp1": 37.88,
-      "tp2": 32.48,
-      "status": "STOPPED",
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "sl_hit": true,
-      "close_reason": "live Kraken exit: sl @ 40.86",
-      "date_opened": "2026-12-15",
-      "time_opened_utc": "08:02",
-      "code_sha": "cb30e21005be",
-      "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-15T20:20Z",
-      "activated_utc": "2026-12-15T12:33Z"
     },
     {
       "trade_id": "ONDOUSDT_20261215_CB_001",
@@ -943,16 +918,16 @@
       "sl": 0.1144184,
       "tp1": 0.13266474,
       "tp2": 0.13596321,
-      "status": "PENDING",
+      "status": "CANCELLED",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
-      "close_reason": null,
+      "close_reason": "BTC entered full BEAR regime and XLMUSDT has 82% BTC correlation \u2014 active Long not advised",
       "date_opened": "2026-12-17",
       "time_opened_utc": "20:02",
       "code_sha": "a9abcdf9d723",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-17T20:02Z",
+      "feed_updated_utc": "2026-12-17T22:02Z",
       "activated_utc": null
     }
   ]
