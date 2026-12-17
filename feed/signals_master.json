@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-17T08:06Z",
+  "generated_utc": "2026-12-17T10:06Z",
   "master": "braam",
   "retention_hours": 48,
-  "trade_count": 39,
+  "trade_count": 38,
   "trades": [
     {
       "trade_id": "SUIUSDT_20261125_CJ_001",
@@ -631,31 +631,6 @@
       "activated_utc": "2026-12-17T01:43Z"
     },
     {
-      "trade_id": "TAOUSDT_20261215_CJ_001",
-      "coin": "TAOUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "conviction": "MEDIUM",
-      "leverage": 3,
-      "entry_price": 137.85537187,
-      "entry_lo": 135.71074374,
-      "entry_hi": 144.28925626,
-      "sl": 133.59038534,
-      "tp1": 160.84831394,
-      "tp2": 168.21074374,
-      "status": "CANCELLED",
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": "Signal direction flipped to Short (5/8 signals) \u2014 original setup no longer valid",
-      "date_opened": "2026-12-15",
-      "time_opened_utc": "00:02",
-      "code_sha": "44e32d33a8e2",
-      "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-15T10:02Z",
-      "activated_utc": null
-    },
-    {
       "trade_id": "LTCUSDT_20261215_CB_001",
       "coin": "LTCUSDT",
       "direction": "Short",
@@ -968,16 +943,16 @@
       "sl": 0.31726428,
       "tp1": 0.36109181,
       "tp2": 0.38842292,
-      "status": "PENDING",
+      "status": "CANCELLED",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
-      "close_reason": null,
+      "close_reason": "BTC entered full BEAR regime and APTUSDT has 82% BTC correlation \u2014 active Long not advised",
       "date_opened": "2026-12-17",
       "time_opened_utc": "08:02",
       "code_sha": "989799b65aa0",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-17T08:02Z",
+      "feed_updated_utc": "2026-12-17T10:02Z",
       "activated_utc": null
     }
   ]

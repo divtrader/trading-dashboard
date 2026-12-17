@@ -1,22 +1,22 @@
 {
-  "generated_at_utc": "2026-12-17T08:06:50+00:00",
+  "generated_at_utc": "2026-12-17T10:06:40+00:00",
   "all_time": {
-    "total_trades": 971,
+    "total_trades": 972,
     "wins": 331,
-    "losses": 640,
+    "losses": 641,
     "win_rate": 34.1,
-    "total_pnl_usd": 1768.51,
-    "avg_pnl_usd": 1.82,
+    "total_pnl_usd": 1759.13,
+    "avg_pnl_usd": 1.81,
     "best_usd": 104.17,
     "worst_usd": -44.29,
     "avg_win_usd": 21.38,
     "avg_loss_usd": -8.67,
-    "expectancy_usd": 1.82,
+    "expectancy_usd": 1.81,
     "profit_factor": 1.32,
     "longest_win_streak": 13,
     "longest_loss_streak": 15,
-    "current_streak_type": "win",
-    "current_streak_count": 5,
+    "current_streak_type": "loss",
+    "current_streak_count": 1,
     "avg_hold_hours": 64.1,
     "median_hold_hours": 29.9
   },
@@ -32,19 +32,19 @@
       "pnl_per_day": 3.09,
       "status": "active",
       "open": 5,
-      "pending": 11
+      "pending": 10
     },
     "Braam": {
-      "n": 314,
+      "n": 315,
       "wins": 145,
-      "wr": 46.2,
-      "pnl": 1166.1,
-      "avg": 3.71,
+      "wr": 46.0,
+      "pnl": 1156.72,
+      "avg": 3.67,
       "inception": "2026-05-01",
       "days_active": 230,
-      "pnl_per_day": 5.07,
+      "pnl_per_day": 5.03,
       "status": "active",
-      "open": 6,
+      "open": 5,
       "pending": 8
     },
     "Mong": {
@@ -82,18 +82,18 @@
       "pnl": 729.66,
       "pnl_per_day": 3.09,
       "open": 5,
-      "pending": 11
+      "pending": 10
     },
     {
       "name": "Braam",
       "inception": "2026-05-01",
       "days_active": 230,
-      "closed": 314,
+      "closed": 315,
       "wins": 145,
-      "wr": 46.2,
-      "pnl": 1166.1,
-      "pnl_per_day": 5.07,
-      "open": 6,
+      "wr": 46.0,
+      "pnl": 1156.72,
+      "pnl_per_day": 5.03,
+      "open": 5,
       "pending": 8
     },
     {
@@ -176,11 +176,11 @@
     },
     {
       "month": "2026-12",
-      "n": 79,
+      "n": 80,
       "wins": 43,
-      "wr": 54.4,
-      "pnl": 896.4,
-      "cumulative_pnl": 1768.51
+      "wr": 53.8,
+      "pnl": 887.02,
+      "cumulative_pnl": 1759.13
     }
   ],
   "equity_curve": [
@@ -6009,6 +6009,12 @@
       "pnl": 49.22,
       "cumulative": 1768.51,
       "won": true
+    },
+    {
+      "iso": "2026-12-17T08:00:00+00:00",
+      "pnl": -9.38,
+      "cumulative": 1759.13,
+      "won": false
     }
   ],
   "benchmark": {
@@ -9898,6 +9904,10 @@
       {
         "iso": "2026-12-17",
         "pct": 88.425
+      },
+      {
+        "iso": "2026-12-17",
+        "pct": 87.957
       }
     ],
     "spx": [
@@ -10158,7 +10168,7 @@
         "pct": -8.689
       }
     ],
-    "ours_pct": 88.425,
+    "ours_pct": 87.957,
     "spx_pct": -8.689
   },
   "by_direction": {
@@ -10170,20 +10180,20 @@
       "avg": 0.03
     },
     "Short": {
-      "n": 530,
+      "n": 531,
       "wins": 202,
-      "wr": 38.1,
-      "pnl": 1753.92,
-      "avg": 3.31
+      "wr": 38.0,
+      "pnl": 1744.54,
+      "avg": 3.29
     }
   },
   "by_conviction": {
     "MEDIUM": {
-      "n": 842,
+      "n": 843,
       "wins": 282,
       "wr": 33.5,
-      "pnl": 1190.61,
-      "avg": 1.41
+      "pnl": 1181.23,
+      "avg": 1.4
     },
     "VERY HIGH": {
       "n": 4,
@@ -10230,11 +10240,11 @@
       "avg": 2.86
     },
     "ema20_rejection": {
-      "n": 308,
+      "n": 309,
       "wins": 144,
-      "wr": 46.8,
-      "pnl": 1246.97,
-      "avg": 4.05
+      "wr": 46.6,
+      "pnl": 1237.59,
+      "avg": 4.01
     },
     "at_resistance": {
       "n": 22,
@@ -10274,11 +10284,11 @@
       "avg": 1.62
     },
     "4": {
-      "n": 269,
+      "n": 270,
       "wins": 99,
-      "wr": 36.8,
-      "pnl": 408.34,
-      "avg": 1.52
+      "wr": 36.7,
+      "pnl": 398.96,
+      "avg": 1.48
     },
     "3": {
       "n": 339,
@@ -10318,11 +10328,11 @@
       "avg": 0.6
     },
     "asia": {
-      "n": 265,
+      "n": 266,
       "wins": 91,
-      "wr": 34.3,
-      "pnl": 730.7,
-      "avg": 2.76
+      "wr": 34.2,
+      "pnl": 721.32,
+      "avg": 2.71
     },
     "us": {
       "n": 294,
@@ -10334,11 +10344,11 @@
   },
   "by_audit_verdict": {
     "PASS": {
-      "n": 786,
+      "n": 787,
       "wins": 281,
-      "wr": 35.8,
-      "pnl": 1914.78,
-      "avg": 2.44
+      "wr": 35.7,
+      "pnl": 1905.4,
+      "avg": 2.42
     },
     "DEGRADED": {
       "n": 152,
@@ -10364,11 +10374,11 @@
       "avg": 1.09
     },
     "Wednesday": {
-      "n": 176,
+      "n": 177,
       "wins": 56,
-      "wr": 31.8,
-      "pnl": 478.3,
-      "avg": 2.72
+      "wr": 31.6,
+      "pnl": 468.92,
+      "avg": 2.65
     },
     "Monday": {
       "n": 162,
@@ -10436,11 +10446,11 @@
       "avg": 2.35
     },
     "0": {
-      "n": 103,
+      "n": 104,
       "wins": 31,
-      "wr": 30.1,
-      "pnl": 278.16,
-      "avg": 2.7
+      "wr": 29.8,
+      "pnl": 268.78,
+      "avg": 2.58
     },
     "5": {
       "n": 14,
@@ -10684,6 +10694,16 @@
   },
   "recent_closes": [
     {
+      "trade_id": "ADAUSDT_20261216_CB_001",
+      "coin": "ADA",
+      "direction": "Short",
+      "system": "Braam",
+      "pnl_usd": -9.38,
+      "won": false,
+      "close_reason": "SL hit",
+      "iso": "2026-12-17T08:00:00+00:00"
+    },
+    {
       "trade_id": "RENDERUSDT_20261207_CB_001",
       "coin": "RENDER",
       "direction": "Short",
@@ -10772,45 +10792,35 @@
       "won": true,
       "close_reason": "SL hit",
       "iso": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "trade_id": "BNBUSDT_20261208_CB_001",
-      "coin": "BNB",
-      "direction": "Short",
-      "system": "Braam",
-      "pnl_usd": 29.76,
-      "won": true,
-      "close_reason": "SL hit",
-      "iso": "2026-12-15T12:00:00+00:00"
     }
   ],
   "live_positions": {
-    "open_count": 11,
+    "open_count": 10,
     "open_long": 1,
-    "open_short": 10,
-    "pending_count": 19,
-    "capital_open_usd": 1200.0,
-    "capital_pending_usd": 2100.0
+    "open_short": 9,
+    "pending_count": 18,
+    "capital_open_usd": 1100.0,
+    "capital_pending_usd": 2000.0
   },
   "macro": {
-    "vix": 23.77,
+    "vix": 21.92,
     "vix_5d": [
-      26.23,
       23.25,
       24.61,
       25.4,
-      23.77
+      23.77,
+      21.92
     ],
-    "vix_ma14": 22.22,
-    "dxy": 106.48,
+    "vix_ma14": 22.19,
+    "dxy": 106.29,
     "dxy_5d": [
       105.51,
       105.92,
       105.72,
       106.62,
-      106.48
+      106.29
     ],
-    "dxy_ma14": 105.39,
+    "dxy_ma14": 105.38,
     "btc_price_last_seen": 45107.17,
     "btc_7d_change_pct": null,
     "btc_30d_change_pct": null,
