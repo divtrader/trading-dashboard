@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-18T14:06Z",
+  "generated_utc": "2026-12-18T16:06Z",
   "master": "braam",
   "retention_hours": 48,
-  "trade_count": 44,
+  "trade_count": 45,
   "trades": [
     {
       "trade_id": "SUIUSDT_20261125_CJ_001",
@@ -93,7 +93,7 @@
       "sl": 8.22057483,
       "tp1": 6.91824971,
       "tp2": 5.38351815,
-      "status": "PENDING",
+      "status": "OPEN",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
@@ -102,8 +102,8 @@
       "time_opened_utc": "00:02",
       "code_sha": "aac735357eb9",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-07T00:02Z",
-      "activated_utc": null
+      "feed_updated_utc": "2026-12-18T15:58Z",
+      "activated_utc": "2026-12-18T15:58Z"
     },
     {
       "trade_id": "RENDERUSDT_20261207_CB_001",
@@ -943,16 +943,16 @@
       "sl": 0.28189054,
       "tp1": 0.2731676,
       "tp2": 0.26057689,
-      "status": "OPEN",
+      "status": "STOPPED",
       "tp1_hit": false,
       "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": null,
+      "sl_hit": true,
+      "close_reason": "live Kraken exit: sl @ 0.28219",
       "date_opened": "2026-12-18",
       "time_opened_utc": "00:02",
       "code_sha": "2985c41d8708",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-18T04:23Z",
+      "feed_updated_utc": "2026-12-18T14:47Z",
       "activated_utc": "2026-12-18T04:23Z"
     },
     {
@@ -1103,6 +1103,31 @@
       "code_sha": "f58fa10eb88c",
       "sl_mode": "initial",
       "feed_updated_utc": "2026-12-18T14:02Z",
+      "activated_utc": null
+    },
+    {
+      "trade_id": "LTCUSDT_20261218_CJ_005",
+      "coin": "LTCUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "conviction": "MEDIUM",
+      "leverage": 3,
+      "entry_price": 39.48758188,
+      "entry_lo": 38.53016377,
+      "entry_hi": 42.35983623,
+      "sl": 38.3983314,
+      "tp1": 42.9297666,
+      "tp2": 45.78333721,
+      "status": "PENDING",
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "sl_hit": false,
+      "close_reason": null,
+      "date_opened": "2026-12-18",
+      "time_opened_utc": "16:02",
+      "code_sha": "0d5d9890871f",
+      "sl_mode": "initial",
+      "feed_updated_utc": "2026-12-18T16:02Z",
       "activated_utc": null
     }
   ]
