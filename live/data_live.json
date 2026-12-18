@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-18T04:18:01Z",
+  "last_updated_iso": "2026-12-18T04:24:20Z",
   "freshness": {
-    "engine_run_iso": "2026-12-18T04:17:25Z",
+    "engine_run_iso": "2026-12-18T04:23:44Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-18T04:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-18T04:18:01Z",
+    "published_iso": "2026-12-18T04:24:20Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,10 +18,10 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 92.8137,
-    "equity": 4132.773,
-    "available": 3111.3768,
-    "position_margin": 329.8338
+    "unrealized_pnl": 88.4515,
+    "equity": 4128.2643,
+    "available": 3106.8681,
+    "position_margin": 391.5259
   },
   "account_source": "live",
   "order_levels": {
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "12 min old",
+      "value": "18 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (205 records, 14 resting, 6 open, 72 closed)",
+      "value": "OK (205 records, 13 resting, 7 open, 72 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,132.77",
+      "value": "$4,128.26",
       "status": "ok",
       "action": null
     },
@@ -85,7 +85,7 @@
       "key": "orphan_orders",
       "tier": 1,
       "label": "Order reconciliation",
-      "value": "in sync (14 resting = journal)",
+      "value": "in sync (13 resting = journal)",
       "status": "ok",
       "action": null
     },
@@ -93,7 +93,7 @@
       "key": "position_protection",
       "tier": 1,
       "label": "Position protection",
-      "value": "all protected (6 open)",
+      "value": "all protected (7 open)",
       "status": "ok",
       "action": null
     },
@@ -735,31 +735,31 @@
       "sl": 0.28189054,
       "tp1": 0.2731676,
       "tp2": 0.26057689,
-      "capital_usd": 205.67,
+      "capital_usd": 205.64,
       "leverage": 3,
       "trading_system": "Braam",
       "track_only": false,
-      "status": "PENDING",
+      "status": "OPEN",
       "price_at_run": null,
-      "date_activated": null,
-      "time_activated_utc": null,
+      "date_activated": "2026-12-18",
+      "time_activated_utc": "04:23",
       "date_opened": "2026-12-18",
       "time_opened_utc": "00:02",
       "conviction": "MEDIUM",
-      "tp1_hit": null,
+      "tp1_hit": false,
       "sl_moved_to_be": null,
       "pnl_tp1_realized_usd": null,
       "tp2_hit": null,
       "pnl_tp1_estimated": null,
-      "live_executed": null,
-      "live_entry_fill": null,
+      "live_executed": true,
+      "live_entry_fill": 0.27915,
       "live_exit_fill": null,
-      "live_entry_slippage_pct": null,
-      "live_fees_usd": null,
+      "live_entry_slippage_pct": -0.0,
+      "live_fees_usd": 0.0,
       "live_funding_usd": null,
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
-      "live_filled_ts": null
+      "live_filled_ts": "2026-12-18T04:23:29.547000+00:00"
     },
     {
       "trade_id": "BNBUSDT_20261218_CJ_002",
@@ -865,6 +865,19 @@
     }
   ],
   "recent_opens": [
+    {
+      "trade_id": "TRXUSDT_20261218_CB_001",
+      "coin": "TRXUSDT",
+      "direction": "Short",
+      "trading_system": "Braam",
+      "entry_price": 0.27914507,
+      "live_entry_fill": 0.27915,
+      "tp1_hit": false,
+      "iso": "2026-12-18T04:23:29Z",
+      "_iso_ms": 1797567809000,
+      "rehearsal": false,
+      "venue": "kraken"
+    },
     {
       "trade_id": "XLMUSDT_20261214_CB_001",
       "coin": "XLMUSDT",
@@ -6793,7 +6806,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-18T04:07:30Z",
-      "last_seen_iso": "2026-12-18T04:17:25Z"
+      "last_seen_iso": "2026-12-18T04:23:44Z"
     },
     {
       "trade_id": "NEARUSDT_20261218_CB_001",
@@ -6805,7 +6818,7 @@
       "reason": "The engine runs one trade per coin on Kraken and NEAR already has one (NEARUSDT_20261215_CJ_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-18T02:07:02Z",
-      "last_seen_iso": "2026-12-18T04:17:25Z"
+      "last_seen_iso": "2026-12-18T04:23:44Z"
     },
     {
       "trade_id": "ETHUSDT_20261216_CB_001",
@@ -7086,7 +7099,7 @@
     "peak_capital_usd": 2458.61,
     "peak_concurrent": 13,
     "peak_date": "2026-12-02",
-    "deployed_trades": 445,
+    "deployed_trades": 446,
     "return_on_peak_pct": -26.47,
     "win_rate_pct": 37.6,
     "closed_count": 439,
@@ -7148,7 +7161,7 @@
         "peak_capital_usd": 2458.61,
         "peak_concurrent": 13,
         "peak_date": "2026-12-02",
-        "deployed_trades": 78,
+        "deployed_trades": 79,
         "return_on_peak_pct": -2.82,
         "win_rate_pct": 40.3,
         "closed_count": 72,
@@ -7195,8 +7208,21 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-18T04:18:01Z",
+    "updated_iso": "2026-12-18T04:24:20Z",
     "trades": [
+      {
+        "trade_id": "TRXUSDT_20261218_CB_001",
+        "coin": "TRXUSDT",
+        "direction": "Short",
+        "trading_system": "Braam",
+        "kraken": {
+          "status": "OPEN",
+          "ret_pct": null,
+          "pnl_usd": null,
+          "margin_usd": 205.6405
+        },
+        "mexc": null
+      },
       {
         "trade_id": "BNBUSDT_20261218_CJ_002",
         "coin": "BNBUSDT",
@@ -7207,19 +7233,6 @@
           "ret_pct": null,
           "pnl_usd": null,
           "margin_usd": 206.47
-        },
-        "mexc": null
-      },
-      {
-        "trade_id": "TRXUSDT_20261218_CB_001",
-        "coin": "TRXUSDT",
-        "direction": "Short",
-        "trading_system": "Braam",
-        "kraken": {
-          "status": "RESTING",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 205.67
         },
         "mexc": null
       },
