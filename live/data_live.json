@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-18T12:18:03Z",
+  "last_updated_iso": "2026-12-18T13:00:52Z",
   "freshness": {
-    "engine_run_iso": "2026-12-18T12:17:26Z",
+    "engine_run_iso": "2026-12-18T13:00:14Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-18T12:07:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-18T12:18:03Z",
+    "published_iso": "2026-12-18T13:00:52Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 115.463,
-    "equity": 4155.4344,
-    "available": 3134.0411,
+    "unrealized_pnl": 125.0437,
+    "equity": 4165.1438,
+    "available": 3143.7507,
     "position_margin": 391.5259
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "37s ago",
+      "value": "38s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "11 min old",
+      "value": "53 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,155.43",
+      "value": "$4,165.14",
       "status": "ok",
       "action": null
     },
@@ -6807,7 +6807,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-18T12:07:42Z",
-      "last_seen_iso": "2026-12-18T12:17:26Z"
+      "last_seen_iso": "2026-12-18T13:00:14Z"
     },
     {
       "trade_id": "LTCUSDT_20261218_CJ_003",
@@ -6843,7 +6843,7 @@
       "reason": "The engine runs one trade per coin on Kraken and NEAR already has one (NEARUSDT_20261215_CJ_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-18T02:07:02Z",
-      "last_seen_iso": "2026-12-18T12:17:26Z"
+      "last_seen_iso": "2026-12-18T13:00:14Z"
     },
     {
       "trade_id": "ETHUSDT_20261216_CB_001",
@@ -7233,7 +7233,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-18T12:18:03Z",
+    "updated_iso": "2026-12-18T13:00:52Z",
     "trades": [
       {
         "trade_id": "BNBUSDT_20261218_CJ_003",
