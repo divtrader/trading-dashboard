@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:18:01Z",
+  "updated": "2026-12-18T21:56:32Z",
   "venue": "mexc+kraken",
   "positions": {
     "1414291495": {
@@ -8800,7 +8800,7 @@
         "891eb2bf-ac36-4f26-9581-8b241208a913",
         "72a92a2d-1507-423c-a525-e008e3534b34"
       ],
-      "unrealized_pnl": 19.06219115310243,
+      "unrealized_pnl": 12.145611536611149,
       "fee_asset": [
         "usd"
       ],
@@ -9350,7 +9350,7 @@
         "43e2a292-533b-40b4-8e45-ba4ce3c8b3b9",
         "9a45a922-41d4-4fa4-987c-e20a23e99090"
       ],
-      "unrealized_pnl": -0.4709834148399983,
+      "unrealized_pnl": 0.7004198415399974,
       "fee_asset": [
         "usd"
       ],
@@ -9502,19 +9502,19 @@
       "leverage": 3,
       "entry_price": 0.2104,
       "entry_size": 3019.0,
-      "exit_size": 0,
+      "exit_size": 3019.0,
       "opened_at": "2026-12-17T11:12:34Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-18T21:54:47Z",
+      "close_price": 0.2189,
       "margin_usd": 211.732533,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": null,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.127,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "stopped_out",
+      "close_fills": 1,
+      "pnl_gross_usd": -25.6615,
+      "pnl_usd": -26.1931,
+      "tag": "LOSS",
+      "fees_usd": 0.4574,
+      "funding_usd": -0.0742,
       "fill_ids": [
         "559609a7-b0a8-4e6c-8dae-8d2ea33ad450",
         "3cbe1ea2-643c-43e4-800f-d6f817f070d8",
@@ -9522,14 +9522,15 @@
         "3b2b7699-6eec-4efe-994f-60705f683b90",
         "546edd66-70fd-435e-aad8-e33b124c40ca",
         "f62df1b8-b309-43c8-9976-b167aa2f9fb5",
-        "96fce40a-4b63-4e16-b58f-bdf3c2fe1bbe"
+        "96fce40a-4b63-4e16-b58f-bdf3c2fe1bbe",
+        "926b9810-d770-4d13-82a6-edd77ed651c5"
       ],
       "unrealized_pnl": -17.51814329089995,
       "resting_at": "2026-12-15T16:07:45Z",
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
+      "pnl_basis": "net",
       "venue": "kraken"
     },
     "TRXUSDT_20261217_CB_001": {
@@ -9588,7 +9589,7 @@
       "fill_ids": [
         "0aa9adf1-9c28-42f9-905b-3c1f5ba5d777"
       ],
-      "unrealized_pnl": -10.597715023258008,
+      "unrealized_pnl": -20.693985823834037,
       "fee_asset": [
         "usd"
       ],
@@ -9619,7 +9620,7 @@
       "fill_ids": [
         "1ca870ca-14a8-427d-827b-9082b5ee8111"
       ],
-      "unrealized_pnl": 15.970234128799957,
+      "unrealized_pnl": 7.057677184249994,
       "fee_asset": [
         "usd"
       ],
@@ -9651,7 +9652,7 @@
         "0fdb7546-b0c6-48f2-9de4-fb8533f723d3",
         "aefab9d3-56f8-4596-b9f0-cf8e356d0afc"
       ],
-      "unrealized_pnl": 31.98692237088,
+      "unrealized_pnl": 23.518329473359962,
       "fee_asset": [
         "usd"
       ],
@@ -9719,7 +9720,7 @@
         "c160c5d5-3622-43e4-85a4-9ec26aca91fd",
         "d3b467c7-ab75-4a45-bfd9-8ae352cc5be4"
       ],
-      "unrealized_pnl": 3.8891576581600034,
+      "unrealized_pnl": 5.241548908490005,
       "fee_asset": [
         "usd"
       ],
@@ -9751,7 +9752,7 @@
         "aa2f67d7-adf4-409e-87ab-06cb9a68a1b9",
         "bf73a42e-42e4-4306-917e-e38635f9bfcc"
       ],
-      "unrealized_pnl": 6.553885564875042,
+      "unrealized_pnl": -5.2278666907500115,
       "fee_asset": [
         "usd"
       ],
@@ -9766,27 +9767,60 @@
       "leverage": 3,
       "entry_price": 4.263,
       "entry_size": 144.2,
-      "exit_size": 0,
+      "exit_size": 144.2,
       "opened_at": "2026-12-18T20:28:09Z",
+      "closed_at": "2026-12-18T21:54:47Z",
+      "close_price": 4.3705131761,
+      "margin_usd": 204.9082,
+      "status": "CLOSED",
+      "close_reason": "stopped_out",
+      "close_fills": 1,
+      "pnl_gross_usd": -15.5034,
+      "pnl_usd": -15.94,
+      "tag": "LOSS",
+      "fees_usd": 0.438,
+      "funding_usd": 0.0014,
+      "fill_ids": [
+        "5a65e826-ded1-40e5-8c82-7d1a3d271f0c",
+        "97e9dfc8-f20b-40ba-b689-ce27fb62da74",
+        "9ef7b3fe-d42b-483d-9fcd-a121b07c76fb",
+        "def275dd-273d-4337-9b25-fd795af30cf8"
+      ],
+      "unrealized_pnl": -2.9405404595000375,
+      "fee_asset": [
+        "usd"
+      ],
+      "pnl_basis": "net",
+      "venue": "kraken"
+    },
+    "ETHUSDT_20261214_CJ_001": {
+      "position_id": "ETHUSDT_20261214_CJ_001",
+      "braam_trade_id": "ETHUSDT_20261214_CJ_001",
+      "coin": "ETHUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 1526.8,
+      "entry_size": 0.41,
+      "exit_size": 0,
+      "opened_at": "2026-12-18T21:54:45Z",
       "closed_at": null,
       "close_price": null,
-      "margin_usd": 204.9082,
+      "margin_usd": 208.662667,
       "status": "OPEN",
       "close_reason": null,
       "close_fills": null,
       "pnl_gross_usd": null,
       "pnl_usd": null,
       "tag": null,
-      "fees_usd": 0.1229,
+      "fees_usd": 0.1252,
       "funding_usd": null,
       "fill_ids": [
-        "5a65e826-ded1-40e5-8c82-7d1a3d271f0c"
+        "78b69636-ef7f-4ba0-9007-c1fe7fedc6c9"
       ],
-      "unrealized_pnl": -2.9405404595000375,
+      "unrealized_pnl": -0.8351354742116314,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
       "venue": "kraken"
     }
   },
