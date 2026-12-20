@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-20T02:18:01Z",
+  "last_updated_iso": "2026-12-20T03:10:34Z",
   "freshness": {
-    "engine_run_iso": "2026-12-20T02:17:22Z",
+    "engine_run_iso": "2026-12-20T03:09:52Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-20T02:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-20T02:18:01Z",
+    "published_iso": "2026-12-20T03:10:34Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,10 +18,10 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 36.8975,
-    "equity": 4005.7709,
-    "available": 3174.2684,
-    "position_margin": 457.945
+    "unrealized_pnl": 52.8181,
+    "equity": 4035.0141,
+    "available": 3250.0883,
+    "position_margin": 411.3684
   },
   "account_source": "live",
   "order_levels": {
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "39s ago",
+      "value": "42s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "12 min old",
+      "value": "64 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (237 records, 8 resting, 9 open, 78 closed)",
+      "value": "OK (237 records, 7 resting, 10 open, 78 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,005.77",
+      "value": "$4,035.01",
       "status": "ok",
       "action": null
     },
@@ -85,7 +85,7 @@
       "key": "orphan_orders",
       "tier": 1,
       "label": "Order reconciliation",
-      "value": "in sync (8 resting = journal)",
+      "value": "in sync (7 resting = journal)",
       "status": "ok",
       "action": null
     },
@@ -463,31 +463,31 @@
       "sl": 0.04641878,
       "tp1": 0.0533007,
       "tp2": 0.05782113,
-      "capital_usd": 206.56,
+      "capital_usd": 206.55,
       "leverage": 3,
       "trading_system": "John",
       "track_only": false,
-      "status": "PENDING",
+      "status": "OPEN",
       "price_at_run": null,
-      "date_activated": null,
-      "time_activated_utc": null,
+      "date_activated": "2026-12-20",
+      "time_activated_utc": "03:08",
       "date_opened": "2026-12-17",
       "time_opened_utc": "08:02",
       "conviction": "MEDIUM",
-      "tp1_hit": null,
+      "tp1_hit": false,
       "sl_moved_to_be": null,
       "pnl_tp1_realized_usd": null,
       "tp2_hit": null,
       "pnl_tp1_estimated": null,
-      "live_executed": null,
-      "live_entry_fill": null,
+      "live_executed": true,
+      "live_entry_fill": 0.04745,
       "live_exit_fill": null,
-      "live_entry_slippage_pct": null,
-      "live_fees_usd": null,
+      "live_entry_slippage_pct": 0.0,
+      "live_fees_usd": 0.0,
       "live_funding_usd": null,
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
-      "live_filled_ts": null
+      "live_filled_ts": "2026-12-20T03:08:34.021000+00:00"
     },
     {
       "trade_id": "HBARUSDT_20261217_CJ_002",
@@ -711,6 +711,19 @@
     }
   ],
   "recent_opens": [
+    {
+      "trade_id": "HBARUSDT_20261217_CJ_001",
+      "coin": "HBARUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "entry_price": 0.04745029,
+      "live_entry_fill": 0.04745,
+      "tp1_hit": false,
+      "iso": "2026-12-20T03:08:34Z",
+      "_iso_ms": 1797736114000,
+      "rehearsal": false,
+      "venue": "kraken"
+    },
     {
       "trade_id": "ADAUSDT_20261219_CJ_005",
       "coin": "ADAUSDT",
@@ -7356,7 +7369,7 @@
     "peak_capital_usd": 2458.61,
     "peak_concurrent": 13,
     "peak_date": "2026-12-02",
-    "deployed_trades": 454,
+    "deployed_trades": 455,
     "return_on_peak_pct": -30.63,
     "win_rate_pct": 37.1,
     "closed_count": 445,
@@ -7418,7 +7431,7 @@
         "peak_capital_usd": 2458.61,
         "peak_concurrent": 13,
         "peak_date": "2026-12-02",
-        "deployed_trades": 87,
+        "deployed_trades": 88,
         "return_on_peak_pct": -6.98,
         "win_rate_pct": 37.2,
         "closed_count": 78,
@@ -7465,8 +7478,21 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-20T02:18:01Z",
+    "updated_iso": "2026-12-20T03:10:34Z",
     "trades": [
+      {
+        "trade_id": "HBARUSDT_20261217_CJ_001",
+        "coin": "HBARUSDT",
+        "direction": "Long",
+        "trading_system": "John",
+        "kraken": {
+          "status": "OPEN",
+          "ret_pct": null,
+          "pnl_usd": null,
+          "margin_usd": 206.5498
+        },
+        "mexc": null
+      },
       {
         "trade_id": "ETHUSDT_20261220_CJ_001",
         "coin": "ETHUSDT",
@@ -8153,19 +8179,6 @@
           "ret_pct": -15.936,
           "pnl_usd": -33.4171,
           "margin_usd": 209.6984
-        },
-        "mexc": null
-      },
-      {
-        "trade_id": "HBARUSDT_20261217_CJ_001",
-        "coin": "HBARUSDT",
-        "direction": "Long",
-        "trading_system": "John",
-        "kraken": {
-          "status": "RESTING",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 206.56
         },
         "mexc": null
       },
