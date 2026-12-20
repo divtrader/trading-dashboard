@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-20T16:06:53Z",
+  "last_updated_iso": "2026-12-20T18:07:10Z",
   "mexc_account": null,
   "order_levels": {
     "checked": 0,
@@ -128,7 +128,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "OPEN",
-      "price_at_run": 0.5929,
+      "price_at_run": 0.595,
       "date_activated": "2026-11-27",
       "time_activated_utc": "04:00",
       "date_opened": "2026-11-25",
@@ -162,7 +162,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.04928,
+      "price_at_run": 0.04951,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-08",
@@ -196,7 +196,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 2.318,
+      "price_at_run": 2.328,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-15",
@@ -230,7 +230,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.2806,
+      "price_at_run": 0.2805,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-15",
@@ -264,7 +264,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 43.78,
+      "price_at_run": 43.99,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-18",
@@ -298,7 +298,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 7.886,
+      "price_at_run": 7.93,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-19",
@@ -332,7 +332,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.5929,
+      "price_at_run": 0.595,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-19",
@@ -366,7 +366,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 170.9,
+      "price_at_run": 172.1,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-20",
@@ -456,40 +456,6 @@
       "rehearsal_vol": 213
     },
     {
-      "trade_id": "ETHUSDT_20261220_CJ_003",
-      "coin": "ETHUSDT",
-      "direction": "Long",
-      "entry_price": 1489.49945705,
-      "sl": 1452.61942258,
-      "tp1": 1676.59479054,
-      "tp2": 1693.67115484,
-      "capital_usd": 201.44,
-      "leverage": 3,
-      "trading_system": "John",
-      "track_only": false,
-      "status": "PENDING",
-      "price_at_run": 1532.97,
-      "date_activated": null,
-      "time_activated_utc": null,
-      "date_opened": "2026-12-20",
-      "time_opened_utc": "16:02",
-      "conviction": "MEDIUM",
-      "tp1_hit": false,
-      "sl_moved_to_be": null,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": false,
-      "live_executed": null,
-      "live_entry_fill": null,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": null,
-      "live_fees_usd": null,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
-      "rehearsal": true,
-      "rehearsal_size_usd": 201.44,
-      "rehearsal_vol": 40
-    },
-    {
       "trade_id": "ONDOUSDT_20261220_CB_001",
       "coin": "ONDOUSDT",
       "direction": "Short",
@@ -522,6 +488,40 @@
       "rehearsal": true,
       "rehearsal_size_usd": 171.79,
       "rehearsal_vol": 239
+    },
+    {
+      "trade_id": "AVAXUSDT_20261220_CB_001",
+      "coin": "AVAXUSDT",
+      "direction": "Short",
+      "entry_price": 5.99708879,
+      "sl": 6.15962414,
+      "tp1": 5.43796202,
+      "tp2": 4.70145568,
+      "capital_usd": 197.84,
+      "leverage": 3,
+      "trading_system": "Braam",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": 5.979,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-20",
+      "time_opened_utc": "16:02",
+      "conviction": "MEDIUM",
+      "tp1_hit": false,
+      "sl_moved_to_be": false,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": false,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": true,
+      "rehearsal_size_usd": 197.84,
+      "rehearsal_vol": 989
     }
   ],
   "recent_signals": [
@@ -552,19 +552,6 @@
       "rehearsal": true
     },
     {
-      "trade_id": "ETHUSDT_20261220_CJ_003",
-      "coin": "ETHUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "entry_price": 1489.49945705,
-      "tp1": 1676.59479054,
-      "sl": 1452.61942258,
-      "conviction": "MEDIUM",
-      "track_only": false,
-      "iso": "2026-12-20T16:02:00Z",
-      "rehearsal": true
-    },
-    {
       "trade_id": "ONDOUSDT_20261220_CB_001",
       "coin": "ONDOUSDT",
       "direction": "Short",
@@ -576,21 +563,22 @@
       "track_only": false,
       "iso": "2026-12-20T16:02:00Z",
       "rehearsal": true
+    },
+    {
+      "trade_id": "AVAXUSDT_20261220_CB_001",
+      "coin": "AVAXUSDT",
+      "direction": "Short",
+      "trading_system": "Braam",
+      "entry_price": 5.99708879,
+      "tp1": 5.43796202,
+      "sl": 6.15962414,
+      "conviction": "MEDIUM",
+      "track_only": false,
+      "iso": "2026-12-20T16:02:00Z",
+      "rehearsal": true
     }
   ],
   "recent_opens": [
-    {
-      "trade_id": "NEARUSDT_20261218_CB_001",
-      "coin": "NEARUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 2.31959582,
-      "live_entry_fill": null,
-      "tp1_hit": false,
-      "iso": "2026-12-18T18:02:00Z",
-      "_iso_ms": 1797616920000,
-      "rehearsal": true
-    },
     {
       "trade_id": "NEARUSDT_20261220_CB_001",
       "coin": "NEARUSDT",
@@ -4434,6 +4422,13 @@
       "trading_system": "John",
       "close_reason": "BTC entered full BEAR regime and DOGEUSDT has 82% BTC correlation \u2014 active Long ",
       "iso": "2026-12-20T14:02:00Z"
+    },
+    {
+      "coin": "ETHUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "close_reason": "BTC entered full BEAR regime and ETHUSDT has 94% BTC correlation \u2014 active Long n",
+      "iso": "2026-12-20T18:03:00Z"
     }
   ],
   "tp1_hits_open": [
@@ -4471,8 +4466,8 @@
         "closed_count": 2
       }
     },
-    "live_trade_count_total": 701,
+    "live_trade_count_total": 702,
     "live_real_count": 504,
-    "live_rehearsal_count": 197
+    "live_rehearsal_count": 198
   }
 }
