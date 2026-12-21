@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-21T00:06:47Z",
+  "last_updated_iso": "2026-12-21T02:06:47Z",
   "mexc_account": null,
   "order_levels": {
     "checked": 0,
@@ -128,7 +128,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "OPEN",
-      "price_at_run": 0.5854,
+      "price_at_run": 0.5828,
       "date_activated": "2026-11-27",
       "time_activated_utc": "04:00",
       "date_opened": "2026-11-25",
@@ -162,7 +162,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.04883,
+      "price_at_run": 0.04835,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-08",
@@ -196,7 +196,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 2.319,
+      "price_at_run": 2.284,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-15",
@@ -230,7 +230,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.2801,
+      "price_at_run": 0.2796,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-15",
@@ -264,7 +264,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 43.32,
+      "price_at_run": 43.07,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-18",
@@ -298,7 +298,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 7.872,
+      "price_at_run": 7.802,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-19",
@@ -388,19 +388,19 @@
       "rehearsal_vol": 239
     },
     {
-      "trade_id": "BTCUSDT_20261221_CJ_001",
-      "coin": "BTCUSDT",
-      "direction": "Long",
-      "entry_price": 45594.7112666,
-      "sl": 44672.27778141,
-      "tp1": 49657.93833055,
-      "tp2": 53141.40975651,
-      "capital_usd": 25.43,
+      "trade_id": "CAKEUSDT_20261221_CJ_001",
+      "coin": "CAKEUSDT",
+      "direction": "Short",
+      "entry_price": 1.50319589,
+      "sl": 1.52518639,
+      "tp1": 1.38791964,
+      "tp2": 1.21862721,
+      "capital_usd": 43.08,
       "leverage": 3,
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 46434.08,
+      "price_at_run": 1.416,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-21",
@@ -418,8 +418,8 @@
       "live_funding_usd": null,
       "live_tp1_pnl_usd": null,
       "rehearsal": true,
-      "rehearsal_size_usd": 25.43,
-      "rehearsal_vol": 16
+      "rehearsal_size_usd": 43.08,
+      "rehearsal_vol": 85
     }
   ],
   "recent_signals": [
@@ -437,13 +437,13 @@
       "rehearsal": true
     },
     {
-      "trade_id": "BTCUSDT_20261221_CJ_001",
-      "coin": "BTCUSDT",
-      "direction": "Long",
+      "trade_id": "CAKEUSDT_20261221_CJ_001",
+      "coin": "CAKEUSDT",
+      "direction": "Short",
       "trading_system": "John",
-      "entry_price": 45594.7112666,
-      "tp1": 49657.93833055,
-      "sl": 44672.27778141,
+      "entry_price": 1.50319589,
+      "tp1": 1.38791964,
+      "sl": 1.52518639,
       "conviction": "MEDIUM",
       "track_only": false,
       "iso": "2026-12-21T00:02:00Z",
@@ -4268,25 +4268,18 @@
   ],
   "recent_cancels": [
     {
-      "coin": "BTCUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "close_reason": "BTC entered full BEAR regime and BTCUSDT has 100% BTC correlation \u2014 active Long ",
-      "iso": "2026-12-20T14:02:00Z"
-    },
-    {
-      "coin": "DOGEUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "close_reason": "BTC entered full BEAR regime and DOGEUSDT has 82% BTC correlation \u2014 active Long ",
-      "iso": "2026-12-20T14:02:00Z"
-    },
-    {
       "coin": "ETHUSDT",
       "direction": "Long",
       "trading_system": "John",
       "close_reason": "BTC entered full BEAR regime and ETHUSDT has 94% BTC correlation \u2014 active Long n",
       "iso": "2026-12-20T18:03:00Z"
+    },
+    {
+      "coin": "BTCUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "close_reason": "BTC entered full BEAR regime and BTCUSDT has 100% BTC correlation \u2014 active Long ",
+      "iso": "2026-12-21T02:02:00Z"
     }
   ],
   "tp1_hits_open": [
@@ -4324,8 +4317,8 @@
         "closed_count": 2
       }
     },
-    "live_trade_count_total": 699,
+    "live_trade_count_total": 700,
     "live_real_count": 504,
-    "live_rehearsal_count": 195
+    "live_rehearsal_count": 196
   }
 }
