@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-22T04:07Z",
+  "generated_utc": "2026-12-22T06:06Z",
   "master": "braam",
   "retention_hours": 48,
-  "trade_count": 32,
+  "trade_count": 31,
   "trades": [
     {
       "trade_id": "SUIUSDT_20261125_CJ_001",
@@ -190,7 +190,7 @@
       "entry_price": 0.12283018,
       "entry_lo": 0.12221603,
       "entry_hi": 0.12344433,
-      "sl": 0.11562746,
+      "sl": 0.11455021,
       "tp1": 0.11399125,
       "tp2": 0.1043,
       "status": "OPEN",
@@ -618,16 +618,16 @@
       "sl": 0.22374445,
       "tp1": 0.19468038,
       "tp2": 0.15289349,
-      "status": "PENDING",
+      "status": "CANCELLED",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
-      "close_reason": null,
+      "close_reason": "Stale 24.0h \u2265 24h grace: Price $0.1483 is 44.8% below entry $0.2147",
       "date_opened": "2026-12-20",
       "time_opened_utc": "16:02",
       "code_sha": "afe89eef011b",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-20T16:02Z",
+      "feed_updated_utc": "2026-12-22T06:02Z",
       "activated_utc": null
     },
     {
@@ -778,31 +778,6 @@
       "code_sha": "7422bd908db6",
       "sl_mode": "initial",
       "feed_updated_utc": "2026-12-21T12:03Z",
-      "activated_utc": null
-    },
-    {
-      "trade_id": "XRPUSDT_20261222_CJ_001",
-      "coin": "XRPUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "conviction": "MEDIUM",
-      "leverage": 3,
-      "entry_price": 0.74601164,
-      "entry_lo": 0.73702328,
-      "entry_hi": 0.77297672,
-      "sl": 0.73222629,
-      "tp1": 0.83200114,
-      "tp2": 0.92072561,
-      "status": "PENDING",
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": null,
-      "date_opened": "2026-12-22",
-      "time_opened_utc": "04:03",
-      "code_sha": "a8e1d1a8d54c",
-      "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-22T04:03Z",
       "activated_utc": null
     }
   ]
