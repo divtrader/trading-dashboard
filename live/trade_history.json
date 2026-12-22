@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:19:56Z",
+  "updated": "2026-12-22T23:24:58Z",
   "venue": "mexc+kraken",
   "positions": {
     "1414291495": {
@@ -8800,7 +8800,7 @@
         "891eb2bf-ac36-4f26-9581-8b241208a913",
         "72a92a2d-1507-423c-a525-e008e3534b34"
       ],
-      "unrealized_pnl": -10.538013861878389,
+      "unrealized_pnl": -9.439850080800024,
       "fee_asset": [
         "usd"
       ],
@@ -9760,7 +9760,7 @@
         "aa2f67d7-adf4-409e-87ab-06cb9a68a1b9",
         "bf73a42e-42e4-4306-917e-e38635f9bfcc"
       ],
-      "unrealized_pnl": -14.056390113150002,
+      "unrealized_pnl": -13.199911456050014,
       "fee_asset": [
         "usd"
       ],
@@ -9893,7 +9893,7 @@
         "356c6c0b-4899-4666-ac3f-a196ddea80ac",
         "a1947ea8-c7ad-488d-afb9-2f76efea1064"
       ],
-      "unrealized_pnl": 27.498633684440026,
+      "unrealized_pnl": 28.733678199799986,
       "fee_asset": [
         "usd"
       ],
@@ -9925,7 +9925,7 @@
         "f76fbaf3-cee0-407c-9a32-26a2e7d69888",
         "abd60620-040a-423b-85df-f834ae61d612"
       ],
-      "unrealized_pnl": -5.225713599912047,
+      "unrealized_pnl": -3.449267944615997,
       "fee_asset": [
         "usd"
       ],
@@ -10023,7 +10023,7 @@
       "fill_ids": [
         "209d9ff4-c360-4d31-8a2a-4c495e30590e"
       ],
-      "unrealized_pnl": 13.746173652489999,
+      "unrealized_pnl": 13.847794948734391,
       "fee_asset": [
         "usd"
       ],
@@ -10054,7 +10054,7 @@
       "fill_ids": [
         "5ebd0359-2386-4434-9f5d-45cecae73279"
       ],
-      "unrealized_pnl": -3.4453848060000505,
+      "unrealized_pnl": -3.402696556799988,
       "fee_asset": [
         "usd"
       ],
@@ -10166,27 +10166,29 @@
       "leverage": 3,
       "entry_price": 0.10483,
       "entry_size": 5899.0,
-      "exit_size": 0,
+      "exit_size": 5899.0,
       "opened_at": "2026-12-22T15:48:00Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-22T23:22:47Z",
+      "close_price": 0.1114803746,
       "margin_usd": 206.130723,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": null,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.1237,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "stopped_out",
+      "close_fills": 1,
+      "pnl_gross_usd": -39.23056,
+      "pnl_usd": -39.69346,
+      "tag": "LOSS",
+      "fees_usd": 0.4525,
+      "funding_usd": -0.0104,
       "fill_ids": [
-        "64f5dbb2-60e2-4af4-8dac-e065b4f3e119"
+        "64f5dbb2-60e2-4af4-8dac-e065b4f3e119",
+        "c38a86b7-9bae-4f27-89cc-082555272d75",
+        "f6a094bb-a29d-4e42-a90c-59f9642b240a"
       ],
       "unrealized_pnl": -33.98055689123998,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
+      "pnl_basis": "net",
       "venue": "kraken"
     },
     "TAOUSDT_20261221_CB_001": {
@@ -10214,7 +10216,7 @@
         "0a729ab4-640f-4249-b1c2-9b707e673659",
         "8fd6d083-90b8-4811-9f05-c234bef7e376"
       ],
-      "unrealized_pnl": 1.4846992075095649,
+      "unrealized_pnl": 1.0367077626139314,
       "fee_asset": [
         "usd"
       ],
@@ -10315,7 +10317,7 @@
         "c88ab6e5-bd23-46a6-98ee-b81dc43b668a",
         "f6924fb4-7f84-409a-b8b3-3a5de1caa8f1"
       ],
-      "unrealized_pnl": 0.8944283394799538,
+      "unrealized_pnl": 1.5776874999599242,
       "fee_asset": [
         "usd"
       ],
@@ -10346,7 +10348,7 @@
       "fill_ids": [
         "4eb82fc7-233e-4af8-9f35-0cc840e4a145"
       ],
-      "unrealized_pnl": 4.485970749520073,
+      "unrealized_pnl": 4.187543516519998,
       "fee_asset": [
         "usd"
       ],
@@ -10409,7 +10411,7 @@
       "fill_ids": [
         "e2236be4-1dcd-434e-b81a-a2a420fb8a18"
       ],
-      "unrealized_pnl": 12.033142171424918,
+      "unrealized_pnl": 11.34333392997592,
       "fee_asset": [
         "usd"
       ],
@@ -13431,6 +13433,15 @@
       "entry_price": 0.09967,
       "resting_at": "2026-12-22T23:17:50Z",
       "braam_trade_id": "ALGOUSDT_20261222_CJ_001",
+      "status": "RESTING"
+    },
+    "a38686f3-eadf-43a6-8326-4191fd9c8f95": {
+      "order_id": "a38686f3-eadf-43a6-8326-4191fd9c8f95",
+      "coin": "ONDOUSDT",
+      "direction": "Short",
+      "entry_price": 0.1631,
+      "resting_at": "2026-12-22T23:24:10Z",
+      "braam_trade_id": "ONDOUSDT_20261222_CJ_001",
       "status": "RESTING"
     }
   },
