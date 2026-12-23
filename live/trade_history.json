@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T04:18:21Z",
+  "updated": "2026-12-23T04:43:07Z",
   "venue": "mexc+kraken",
   "positions": {
     "1414291495": {
@@ -8800,7 +8800,7 @@
         "891eb2bf-ac36-4f26-9581-8b241208a913",
         "72a92a2d-1507-423c-a525-e008e3534b34"
       ],
-      "unrealized_pnl": 9.235818697751965,
+      "unrealized_pnl": 5.173416577151975,
       "fee_asset": [
         "usd"
       ],
@@ -9760,7 +9760,7 @@
         "aa2f67d7-adf4-409e-87ab-06cb9a68a1b9",
         "bf73a42e-42e4-4306-917e-e38635f9bfcc"
       ],
-      "unrealized_pnl": 1.4098104172500014,
+      "unrealized_pnl": 0.8826200590000055,
       "fee_asset": [
         "usd"
       ],
@@ -9893,7 +9893,7 @@
         "356c6c0b-4899-4666-ac3f-a196ddea80ac",
         "a1947ea8-c7ad-488d-afb9-2f76efea1064"
       ],
-      "unrealized_pnl": 12.151435138279995,
+      "unrealized_pnl": 13.902221278460006,
       "fee_asset": [
         "usd"
       ],
@@ -9925,7 +9925,7 @@
         "f76fbaf3-cee0-407c-9a32-26a2e7d69888",
         "abd60620-040a-423b-85df-f834ae61d612"
       ],
-      "unrealized_pnl": 22.631251471607964,
+      "unrealized_pnl": 20.49794242714395,
       "fee_asset": [
         "usd"
       ],
@@ -10023,7 +10023,7 @@
       "fill_ids": [
         "209d9ff4-c360-4d31-8a2a-4c495e30590e"
       ],
-      "unrealized_pnl": 31.959788066168585,
+      "unrealized_pnl": 30.055030473770376,
       "fee_asset": [
         "usd"
       ],
@@ -10038,27 +10038,28 @@
       "leverage": 3,
       "entry_price": 0.28146,
       "entry_size": 2140.0,
-      "exit_size": 0,
+      "exit_size": 2140.0,
       "opened_at": "2026-12-20T18:59:02Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-23T04:41:30Z",
+      "close_price": 0.28398,
       "margin_usd": 200.7748,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": null,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.1205,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "stopped_out",
+      "close_fills": 1,
+      "pnl_gross_usd": -5.3928,
+      "pnl_usd": -5.7136,
+      "tag": "LOSS",
+      "fees_usd": 0.4244,
+      "funding_usd": 0.1036,
       "fill_ids": [
-        "5ebd0359-2386-4434-9f5d-45cecae73279"
+        "5ebd0359-2386-4434-9f5d-45cecae73279",
+        "a0ec6f1e-7439-4ae7-a3ee-c10832f9f884"
       ],
       "unrealized_pnl": -4.677226735799993,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
+      "pnl_basis": "net",
       "venue": "kraken"
     },
     "SUIUSDT_20261219_CJ_001": {
@@ -10216,7 +10217,7 @@
         "0a729ab4-640f-4249-b1c2-9b707e673659",
         "8fd6d083-90b8-4811-9f05-c234bef7e376"
       ],
-      "unrealized_pnl": 0.09354925581120085,
+      "unrealized_pnl": 0.21370262462640083,
       "fee_asset": [
         "usd"
       ],
@@ -10317,7 +10318,7 @@
         "c88ab6e5-bd23-46a6-98ee-b81dc43b668a",
         "f6924fb4-7f84-409a-b8b3-3a5de1caa8f1"
       ],
-      "unrealized_pnl": 8.16554614165999,
+      "unrealized_pnl": 7.189699908149982,
       "fee_asset": [
         "usd"
       ],
@@ -10348,7 +10349,7 @@
       "fill_ids": [
         "4eb82fc7-233e-4af8-9f35-0cc840e4a145"
       ],
-      "unrealized_pnl": 28.048435287340055,
+      "unrealized_pnl": 25.432715891700102,
       "fee_asset": [
         "usd"
       ],
@@ -10411,7 +10412,7 @@
       "fill_ids": [
         "e2236be4-1dcd-434e-b81a-a2a420fb8a18"
       ],
-      "unrealized_pnl": 34.474414165577976,
+      "unrealized_pnl": 33.402251802924,
       "fee_asset": [
         "usd"
       ],
@@ -13552,6 +13553,15 @@
       "entry_price": 7.647,
       "resting_at": "2026-12-23T00:08:05Z",
       "braam_trade_id": "LINKUSDT_20261219_CJ_001",
+      "status": "RESTING"
+    },
+    "a386f8b2-975a-4584-81d8-f4f241177991": {
+      "order_id": "a386f8b2-975a-4584-81d8-f4f241177991",
+      "coin": "CAKEUSDT",
+      "direction": "Long",
+      "entry_price": 1.3853,
+      "resting_at": "2026-12-23T04:42:13Z",
+      "braam_trade_id": "CAKEUSDT_20261223_CJ_001",
       "status": "RESTING"
     }
   },
