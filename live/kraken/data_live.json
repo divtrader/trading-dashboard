@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-23T16:18:22Z",
+  "last_updated_iso": "2026-12-23T17:18:38Z",
   "freshness": {
-    "engine_run_iso": "2026-12-23T16:17:29Z",
+    "engine_run_iso": "2026-12-23T17:17:44Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-23T16:07:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-23T16:18:22Z",
+    "published_iso": "2026-12-23T17:18:38Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 136.6645,
-    "equity": 4097.5188,
-    "available": 3180.4553,
+    "unrealized_pnl": 132.0362,
+    "equity": 4093.0849,
+    "available": 3176.0212,
     "position_margin": 491.3285
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "53s ago",
+      "value": "54s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "11 min old",
+      "value": "71 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,097.52",
+      "value": "$4,093.08",
       "status": "ok",
       "action": null
     },
@@ -3142,7 +3142,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-23T16:08:16Z",
-      "last_seen_iso": "2026-12-23T16:17:29Z"
+      "last_seen_iso": "2026-12-23T17:17:44Z"
     },
     {
       "trade_id": "APTUSDT_20261223_CJ_003",
@@ -3166,7 +3166,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-23T12:07:10Z",
-      "last_seen_iso": "2026-12-23T16:17:29Z"
+      "last_seen_iso": "2026-12-23T17:17:44Z"
     },
     {
       "trade_id": "BTCUSDT_20261223_CJ_001",
@@ -3190,7 +3190,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-23T06:07:10Z",
-      "last_seen_iso": "2026-12-23T16:17:29Z"
+      "last_seen_iso": "2026-12-23T17:17:44Z"
     },
     {
       "trade_id": "ONDOUSDT_20261223_CB_001",
@@ -3202,7 +3202,7 @@
       "reason": "The engine runs one trade per coin on Kraken and ONDO already has one (ONDOUSDT_20261222_CJ_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-23T06:07:10Z",
-      "last_seen_iso": "2026-12-23T16:17:29Z"
+      "last_seen_iso": "2026-12-23T17:17:44Z"
     },
     {
       "trade_id": "APTUSDT_20261223_CJ_001",
@@ -3334,7 +3334,7 @@
       "reason": "The engine runs one trade per coin on Kraken and LTC already has one (LTCUSDT_20261218_CJ_006 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-21T10:07:26Z",
-      "last_seen_iso": "2026-12-23T16:17:29Z"
+      "last_seen_iso": "2026-12-23T17:17:44Z"
     },
     {
       "trade_id": "DOGEUSDT_20261221_CB_001",
@@ -3636,7 +3636,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-23T16:18:22Z",
+    "updated_iso": "2026-12-23T17:18:38Z",
     "trades": [
       {
         "trade_id": "ETHUSDT_20261223_CJ_001",
