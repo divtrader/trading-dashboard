@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-23T06:08:03Z",
+  "last_updated_iso": "2026-12-23T06:16:48Z",
   "freshness": {
-    "engine_run_iso": "2026-12-23T06:07:10Z",
+    "engine_run_iso": "2026-12-23T06:15:58Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-23T06:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-23T06:08:03Z",
+    "published_iso": "2026-12-23T06:16:48Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 152.0529,
-    "equity": 4112.5446,
-    "available": 3291.3728,
+    "unrealized_pnl": 150.4102,
+    "equity": 4111.6251,
+    "available": 3290.4532,
     "position_margin": 395.4372
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "53s ago",
+      "value": "50s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "2 min old",
+      "value": "10 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,112.54",
+      "value": "$4,111.63",
       "status": "ok",
       "action": null
     },
@@ -3134,7 +3134,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-23T06:07:10Z",
-      "last_seen_iso": "2026-12-23T06:07:10Z"
+      "last_seen_iso": "2026-12-23T06:15:58Z"
     },
     {
       "trade_id": "ONDOUSDT_20261223_CB_001",
@@ -3146,7 +3146,7 @@
       "reason": "The engine runs one trade per coin on Kraken and ONDO already has one (ONDOUSDT_20261222_CJ_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-23T06:07:10Z",
-      "last_seen_iso": "2026-12-23T06:07:10Z"
+      "last_seen_iso": "2026-12-23T06:15:58Z"
     },
     {
       "trade_id": "APTUSDT_20261223_CJ_001",
@@ -3170,7 +3170,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-23T00:07:49Z",
-      "last_seen_iso": "2026-12-23T06:07:10Z"
+      "last_seen_iso": "2026-12-23T06:15:58Z"
     },
     {
       "trade_id": "BNBUSDT_20261222_CJ_004",
@@ -3290,7 +3290,7 @@
       "reason": "The engine runs one trade per coin on Kraken and LTC already has one (LTCUSDT_20261218_CJ_006 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-21T10:07:26Z",
-      "last_seen_iso": "2026-12-23T06:07:10Z"
+      "last_seen_iso": "2026-12-23T06:15:58Z"
     },
     {
       "trade_id": "DOGEUSDT_20261221_CB_001",
@@ -3628,7 +3628,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-23T06:08:03Z",
+    "updated_iso": "2026-12-23T06:16:48Z",
     "trades": [
       {
         "trade_id": "TRXUSDT_20261220_CB_001",
