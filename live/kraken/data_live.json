@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-23T01:18:38Z",
+  "last_updated_iso": "2026-12-23T02:06:50Z",
   "freshness": {
-    "engine_run_iso": "2026-12-23T01:17:25Z",
+    "engine_run_iso": "2026-12-23T02:05:52Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-23T00:07:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-23T01:18:38Z",
+    "published_iso": "2026-12-23T02:06:50Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,10 +18,10 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 142.7606,
-    "equity": 4061.38,
-    "available": 3187.2044,
-    "position_margin": 569.0616
+    "unrealized_pnl": 183.7345,
+    "equity": 4110.4322,
+    "available": 3290.6397,
+    "position_margin": 514.6786
   },
   "account_source": "live",
   "order_levels": {
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "73s ago",
+      "value": "58s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "71 min old",
+      "value": "119 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (262 records, 9 resting, 12 open, 90 closed)",
+      "value": "OK (262 records, 8 resting, 13 open, 90 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,061.38",
+      "value": "$4,110.43",
       "status": "ok",
       "action": null
     },
@@ -85,7 +85,7 @@
       "key": "orphan_orders",
       "tier": 1,
       "label": "Order reconciliation",
-      "value": "in sync (9 resting = journal)",
+      "value": "in sync (8 resting = journal)",
       "status": "ok",
       "action": null
     },
@@ -361,31 +361,31 @@
       "sl": 7.46320175,
       "tp1": 8.64885767,
       "tp2": 8.7105965,
-      "capital_usd": 178.63,
+      "capital_usd": 178.43,
       "leverage": 3,
       "trading_system": "John",
       "track_only": false,
-      "status": "PENDING",
+      "status": "OPEN",
       "price_at_run": null,
-      "date_activated": null,
-      "time_activated_utc": null,
+      "date_activated": "2026-12-23",
+      "time_activated_utc": "02:05",
       "date_opened": "2026-12-19",
       "time_opened_utc": "00:02",
       "conviction": "MEDIUM",
-      "tp1_hit": null,
+      "tp1_hit": false,
       "sl_moved_to_be": null,
       "pnl_tp1_realized_usd": null,
       "tp2_hit": null,
       "pnl_tp1_estimated": null,
-      "live_executed": null,
-      "live_entry_fill": null,
+      "live_executed": true,
+      "live_entry_fill": 7.647,
       "live_exit_fill": null,
-      "live_entry_slippage_pct": null,
-      "live_fees_usd": null,
+      "live_entry_slippage_pct": -0.0,
+      "live_fees_usd": 0.0,
       "live_funding_usd": null,
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
-      "live_filled_ts": null
+      "live_filled_ts": "2026-12-23T02:05:06.042000+00:00"
     },
     {
       "trade_id": "TRXUSDT_20261220_CB_001",
@@ -978,6 +978,18 @@
       "tp1_hit": false,
       "iso": "2026-12-23T01:17:45Z",
       "_iso_ms": 1797988665000,
+      "rehearsal": false
+    },
+    {
+      "trade_id": "LINKUSDT_20261219_CJ_001",
+      "coin": "LINKUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "entry_price": 7.64656405,
+      "live_entry_fill": 7.647,
+      "tp1_hit": false,
+      "iso": "2026-12-23T02:05:06Z",
+      "_iso_ms": 1797991506000,
       "rehearsal": false
     }
   ],
@@ -3087,7 +3099,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-23T00:07:49Z",
-      "last_seen_iso": "2026-12-23T01:17:25Z"
+      "last_seen_iso": "2026-12-23T02:05:52Z"
     },
     {
       "trade_id": "BNBUSDT_20261222_CJ_004",
@@ -3207,7 +3219,7 @@
       "reason": "The engine runs one trade per coin on Kraken and LTC already has one (LTCUSDT_20261218_CJ_006 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-21T10:07:26Z",
-      "last_seen_iso": "2026-12-23T01:17:25Z"
+      "last_seen_iso": "2026-12-23T02:05:52Z"
     },
     {
       "trade_id": "DOGEUSDT_20261221_CB_001",
@@ -3500,7 +3512,7 @@
     "peak_capital_usd": 2856.88,
     "peak_concurrent": 14,
     "peak_date": "2026-12-20",
-    "deployed_trades": 102,
+    "deployed_trades": 103,
     "return_on_peak_pct": -7.53,
     "win_rate_pct": 35.6,
     "closed_count": 90,
@@ -3545,8 +3557,21 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-23T01:18:38Z",
+    "updated_iso": "2026-12-23T02:06:50Z",
     "trades": [
+      {
+        "trade_id": "LINKUSDT_20261219_CJ_001",
+        "coin": "LINKUSDT",
+        "direction": "Long",
+        "trading_system": "John",
+        "kraken": {
+          "status": "OPEN",
+          "ret_pct": null,
+          "pnl_usd": null,
+          "margin_usd": 178.43
+        },
+        "mexc": null
+      },
       {
         "trade_id": "DOGEUSDT_20261223_CJ_001",
         "coin": "DOGEUSDT",
@@ -4324,19 +4349,6 @@
           "ret_pct": -5.375,
           "pnl_usd": -11.2149,
           "margin_usd": 208.6627
-        },
-        "mexc": null
-      },
-      {
-        "trade_id": "LINKUSDT_20261219_CJ_001",
-        "coin": "LINKUSDT",
-        "direction": "Long",
-        "trading_system": "John",
-        "kraken": {
-          "status": "RESTING",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 178.63
         },
         "mexc": null
       },
