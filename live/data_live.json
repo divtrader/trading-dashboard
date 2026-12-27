@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-27T05:18:21Z",
+  "last_updated_iso": "2026-12-27T06:00:24Z",
   "freshness": {
-    "engine_run_iso": "2026-12-27T05:17:24Z",
+    "engine_run_iso": "2026-12-27T05:59:29Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-27T04:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-27T05:18:21Z",
+    "published_iso": "2026-12-27T06:00:24Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 139.2965,
-    "equity": 4122.3225,
-    "available": 3288.6009,
+    "unrealized_pnl": 132.5091,
+    "equity": 4115.363,
+    "available": 3281.6413,
     "position_margin": 526.8469
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "57s ago",
+      "value": "55s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "72 min old",
+      "value": "114 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,122.32",
+      "value": "$4,115.36",
       "status": "ok",
       "action": null
     },
@@ -109,7 +109,7 @@
       "key": "signals_skipped",
       "tier": 1,
       "label": "Feed trades not taken",
-      "value": "45 (35 margin cap, 5 coin slot taken, 3 source past tp1, 2 coin not listed)",
+      "value": "44 (35 margin cap, 5 coin slot taken, 3 source past tp1, 1 coin not listed)",
       "status": "info",
       "action": null
     }
@@ -7267,7 +7267,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-27T04:07:10Z",
-      "last_seen_iso": "2026-12-27T05:17:24Z"
+      "last_seen_iso": "2026-12-27T05:59:29Z"
     },
     {
       "trade_id": "RENDERUSDT_20261227_CJ_001",
@@ -7279,7 +7279,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-27T00:07:19Z",
-      "last_seen_iso": "2026-12-27T05:17:24Z"
+      "last_seen_iso": "2026-12-27T05:59:29Z"
     },
     {
       "trade_id": "BNBUSDT_20261227_CJ_001",
@@ -7303,7 +7303,7 @@
       "reason": "The engine runs one trade per coin on Kraken and ADA already has one (ADAUSDT_20261223_CJ_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-26T12:07:34Z",
-      "last_seen_iso": "2026-12-27T05:17:24Z"
+      "last_seen_iso": "2026-12-27T05:59:29Z"
     },
     {
       "trade_id": "UNIUSDT_20261226_CJ_001",
@@ -7459,7 +7459,7 @@
       "reason": "The engine runs one trade per coin on Kraken and ONDO already has one (ONDOUSDT_20261222_CJ_001 is open).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-23T06:07:10Z",
-      "last_seen_iso": "2026-12-27T05:17:24Z"
+      "last_seen_iso": "2026-12-27T05:59:29Z"
     },
     {
       "trade_id": "APTUSDT_20261223_CJ_001",
@@ -7784,18 +7784,6 @@
       "reason_short": "feed trade already past TP1",
       "iso": "2026-11-24T20:07:17Z",
       "last_seen_iso": "2026-12-03T07:18:06Z"
-    },
-    {
-      "trade_id": "THETAUSDT_20261120_CJ_001",
-      "coin": "THETAUSDT",
-      "direction": "Short",
-      "trading_system": "John",
-      "entry_price": 0.133575,
-      "reason_code": "coin_not_listed",
-      "reason": "THETA has no perpetual contract on Kraken.",
-      "reason_short": "coin not on Kraken",
-      "iso": "2026-11-21T14:07:33Z",
-      "last_seen_iso": "2026-11-27T05:17:58Z"
     }
   ],
   "tp1_hits_open": [
@@ -7927,7 +7915,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-27T05:18:21Z",
+    "updated_iso": "2026-12-27T06:00:24Z",
     "trades": [
       {
         "trade_id": "SUIUSDT_20261224_CJ_001",
