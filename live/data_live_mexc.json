@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-27T06:06:34Z",
+  "last_updated_iso": "2026-12-27T08:06:44Z",
   "mexc_account": null,
   "order_levels": {
     "checked": 0,
@@ -61,7 +61,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (1780 records)",
+      "value": "OK (1781 records)",
       "status": "ok",
       "action": null
     },
@@ -128,7 +128,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "OPEN",
-      "price_at_run": 0.567,
+      "price_at_run": 0.5731,
       "date_activated": "2026-11-27",
       "time_activated_utc": "04:00",
       "date_opened": "2026-11-25",
@@ -162,7 +162,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.2866,
+      "price_at_run": 0.2868,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-15",
@@ -230,7 +230,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "OPEN",
-      "price_at_run": 0.8034,
+      "price_at_run": 0.8064,
       "date_activated": "2026-12-22",
       "time_activated_utc": "04:00",
       "date_opened": "2026-12-22",
@@ -264,7 +264,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.107,
+      "price_at_run": 0.1076,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-22",
@@ -298,7 +298,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 1.521,
+      "price_at_run": 1.525,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-23",
@@ -366,7 +366,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.1265,
+      "price_at_run": 0.1275,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-23",
@@ -468,7 +468,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 1.012,
+      "price_at_run": 1.02,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-27",
@@ -488,6 +488,40 @@
       "rehearsal": true,
       "rehearsal_size_usd": 27.29,
       "rehearsal_vol": 82
+    },
+    {
+      "trade_id": "TAOUSDT_20261227_CJ_001",
+      "coin": "TAOUSDT",
+      "direction": "Long",
+      "entry_price": 176.85,
+      "sl": 171.72169205,
+      "tp1": 197.38924119,
+      "tp2": 206.45661589,
+      "capital_usd": 205.05,
+      "leverage": 3,
+      "trading_system": "John",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": 183.3,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-27",
+      "time_opened_utc": "08:02",
+      "conviction": "MEDIUM",
+      "tp1_hit": false,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": false,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": true,
+      "rehearsal_size_usd": 205.05,
+      "rehearsal_vol": 347
     }
   ],
   "recent_signals": [
@@ -502,6 +536,19 @@
       "conviction": "MEDIUM",
       "track_only": false,
       "iso": "2026-12-27T00:02:00Z",
+      "rehearsal": true
+    },
+    {
+      "trade_id": "TAOUSDT_20261227_CJ_001",
+      "coin": "TAOUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "entry_price": 176.85,
+      "tp1": 197.38924119,
+      "sl": 171.72169205,
+      "conviction": "MEDIUM",
+      "track_only": false,
+      "iso": "2026-12-27T08:02:00Z",
       "rehearsal": true
     }
   ],
@@ -4365,8 +4412,8 @@
         "closed_count": 2
       }
     },
-    "live_trade_count_total": 736,
+    "live_trade_count_total": 737,
     "live_real_count": 504,
-    "live_rehearsal_count": 232
+    "live_rehearsal_count": 233
   }
 }
