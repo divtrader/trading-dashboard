@@ -1,7 +1,7 @@
 {
   "mode": "live",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-26T22:07:07Z",
+  "last_updated_iso": "2026-12-27T00:06:53Z",
   "mexc_account": null,
   "order_levels": {
     "checked": 0,
@@ -15,28 +15,28 @@
       "label": "MEXC AlgoTrading sub-account (live orders)",
       "name": "MEXC_ALGO_KEY",
       "expires": "2026-08-27",
-      "days_left": -121,
+      "days_left": -122,
       "status": "urgent"
     },
     {
       "label": "GitHub PAT (dashboard deploy)",
       "name": "DASHBOARD_PAT",
       "expires": "2126-01-01",
-      "days_left": 36165,
+      "days_left": 36164,
       "status": "ok"
     },
     {
       "label": "Google Drive OAuth (journal sync)",
       "name": "GDRIVE_OAUTH_TOKEN",
       "expires": "2126-01-01",
-      "days_left": 36165,
+      "days_left": 36164,
       "status": "ok"
     },
     {
       "label": "Telegram Bot (trade alerts)",
       "name": "TELEGRAM_TOKEN",
       "expires": "2126-01-01",
-      "days_left": 36165,
+      "days_left": 36164,
       "status": "ok"
     }
   ],
@@ -61,7 +61,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (1776 records)",
+      "value": "OK (1779 records)",
       "status": "ok",
       "action": null
     },
@@ -85,7 +85,7 @@
       "key": "apikey_MEXC_ALGO_KEY",
       "tier": 1,
       "label": "MEXC AlgoTrading sub-account (live orders)",
-      "value": "-121d left (2026-08-27)",
+      "value": "-122d left (2026-08-27)",
       "status": "urgent",
       "action": "Rotate key + update GitHub/Cloudflare secret."
     },
@@ -93,7 +93,7 @@
       "key": "apikey_DASHBOARD_PAT",
       "tier": 1,
       "label": "GitHub PAT (dashboard deploy)",
-      "value": "36165d left (2126-01-01)",
+      "value": "36164d left (2126-01-01)",
       "status": "ok",
       "action": null
     },
@@ -101,7 +101,7 @@
       "key": "apikey_GDRIVE_OAUTH_TOKEN",
       "tier": 1,
       "label": "Google Drive OAuth (journal sync)",
-      "value": "36165d left (2126-01-01)",
+      "value": "36164d left (2126-01-01)",
       "status": "ok",
       "action": null
     },
@@ -109,7 +109,7 @@
       "key": "apikey_TELEGRAM_TOKEN",
       "tier": 1,
       "label": "Telegram Bot (trade alerts)",
-      "value": "36165d left (2126-01-01)",
+      "value": "36164d left (2126-01-01)",
       "status": "ok",
       "action": null
     }
@@ -128,7 +128,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "OPEN",
-      "price_at_run": 0.5703,
+      "price_at_run": 0.5697,
       "date_activated": "2026-11-27",
       "time_activated_utc": "04:00",
       "date_opened": "2026-11-25",
@@ -162,7 +162,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.2863,
+      "price_at_run": 0.2862,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-15",
@@ -230,7 +230,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "OPEN",
-      "price_at_run": 0.8055,
+      "price_at_run": 0.8038,
       "date_activated": "2026-12-22",
       "time_activated_utc": "04:00",
       "date_opened": "2026-12-22",
@@ -264,7 +264,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.1073,
+      "price_at_run": 0.1063,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-22",
@@ -289,10 +289,10 @@
       "trade_id": "CAKEUSDT_20261223_CJ_001",
       "coin": "CAKEUSDT",
       "direction": "Long",
-      "entry_price": 1.45051726,
-      "sl": 1.42671629,
-      "tp1": 1.69516864,
-      "tp2": 1.77856742,
+      "entry_price": 1.40925,
+      "sl": 1.38626978,
+      "tp1": 1.67634647,
+      "tp2": 1.78446045,
       "capital_usd": 97.88,
       "leverage": 3,
       "trading_system": "John",
@@ -317,7 +317,7 @@
       "live_tp1_pnl_usd": null,
       "rehearsal": true,
       "rehearsal_size_usd": 97.88,
-      "rehearsal_vol": 202
+      "rehearsal_vol": 208
     },
     {
       "trade_id": "ONDOUSDT_20261223_CB_001",
@@ -366,7 +366,7 @@
       "trading_system": "John",
       "track_only": false,
       "status": "PENDING",
-      "price_at_run": 0.1272,
+      "price_at_run": 0.1268,
       "date_activated": null,
       "time_activated_utc": null,
       "date_opened": "2026-12-23",
@@ -454,33 +454,101 @@
       "rehearsal": true,
       "rehearsal_size_usd": 178.8,
       "rehearsal_vol": 4154
+    },
+    {
+      "trade_id": "BNBUSDT_20261227_CJ_001",
+      "coin": "BNBUSDT",
+      "direction": "Long",
+      "entry_price": 452.81950619,
+      "sl": 446.33173753,
+      "tp1": 505.88290579,
+      "tp2": 523.85560495,
+      "capital_usd": 204.99,
+      "leverage": 3,
+      "trading_system": "John",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": 467.2,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-27",
+      "time_opened_utc": "00:02",
+      "conviction": "MEDIUM",
+      "tp1_hit": false,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": false,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": true,
+      "rehearsal_size_usd": 204.99,
+      "rehearsal_vol": 135
+    },
+    {
+      "trade_id": "RENDERUSDT_20261227_CJ_001",
+      "coin": "RENDERUSDT",
+      "direction": "Long",
+      "entry_price": 0.99000139,
+      "sl": 0.96930482,
+      "tp1": 1.09307189,
+      "tp2": 1.10339037,
+      "capital_usd": 27.29,
+      "leverage": 3,
+      "trading_system": "John",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": 1.014,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-27",
+      "time_opened_utc": "00:02",
+      "conviction": "MEDIUM",
+      "tp1_hit": false,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": false,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": true,
+      "rehearsal_size_usd": 27.29,
+      "rehearsal_vol": 82
     }
   ],
   "recent_signals": [
     {
-      "trade_id": "XLMUSDT_20261226_CB_001",
-      "coin": "XLMUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 0.11689621,
-      "tp1": 0.10793391,
-      "sl": 0.12031013,
+      "trade_id": "BNBUSDT_20261227_CJ_001",
+      "coin": "BNBUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "entry_price": 452.81950619,
+      "tp1": 505.88290579,
+      "sl": 446.33173753,
       "conviction": "MEDIUM",
       "track_only": false,
-      "iso": "2026-12-26T12:03:00Z",
+      "iso": "2026-12-27T00:02:00Z",
       "rehearsal": true
     },
     {
-      "trade_id": "ADAUSDT_20261226_CB_001",
-      "coin": "ADAUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 0.12911735,
-      "tp1": 0.12182891,
-      "sl": 0.13391354,
+      "trade_id": "RENDERUSDT_20261227_CJ_001",
+      "coin": "RENDERUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "entry_price": 0.99000139,
+      "tp1": 1.09307189,
+      "sl": 0.96930482,
       "conviction": "MEDIUM",
       "track_only": false,
-      "iso": "2026-12-26T12:03:00Z",
+      "iso": "2026-12-27T00:02:00Z",
       "rehearsal": true
     }
   ],
@@ -4287,64 +4355,7 @@
       "rehearsal": false
     }
   ],
-  "recent_cancels": [
-    {
-      "coin": "BTCUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "close_reason": "BTC entered full BEAR regime and BTCUSDT has 100% BTC correlation \u2014 active Long ",
-      "iso": "2026-12-26T12:02:00Z"
-    },
-    {
-      "coin": "BNBUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "close_reason": "BTC entered full BEAR regime and BNBUSDT has 85% BTC correlation \u2014 active Long n",
-      "iso": "2026-12-26T12:02:00Z"
-    },
-    {
-      "coin": "APTUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "close_reason": "BTC entered full BEAR regime and APTUSDT has 82% BTC correlation \u2014 active Long n",
-      "iso": "2026-12-26T12:02:00Z"
-    },
-    {
-      "coin": "LTCUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "close_reason": "BTC entered full BEAR regime and LTCUSDT has 88% BTC correlation \u2014 active Long n",
-      "iso": "2026-12-26T12:02:00Z"
-    },
-    {
-      "coin": "AVAXUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "close_reason": "BTC entered full BEAR regime and AVAXUSDT has 88% BTC correlation \u2014 active Long ",
-      "iso": "2026-12-26T12:02:00Z"
-    },
-    {
-      "coin": "SOLUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "close_reason": "BTC entered full BEAR regime and SOLUSDT has 92% BTC correlation \u2014 active Long n",
-      "iso": "2026-12-26T12:02:00Z"
-    },
-    {
-      "coin": "DOGEUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "close_reason": "BTC entered full BEAR regime and DOGEUSDT has 82% BTC correlation \u2014 active Long ",
-      "iso": "2026-12-26T12:02:00Z"
-    },
-    {
-      "coin": "UNIUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "close_reason": "BTC entered full BEAR regime and UNIUSDT has 82% BTC correlation \u2014 active Long n",
-      "iso": "2026-12-26T12:03:00Z"
-    }
-  ],
+  "recent_cancels": [],
   "tp1_hits_open": [
     {
       "coin": "SUIUSDT",
@@ -4386,8 +4397,8 @@
         "closed_count": 2
       }
     },
-    "live_trade_count_total": 733,
+    "live_trade_count_total": 735,
     "live_real_count": 504,
-    "live_rehearsal_count": 229
+    "live_rehearsal_count": 231
   }
 }
