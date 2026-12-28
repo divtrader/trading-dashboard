@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T08:18:10Z",
+  "updated": "2026-12-28T08:26:17Z",
   "venue": "mexc+kraken",
   "positions": {
     "1414291495": {
@@ -9764,7 +9764,7 @@
         "bf73a42e-42e4-4306-917e-e38635f9bfcc",
         "25a79003-20f8-4ca1-9904-5d48097b1b34"
       ],
-      "unrealized_pnl": -0.08728381234998839,
+      "unrealized_pnl": -0.06945536640001349,
       "fee_asset": [
         "usd"
       ],
@@ -9897,7 +9897,7 @@
         "356c6c0b-4899-4666-ac3f-a196ddea80ac",
         "a1947ea8-c7ad-488d-afb9-2f76efea1064"
       ],
-      "unrealized_pnl": 0.14124107583260764,
+      "unrealized_pnl": 0.2055275699400067,
       "fee_asset": [
         "usd"
       ],
@@ -9929,7 +9929,7 @@
         "f76fbaf3-cee0-407c-9a32-26a2e7d69888",
         "abd60620-040a-423b-85df-f834ae61d612"
       ],
-      "unrealized_pnl": 22.67971538289596,
+      "unrealized_pnl": 22.746081233199998,
       "fee_asset": [
         "usd"
       ],
@@ -10029,7 +10029,7 @@
         "a6de7723-fe7c-42da-aa8f-dba43fefdd22",
         "a8c454c2-31ff-47f0-b8c0-ce495cc2c4c1"
       ],
-      "unrealized_pnl": 23.48617980500929,
+      "unrealized_pnl": 23.84310969662931,
       "fee_asset": [
         "usd"
       ],
@@ -10143,27 +10143,28 @@
       "leverage": 3,
       "entry_price": 0.04455,
       "entry_size": 13821.0,
-      "exit_size": 11057.0,
+      "exit_size": 13821.0,
       "opened_at": "2026-12-22T01:38:23Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-28T08:24:13Z",
+      "close_price": 0.0471480472,
       "margin_usd": 205.24185,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": 35.93525,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.3874,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "tp1_breakeven",
+      "close_fills": 2,
+      "pnl_gross_usd": 35.90761,
+      "pnl_usd": 36.035674,
+      "tag": "WIN",
+      "fees_usd": 0.449,
+      "funding_usd": 0.577064,
       "fill_ids": [
         "1c40dc8e-db22-4a6f-b6e4-f2eedbfdde92",
-        "f48ee921-c4d4-4e8d-8c8f-faae6966a9f8"
+        "f48ee921-c4d4-4e8d-8c8f-faae6966a9f8",
+        "7553cf12-54bf-4fb9-b94a-f3f4d604905d"
       ],
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
+      "pnl_basis": "net",
       "venue": "kraken"
     },
     "ALGOUSDT_20261221_CB_001": {
@@ -10328,7 +10329,7 @@
         "2255cc94-7361-421c-97fc-b0cb4486e5ed",
         "b844e7d8-a557-4419-a592-7c05cc99e1a3"
       ],
-      "unrealized_pnl": 7.1089298239534005,
+      "unrealized_pnl": 7.261445793153401,
       "fee_asset": [
         "usd"
       ],
@@ -10428,7 +10429,7 @@
         "e2236be4-1dcd-434e-b81a-a2a420fb8a18",
         "8b2735ec-e7a6-4083-ba40-934c7b1bc250"
       ],
-      "unrealized_pnl": 24.649698215009995,
+      "unrealized_pnl": 25.254935356287973,
       "fee_asset": [
         "usd"
       ],
@@ -10558,7 +10559,7 @@
       "fill_ids": [
         "645fc2a9-f0db-4c62-bc7a-cca59dc07319"
       ],
-      "unrealized_pnl": 8.748833810486339,
+      "unrealized_pnl": 9.21815901725708,
       "fee_asset": [
         "usd"
       ],
@@ -10591,7 +10592,7 @@
         "384af7ea-9b79-463a-9212-cdea2c68b14d",
         "8f3c8ef9-869a-4d39-8c83-43c46284b51a"
       ],
-      "unrealized_pnl": 12.71813860072,
+      "unrealized_pnl": 13.831275061920003,
       "fee_asset": [
         "usd"
       ],
@@ -10656,7 +10657,7 @@
       "fill_ids": [
         "b67e6ed9-8e0c-4189-87f4-02fb764f75aa"
       ],
-      "unrealized_pnl": 15.498017038728392,
+      "unrealized_pnl": 17.045425937068106,
       "fee_asset": [
         "usd"
       ],
@@ -14232,6 +14233,15 @@
       "entry_price": 0.8016,
       "resting_at": "2026-12-28T07:14:08Z",
       "braam_trade_id": "XRPUSDT_20261228_CB_001",
+      "status": "RESTING"
+    },
+    "a391576d-b76f-4bea-a8a9-a739e820791d": {
+      "order_id": "a391576d-b76f-4bea-a8a9-a739e820791d",
+      "coin": "BTCUSDT",
+      "direction": "Short",
+      "entry_price": 50138.0,
+      "resting_at": "2026-12-28T08:25:23Z",
+      "braam_trade_id": "BTCUSDT_20261228_CJ_001",
       "status": "RESTING"
     }
   },
