@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-28T06:57:18Z",
+  "last_updated_iso": "2026-12-28T07:11:13Z",
   "freshness": {
-    "engine_run_iso": "2026-12-28T06:56:26Z",
+    "engine_run_iso": "2026-12-28T07:09:53Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-28T06:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-28T06:57:18Z",
+    "published_iso": "2026-12-28T07:11:13Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,15 +18,15 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 116.612,
-    "equity": 4136.2342,
-    "available": 3347.9001,
-    "position_margin": 428.5128
+    "unrealized_pnl": 114.0403,
+    "equity": 4141.4094,
+    "available": 3501.5779,
+    "position_margin": 258.1209
   },
   "account_source": "live",
   "order_levels": {
-    "checked": 21,
-    "in_sync": 21,
+    "checked": 19,
+    "in_sync": 19,
     "drifted": [],
     "reconciling": [],
     "detail": []
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "52s ago",
+      "value": "80s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "51 min old",
+      "value": "65 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (277 records, 7 resting, 14 open, 99 closed)",
+      "value": "OK (278 records, 8 resting, 11 open, 102 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,136.23",
+      "value": "$4,141.41",
       "status": "ok",
       "action": null
     },
@@ -85,7 +85,7 @@
       "key": "orphan_orders",
       "tier": 1,
       "label": "Order reconciliation",
-      "value": "in sync (7 resting = journal)",
+      "value": "in sync (8 resting = journal)",
       "status": "ok",
       "action": null
     },
@@ -93,7 +93,7 @@
       "key": "position_protection",
       "tier": 1,
       "label": "Position protection",
-      "value": "all protected (12 open)",
+      "value": "all protected (9 open)",
       "status": "ok",
       "action": null
     },
@@ -109,7 +109,7 @@
       "key": "signals_skipped",
       "tier": 1,
       "label": "Feed trades not taken",
-      "value": "54 (45 margin cap, 5 coin slot taken, 3 source past tp1, 1 coin not listed)",
+      "value": "53 (44 margin cap, 5 coin slot taken, 3 source past tp1, 1 coin not listed)",
       "status": "info",
       "action": null
     }
@@ -134,8 +134,8 @@
       "date_opened": "2026-12-07",
       "time_opened_utc": "00:02",
       "conviction": "HIGH",
-      "tp1_hit": false,
-      "sl_moved_to_be": null,
+      "tp1_hit": true,
+      "sl_moved_to_be": false,
       "pnl_tp1_realized_usd": null,
       "tp2_hit": null,
       "pnl_tp1_estimated": null,
@@ -145,7 +145,7 @@
       "live_entry_slippage_pct": -0.0,
       "live_fees_usd": 0.0,
       "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
+      "live_tp1_pnl_usd": 10.094,
       "rehearsal": false,
       "live_filled_ts": "2026-12-18T15:58:38.069000+00:00"
     },
@@ -372,8 +372,8 @@
       "date_opened": "2026-12-21",
       "time_opened_utc": "00:02",
       "conviction": "MEDIUM",
-      "tp1_hit": false,
-      "sl_moved_to_be": null,
+      "tp1_hit": true,
+      "sl_moved_to_be": false,
       "pnl_tp1_realized_usd": null,
       "tp2_hit": null,
       "pnl_tp1_estimated": null,
@@ -383,7 +383,7 @@
       "live_entry_slippage_pct": -0.0,
       "live_fees_usd": 0.0,
       "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
+      "live_tp1_pnl_usd": 24.39642,
       "rehearsal": false,
       "live_filled_ts": "2026-12-22T22:23:08.020000+00:00"
     },
@@ -420,40 +420,6 @@
       "live_tp1_pnl_usd": 35.93525,
       "rehearsal": false,
       "live_filled_ts": "2026-12-22T01:38:23.696000+00:00"
-    },
-    {
-      "trade_id": "SUIUSDT_20261221_CB_001",
-      "coin": "SUIUSDT",
-      "direction": "Short",
-      "entry_price": 0.58519858,
-      "sl": 0.58037017,
-      "tp1": 0.565,
-      "tp2": 0.5497,
-      "capital_usd": 207.94,
-      "leverage": 3,
-      "trading_system": "Braam",
-      "track_only": false,
-      "status": "OPEN",
-      "price_at_run": null,
-      "date_activated": "2026-12-22",
-      "time_activated_utc": "22:05",
-      "date_opened": "2026-12-21",
-      "time_opened_utc": "12:03",
-      "conviction": "MEDIUM",
-      "tp1_hit": true,
-      "sl_moved_to_be": true,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": true,
-      "live_entry_fill": 0.5852,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": -0.0,
-      "live_fees_usd": 0.0,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": 10.5534,
-      "rehearsal": false,
-      "live_filled_ts": "2026-12-22T22:05:17.147000+00:00"
     },
     {
       "trade_id": "NEARUSDT_20261220_CB_001",
@@ -762,76 +728,56 @@
       "live_filled_ts": null
     },
     {
-      "trade_id": "TAOUSDT_20261227_CJ_001",
-      "coin": "TAOUSDT",
-      "direction": "Long",
-      "entry_price": 180.9876842,
-      "sl": 175.92919566,
-      "tp1": 197.23481619,
-      "tp2": 209.44160868,
-      "capital_usd": 205.12,
+      "trade_id": "ALGOUSDT_20261228_CB_001",
+      "coin": "ALGOUSDT",
+      "direction": "Short",
+      "entry_price": 0.1071165,
+      "sl": 0.11217422,
+      "tp1": 0.09674125,
+      "tp2": 0.07054019,
+      "capital_usd": 207.1,
       "leverage": 3,
-      "trading_system": "John",
+      "trading_system": "Braam",
       "track_only": false,
-      "status": "OPEN",
+      "status": "PENDING",
       "price_at_run": null,
-      "date_activated": "2026-12-27",
-      "time_activated_utc": "23:11",
-      "date_opened": "2026-12-27",
-      "time_opened_utc": "08:02",
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-28",
+      "time_opened_utc": "00:02",
       "conviction": "MEDIUM",
-      "tp1_hit": false,
+      "tp1_hit": null,
       "sl_moved_to_be": null,
       "pnl_tp1_realized_usd": null,
       "tp2_hit": null,
       "pnl_tp1_estimated": null,
-      "live_executed": true,
-      "live_entry_fill": 180.99,
+      "live_executed": null,
+      "live_entry_fill": null,
       "live_exit_fill": null,
-      "live_entry_slippage_pct": 0.0,
-      "live_fees_usd": 0.0,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
       "live_funding_usd": null,
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
-      "live_filled_ts": "2026-12-27T23:11:49.135000+00:00"
-    },
-    {
-      "trade_id": "UNIUSDT_20261227_CJ_001",
-      "coin": "UNIUSDT",
-      "direction": "Long",
-      "entry_price": 4.533771,
-      "sl": 4.42962495,
-      "tp1": 5.002802,
-      "tp2": 5.1717501,
-      "capital_usd": 201.99,
-      "leverage": 3,
-      "trading_system": "John",
-      "track_only": false,
-      "status": "OPEN",
-      "price_at_run": null,
-      "date_activated": "2026-12-28",
-      "time_activated_utc": "06:45",
-      "date_opened": "2026-12-27",
-      "time_opened_utc": "12:02",
-      "conviction": "MEDIUM",
-      "tp1_hit": false,
-      "sl_moved_to_be": null,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": true,
-      "live_entry_fill": 4.436,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": -2.1614,
-      "live_fees_usd": 0.0,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
-      "rehearsal": false,
-      "live_filled_ts": "2026-12-28T06:45:11.283000+00:00"
+      "live_filled_ts": null
     }
   ],
   "dry_run_plans": [],
-  "recent_signals": [],
+  "recent_signals": [
+    {
+      "trade_id": "ALGOUSDT_20261228_CB_001",
+      "coin": "ALGOUSDT",
+      "direction": "Short",
+      "trading_system": "Braam",
+      "entry_price": 0.1071165,
+      "tp1": 0.09674125,
+      "sl": 0.11217422,
+      "conviction": "MEDIUM",
+      "track_only": false,
+      "iso": "2026-12-28T00:02:00Z",
+      "rehearsal": false
+    }
+  ],
   "recent_opens": [
     {
       "trade_id": "ADAUSDT_20261224_CJ_001",
@@ -3171,6 +3117,75 @@
       "close_cause": null,
       "margin_usd": 204.5147,
       "leverage": 3
+    },
+    {
+      "trade_id": "UNIUSDT_20261227_CJ_001",
+      "coin": "UNIUSDT",
+      "direction": "Long",
+      "status": "STOPPED",
+      "pnl_usd": -1.56,
+      "close_reason": "stopped_out",
+      "date_closed": "2026-12-28",
+      "time_closed_utc": "07:01",
+      "trading_system": "John",
+      "live_entry_fill": 4.436,
+      "live_exit_fill": 4.429,
+      "live_entry_slippage_pct": -2.1614,
+      "live_fees_usd": 0.6055,
+      "live_funding_usd": -0.0002,
+      "pnl_estimated": null,
+      "won": false,
+      "close_iso": "2026-12-28T07:01:54Z",
+      "rehearsal": false,
+      "close_cause": null,
+      "margin_usd": 201.9859,
+      "leverage": 3
+    },
+    {
+      "trade_id": "SUIUSDT_20261221_CB_001",
+      "coin": "SUIUSDT",
+      "direction": "Short",
+      "status": "TP2_HIT",
+      "pnl_usd": 28.72,
+      "close_reason": "tp1_tp2",
+      "date_closed": "2026-12-28",
+      "time_closed_utc": "07:10",
+      "trading_system": "Braam",
+      "live_entry_fill": 0.5852,
+      "live_exit_fill": 0.5500371482,
+      "live_entry_slippage_pct": -0.0,
+      "live_fees_usd": 0.4222,
+      "live_funding_usd": -0.149392,
+      "pnl_estimated": null,
+      "won": true,
+      "close_iso": "2026-12-28T07:10:07Z",
+      "rehearsal": false,
+      "close_cause": null,
+      "margin_usd": 207.9411,
+      "leverage": 3
+    },
+    {
+      "trade_id": "TAOUSDT_20261227_CJ_001",
+      "coin": "TAOUSDT",
+      "direction": "Long",
+      "status": "STOPPED",
+      "pnl_usd": -18.69,
+      "close_reason": "stopped_out",
+      "date_closed": "2026-12-28",
+      "time_closed_utc": "07:10",
+      "trading_system": "John",
+      "live_entry_fill": 180.99,
+      "live_exit_fill": 175.6258235294,
+      "live_entry_slippage_pct": 0.0,
+      "live_fees_usd": 0.4216,
+      "live_funding_usd": -0.0281,
+      "pnl_estimated": null,
+      "won": false,
+      "close_iso": "2026-12-28T07:10:08Z",
+      "rehearsal": false,
+      "close_cause": null,
+      "margin_usd": 205.122,
+      "leverage": 3
     }
   ],
   "recent_cancels": [
@@ -3214,7 +3229,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-28T04:07:41Z",
-      "last_seen_iso": "2026-12-28T06:56:26Z"
+      "last_seen_iso": "2026-12-28T07:09:53Z"
     },
     {
       "trade_id": "DOGEUSDT_20261228_CJ_001",
@@ -3238,7 +3253,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-28T02:07:38Z",
-      "last_seen_iso": "2026-12-28T06:56:26Z"
+      "last_seen_iso": "2026-12-28T07:09:53Z"
     },
     {
       "trade_id": "XRPUSDT_20261228_CB_001",
@@ -3250,7 +3265,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-28T00:07:34Z",
-      "last_seen_iso": "2026-12-28T06:56:26Z"
+      "last_seen_iso": "2026-12-28T07:09:53Z"
     },
     {
       "trade_id": "ETHUSDT_20261228_CB_001",
@@ -3262,19 +3277,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-28T00:07:34Z",
-      "last_seen_iso": "2026-12-28T06:56:26Z"
-    },
-    {
-      "trade_id": "ALGOUSDT_20261228_CB_001",
-      "coin": "ALGOUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 0.1071165,
-      "reason_code": "margin_cap",
-      "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
-      "reason_short": "20-trade limit reached",
-      "iso": "2026-12-28T00:07:34Z",
-      "last_seen_iso": "2026-12-28T06:56:26Z"
+      "last_seen_iso": "2026-12-28T07:09:53Z"
     },
     {
       "trade_id": "SOLUSDT_20261227_CJ_002",
@@ -3370,7 +3373,7 @@
       "reason": "The engine runs one trade per coin on Kraken and ADA already has one (ADAUSDT_20261223_CJ_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-26T12:07:34Z",
-      "last_seen_iso": "2026-12-28T06:56:26Z"
+      "last_seen_iso": "2026-12-28T07:09:53Z"
     },
     {
       "trade_id": "UNIUSDT_20261226_CJ_001",
@@ -3526,7 +3529,7 @@
       "reason": "The engine runs one trade per coin on Kraken and ONDO already has one (ONDOUSDT_20261222_CJ_001 is open).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-23T06:07:10Z",
-      "last_seen_iso": "2026-12-28T06:56:26Z"
+      "last_seen_iso": "2026-12-28T07:09:53Z"
     },
     {
       "trade_id": "APTUSDT_20261223_CJ_001",
@@ -3855,6 +3858,12 @@
   ],
   "tp1_hits_open": [
     {
+      "coin": "LINKUSDT",
+      "direction": "Short",
+      "trading_system": "Braam",
+      "entry_price": 7.76900449
+    },
+    {
       "coin": "DOGEUSDT",
       "direction": "Short",
       "trading_system": "John",
@@ -3873,16 +3882,16 @@
       "entry_price": 5.99708879
     },
     {
+      "coin": "RENDERUSDT",
+      "direction": "Short",
+      "trading_system": "Braam",
+      "entry_price": 1.0630343
+    },
+    {
       "coin": "HBARUSDT",
       "direction": "Long",
       "trading_system": "John",
       "entry_price": 0.04455327
-    },
-    {
-      "coin": "SUIUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 0.58519858
     },
     {
       "coin": "ONDOUSDT",
@@ -3892,67 +3901,93 @@
     }
   ],
   "stats": {
-    "realized_pnl_usd": -280.5,
-    "realized_pnl_pct": -1.4,
+    "realized_pnl_usd": -272.02,
+    "realized_pnl_pct": -1.31,
     "peak_capital_usd": 3007.44,
     "peak_concurrent": 15,
     "peak_date": "2026-12-24",
     "deployed_trades": 113,
-    "return_on_peak_pct": -9.33,
+    "return_on_peak_pct": -9.05,
     "win_rate_pct": 33.3,
-    "closed_count": 99,
+    "closed_count": 102,
     "per_system": {
       "Braam": {
-        "realized_pnl_usd": 315.43,
-        "win_rate_pct": 48.0,
-        "closed_count": 50
+        "realized_pnl_usd": 344.15,
+        "win_rate_pct": 49.0,
+        "closed_count": 51
       },
       "John": {
-        "realized_pnl_usd": -595.93,
-        "win_rate_pct": 18.4,
-        "closed_count": 49
+        "realized_pnl_usd": -616.18,
+        "win_rate_pct": 17.6,
+        "closed_count": 51
       }
     },
-    "live_trade_count_total": 120,
-    "live_real_count": 120,
+    "live_trade_count_total": 121,
+    "live_real_count": 121,
     "live_rehearsal_count": 0
   },
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-28T06:06Z",
-    "checked": 20,
-    "in_parity": 20,
+    "checked": 18,
+    "in_parity": 18,
     "drifting": []
   },
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-28T06:06Z",
-    "checked": 20,
-    "in_parity": 20,
+    "checked": 18,
+    "in_parity": 18,
     "drifting": []
   },
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-28T06:06Z",
-    "checked": 20,
-    "in_parity": 20,
+    "checked": 18,
+    "in_parity": 18,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-28T06:57:18Z",
+    "updated_iso": "2026-12-28T07:11:13Z",
     "trades": [
+      {
+        "trade_id": "TAOUSDT_20261227_CJ_001",
+        "coin": "TAOUSDT",
+        "direction": "Long",
+        "trading_system": "John",
+        "kraken": {
+          "status": "CLOSED",
+          "ret_pct": -9.111,
+          "pnl_usd": -18.6879,
+          "margin_usd": 205.122
+        },
+        "mexc": null
+      },
+      {
+        "trade_id": "SUIUSDT_20261221_CB_001",
+        "coin": "SUIUSDT",
+        "direction": "Short",
+        "trading_system": "Braam",
+        "kraken": {
+          "status": "CLOSED",
+          "ret_pct": 13.813,
+          "pnl_usd": 28.7236,
+          "margin_usd": 207.9411
+        },
+        "mexc": null
+      },
       {
         "trade_id": "UNIUSDT_20261227_CJ_001",
         "coin": "UNIUSDT",
         "direction": "Long",
         "trading_system": "John",
         "kraken": {
-          "status": "OPEN",
-          "ret_pct": null,
-          "pnl_usd": null,
+          "status": "CLOSED",
+          "ret_pct": -0.773,
+          "pnl_usd": -1.5619,
           "margin_usd": 201.9859
         },
         "mexc": null
@@ -3971,15 +4006,15 @@
         "mexc": null
       },
       {
-        "trade_id": "TAOUSDT_20261227_CJ_001",
-        "coin": "TAOUSDT",
-        "direction": "Long",
-        "trading_system": "John",
+        "trade_id": "ALGOUSDT_20261228_CB_001",
+        "coin": "ALGOUSDT",
+        "direction": "Short",
+        "trading_system": "Braam",
         "kraken": {
-          "status": "OPEN",
+          "status": "RESTING",
           "ret_pct": null,
           "pnl_usd": null,
-          "margin_usd": 205.122
+          "margin_usd": 207.1
         },
         "mexc": null
       },
@@ -4305,19 +4340,6 @@
           "ret_pct": -9.886,
           "pnl_usd": -15.1756,
           "margin_usd": 153.5083
-        },
-        "mexc": null
-      },
-      {
-        "trade_id": "SUIUSDT_20261221_CB_001",
-        "coin": "SUIUSDT",
-        "direction": "Short",
-        "trading_system": "Braam",
-        "kraken": {
-          "status": "OPEN",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 207.9411
         },
         "mexc": null
       },
