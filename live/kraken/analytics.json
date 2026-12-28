@@ -1,36 +1,36 @@
 {
-  "generated_at_utc": "2026-12-28T06:34:48+00:00",
+  "generated_at_utc": "2026-12-28T06:46:09+00:00",
   "venue": "Kraken",
   "all_time": {
-    "total_trades": 98,
+    "total_trades": 99,
     "wins": 33,
-    "losses": 65,
-    "win_rate": 33.7,
-    "total_pnl_usd": -264.22,
-    "avg_pnl_usd": -2.7,
+    "losses": 66,
+    "win_rate": 33.3,
+    "total_pnl_usd": -280.5,
+    "avg_pnl_usd": -2.83,
     "best_usd": 79.26,
     "worst_usd": -55.0,
     "avg_win_usd": 37.8,
-    "avg_loss_usd": -23.26,
-    "expectancy_usd": -2.7,
-    "profit_factor": 0.83,
+    "avg_loss_usd": -23.15,
+    "expectancy_usd": -2.83,
+    "profit_factor": 0.82,
     "longest_win_streak": 8,
     "longest_loss_streak": 12,
     "current_streak_type": "loss",
-    "current_streak_count": 2,
-    "avg_hold_hours": 51.1,
-    "median_hold_hours": 21.7
+    "current_streak_count": 3,
+    "avg_hold_hours": 50.9,
+    "median_hold_hours": 22.0
   },
   "by_system": {
     "John": {
-      "n": 48,
+      "n": 49,
       "wins": 9,
-      "wr": 18.8,
-      "pnl": -579.64,
-      "avg": -12.08,
+      "wr": 18.4,
+      "pnl": -595.93,
+      "avg": -12.16,
       "inception": "2026-11-23",
       "days_active": 36,
-      "pnl_per_day": -16.1,
+      "pnl_per_day": -16.55,
       "status": "active",
       "open": 8,
       "pending": 5
@@ -68,11 +68,11 @@
       "name": "John",
       "inception": "2026-11-23",
       "days_active": 36,
-      "closed": 48,
+      "closed": 49,
       "wins": 9,
-      "wr": 18.8,
-      "pnl": -579.64,
-      "pnl_per_day": -16.1,
+      "wr": 18.4,
+      "pnl": -595.93,
+      "pnl_per_day": -16.55,
       "open": 8,
       "pending": 5
     },
@@ -112,11 +112,11 @@
     },
     {
       "month": "2026-12",
-      "n": 78,
+      "n": 79,
       "wins": 27,
-      "wr": 34.6,
-      "pnl": -116.09,
-      "cumulative_pnl": -264.21
+      "wr": 34.2,
+      "pnl": -132.38,
+      "cumulative_pnl": -280.5
     }
   ],
   "equity_curve": [
@@ -707,6 +707,12 @@
       "pnl": -15.41,
       "cumulative": -264.22,
       "won": false
+    },
+    {
+      "iso": "2026-12-28T06:43:48Z",
+      "pnl": -16.28,
+      "cumulative": -280.5,
+      "won": false
     }
   ],
   "benchmark": {
@@ -1105,20 +1111,24 @@
       {
         "iso": "2026-12-27",
         "pct": -6.48
+      },
+      {
+        "iso": "2026-12-28",
+        "pct": -6.879
       }
     ],
     "spx": [],
-    "ours_pct": -6.48,
+    "ours_pct": -6.879,
     "spx_pct": null,
     "spx_last_close_iso": null
   },
   "by_direction": {
     "Long": {
-      "n": 31,
+      "n": 32,
       "wins": 6,
-      "wr": 19.4,
-      "pnl": -362.3,
-      "avg": -11.69
+      "wr": 18.8,
+      "pnl": -378.59,
+      "avg": -11.83
     },
     "Short": {
       "n": 67,
@@ -1137,11 +1147,11 @@
       "avg": 10.36
     },
     "MEDIUM": {
-      "n": 71,
+      "n": 72,
       "wins": 19,
-      "wr": 26.8,
-      "pnl": -544.01,
-      "avg": -7.66
+      "wr": 26.4,
+      "pnl": -560.29,
+      "avg": -7.78
     }
   },
   "by_entry_type": {},
@@ -1258,6 +1268,16 @@
   },
   "recent_closes": [
     {
+      "trade_id": "SUIUSDT_20261224_CJ_001",
+      "coin": "SUI",
+      "direction": "Long",
+      "system": "John",
+      "pnl_usd": -16.28,
+      "won": false,
+      "close_reason": "stopped_out",
+      "iso": "2026-12-28T06:43:48+00:00"
+    },
+    {
       "trade_id": "ADAUSDT_20261224_CJ_001",
       "coin": "ADA",
       "direction": "Long",
@@ -1346,16 +1366,6 @@
       "won": false,
       "close_reason": "stopped_out",
       "iso": "2026-12-22T23:22:47+00:00"
-    },
-    {
-      "trade_id": "XRPUSDT_20261221_CB_001",
-      "coin": "XRP",
-      "direction": "Short",
-      "system": "Braam",
-      "pnl_usd": -18.17,
-      "won": false,
-      "close_reason": "stopped_out",
-      "iso": "2026-12-22T22:23:21+00:00"
     }
   ],
   "live_positions": {
@@ -1363,7 +1373,7 @@
     "open_long": 5,
     "open_short": 9,
     "pending_count": 7,
-    "capital_open_usd": 2709.65,
+    "capital_open_usd": 2707.12,
     "capital_pending_usd": 1339.6
   },
   "macro": {

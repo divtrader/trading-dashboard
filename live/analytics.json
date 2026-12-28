@@ -1,35 +1,35 @@
 {
-  "generated_at_utc": "2026-12-28T06:34:50+00:00",
+  "generated_at_utc": "2026-12-28T06:46:16+00:00",
   "all_time": {
-    "total_trades": 465,
+    "total_trades": 466,
     "wins": 170,
-    "losses": 295,
-    "win_rate": 36.6,
-    "total_pnl_usd": -838.18,
-    "avg_pnl_usd": -1.8,
+    "losses": 296,
+    "win_rate": 36.5,
+    "total_pnl_usd": -854.46,
+    "avg_pnl_usd": -1.83,
     "best_usd": 81.75,
     "worst_usd": -78.7,
     "avg_win_usd": 21.94,
     "avg_loss_usd": -15.48,
-    "expectancy_usd": -1.8,
-    "profit_factor": 0.82,
+    "expectancy_usd": -1.83,
+    "profit_factor": 0.81,
     "longest_win_streak": 8,
     "longest_loss_streak": 14,
     "current_streak_type": "loss",
-    "current_streak_count": 2,
+    "current_streak_count": 3,
     "avg_hold_hours": 48.0,
-    "median_hold_hours": 26.0
+    "median_hold_hours": 26.2
   },
   "by_system": {
     "John": {
-      "n": 251,
+      "n": 252,
       "wins": 79,
-      "wr": 31.5,
-      "pnl": -885.84,
-      "avg": -3.53,
+      "wr": 31.3,
+      "pnl": -902.13,
+      "avg": -3.58,
       "inception": "2026-06-14",
       "days_active": 197,
-      "pnl_per_day": -4.5,
+      "pnl_per_day": -4.58,
       "status": "active",
       "open": 8,
       "pending": 5
@@ -76,11 +76,11 @@
       "name": "John",
       "inception": "2026-06-14",
       "days_active": 197,
-      "closed": 251,
+      "closed": 252,
       "wins": 79,
-      "wr": 31.5,
-      "pnl": -885.84,
-      "pnl_per_day": -4.5,
+      "wr": 31.3,
+      "pnl": -902.13,
+      "pnl_per_day": -4.58,
       "open": 8,
       "pending": 5
     },
@@ -160,11 +160,11 @@
     },
     {
       "month": "2026-12",
-      "n": 78,
+      "n": 79,
       "wins": 27,
-      "wr": 34.6,
-      "pnl": -108.75,
-      "cumulative_pnl": -838.18
+      "wr": 34.2,
+      "pnl": -125.04,
+      "cumulative_pnl": -854.46
     }
   ],
   "equity_curve": [
@@ -2957,6 +2957,12 @@
       "pnl": -15.41,
       "cumulative": -838.18,
       "won": false
+    },
+    {
+      "iso": "2026-12-28T06:43:00+00:00",
+      "pnl": -16.29,
+      "cumulative": -854.46,
+      "won": false
     }
   ],
   "benchmark": {
@@ -4822,10 +4828,14 @@
       {
         "iso": "2026-12-27",
         "pct": -50.473
+      },
+      {
+        "iso": "2026-12-28",
+        "pct": -51.454
       }
     ],
     "spx": [],
-    "ours_pct": -50.473,
+    "ours_pct": -51.454,
     "spx_pct": null
   },
   "by_direction": {
@@ -4837,20 +4847,20 @@
       "avg": 0.71
     },
     "Long": {
-      "n": 200,
+      "n": 201,
       "wins": 61,
-      "wr": 30.5,
-      "pnl": -1027.36,
-      "avg": -5.14
+      "wr": 30.3,
+      "pnl": -1043.65,
+      "avg": -5.19
     }
   },
   "by_conviction": {
     "MEDIUM": {
-      "n": 380,
+      "n": 381,
       "wins": 137,
-      "wr": 36.1,
-      "pnl": -1025.85,
-      "avg": -2.7
+      "wr": 36.0,
+      "pnl": -1042.14,
+      "avg": -2.74
     },
     "HIGH": {
       "n": 84,
@@ -5330,6 +5340,16 @@
   },
   "recent_closes": [
     {
+      "trade_id": "SUIUSDT_20261224_CJ_001",
+      "coin": "SUI",
+      "direction": "Long",
+      "system": "John",
+      "pnl_usd": -16.29,
+      "won": false,
+      "close_reason": "live Kraken exit: sl @ 0.551215405904059",
+      "iso": "2026-12-28T06:43:00+00:00"
+    },
+    {
       "trade_id": "ADAUSDT_20261224_CJ_001",
       "coin": "ADA",
       "direction": "Long",
@@ -5418,16 +5438,6 @@
       "won": false,
       "close_reason": "live Kraken exit: sl @ 0.11148037463976944",
       "iso": "2026-12-22T23:22:00+00:00"
-    },
-    {
-      "trade_id": "XRPUSDT_20261221_CB_001",
-      "coin": "XRP",
-      "direction": "Short",
-      "system": "Braam",
-      "pnl_usd": -18.18,
-      "won": false,
-      "close_reason": "live Kraken exit: sl @ 0.8005540506329113",
-      "iso": "2026-12-22T22:23:00+00:00"
     }
   ],
   "live_positions": {
