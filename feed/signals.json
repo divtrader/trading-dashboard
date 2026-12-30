@@ -1,9 +1,9 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-30T12:07Z",
+  "generated_utc": "2026-12-30T14:07Z",
   "master": "braam",
   "retention_hours": 48,
-  "trade_count": 30,
+  "trade_count": 29,
   "trades": [
     {
       "trade_id": "SUIUSDT_20261125_CJ_001",
@@ -168,16 +168,16 @@
       "sl": 2.46129856,
       "tp1": 1.95,
       "tp2": 1.31919303,
-      "status": "OPEN",
+      "status": "STOPPED",
       "tp1_hit": false,
       "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": null,
+      "sl_hit": true,
+      "close_reason": "live Kraken exit: sl @ 2.4624",
       "date_opened": "2026-12-20",
       "time_opened_utc": "12:02",
       "code_sha": "f6160673df2e",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-20T14:02Z",
+      "feed_updated_utc": "2026-12-30T12:10Z",
       "activated_utc": "2026-12-20T14:02Z"
     },
     {
@@ -729,31 +729,6 @@
       "sl_mode": "initial",
       "feed_updated_utc": "2026-12-30T08:41Z",
       "activated_utc": "2026-12-30T08:41Z"
-    },
-    {
-      "trade_id": "SOLUSDT_20261230_CJ_001",
-      "coin": "SOLUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "conviction": "MEDIUM",
-      "leverage": 3,
-      "entry_price": 58.6668814,
-      "entry_lo": 57.43866585,
-      "entry_hi": 62.35152805,
-      "sl": 57.67095041,
-      "tp1": 65.19457058,
-      "tp2": 67.5885689,
-      "status": "PENDING",
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": null,
-      "date_opened": "2026-12-30",
-      "time_opened_utc": "12:02",
-      "code_sha": "961a237448a8",
-      "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-30T12:02Z",
-      "activated_utc": null
     }
   ]
 }
