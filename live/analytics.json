@@ -1,24 +1,24 @@
 {
-  "generated_at_utc": "2026-12-30T14:08:35+00:00",
+  "generated_at_utc": "2026-12-30T14:18:32+00:00",
   "all_time": {
-    "total_trades": 477,
-    "wins": 175,
+    "total_trades": 478,
+    "wins": 176,
     "losses": 302,
-    "win_rate": 36.7,
-    "total_pnl_usd": -795.64,
-    "avg_pnl_usd": -1.67,
+    "win_rate": 36.8,
+    "total_pnl_usd": -759.04,
+    "avg_pnl_usd": -1.59,
     "best_usd": 81.75,
     "worst_usd": -78.7,
-    "avg_win_usd": 22.29,
+    "avg_win_usd": 22.37,
     "avg_loss_usd": -15.55,
-    "expectancy_usd": -1.67,
-    "profit_factor": 0.83,
+    "expectancy_usd": -1.59,
+    "profit_factor": 0.84,
     "longest_win_streak": 8,
     "longest_loss_streak": 14,
-    "current_streak_type": "loss",
-    "current_streak_count": 2,
-    "avg_hold_hours": 49.0,
-    "median_hold_hours": 26.3
+    "current_streak_type": "win",
+    "current_streak_count": 1,
+    "avg_hold_hours": 49.3,
+    "median_hold_hours": 26.4
   },
   "by_system": {
     "John": {
@@ -35,17 +35,17 @@
       "pending": 6
     },
     "Braam": {
-      "n": 217,
-      "wins": 94,
-      "wr": 43.3,
-      "pnl": 215.09,
-      "avg": 0.99,
+      "n": 218,
+      "wins": 95,
+      "wr": 43.6,
+      "pnl": 251.7,
+      "avg": 1.15,
       "inception": "2026-06-11",
       "days_active": 202,
-      "pnl_per_day": 1.06,
+      "pnl_per_day": 1.25,
       "status": "active",
-      "open": 7,
-      "pending": 5
+      "open": 6,
+      "pending": 6
     },
     "Mong": {
       "n": 2,
@@ -88,13 +88,13 @@
       "name": "Braam",
       "inception": "2026-06-11",
       "days_active": 202,
-      "closed": 217,
-      "wins": 94,
-      "wr": 43.3,
-      "pnl": 215.09,
-      "pnl_per_day": 1.06,
-      "open": 7,
-      "pending": 5
+      "closed": 218,
+      "wins": 95,
+      "wr": 43.6,
+      "pnl": 251.7,
+      "pnl_per_day": 1.25,
+      "open": 6,
+      "pending": 6
     },
     {
       "name": "Mong",
@@ -160,11 +160,11 @@
     },
     {
       "month": "2026-12",
-      "n": 90,
-      "wins": 32,
-      "wr": 35.6,
-      "pnl": -66.22,
-      "cumulative_pnl": -795.64
+      "n": 91,
+      "wins": 33,
+      "wr": 36.3,
+      "pnl": -29.61,
+      "cumulative_pnl": -759.04
     }
   ],
   "equity_curve": [
@@ -3029,6 +3029,12 @@
       "pnl": -26.42,
       "cumulative": -795.64,
       "won": false
+    },
+    {
+      "iso": "2026-12-30T14:16:00+00:00",
+      "pnl": 36.61,
+      "cumulative": -759.04,
+      "won": true
     }
   ],
   "benchmark": {
@@ -4942,19 +4948,23 @@
       {
         "iso": "2026-12-30",
         "pct": -47.912
+      },
+      {
+        "iso": "2026-12-30",
+        "pct": -45.708
       }
     ],
     "spx": [],
-    "ours_pct": -47.912,
+    "ours_pct": -45.708,
     "spx_pct": null
   },
   "by_direction": {
     "Short": {
-      "n": 271,
-      "wins": 113,
-      "wr": 41.7,
-      "pnl": 267.95,
-      "avg": 0.99
+      "n": 272,
+      "wins": 114,
+      "wr": 41.9,
+      "pnl": 304.56,
+      "avg": 1.12
     },
     "Long": {
       "n": 206,
@@ -4966,11 +4976,11 @@
   },
   "by_conviction": {
     "MEDIUM": {
-      "n": 390,
-      "wins": 141,
-      "wr": 36.2,
-      "pnl": -968.56,
-      "avg": -2.48
+      "n": 391,
+      "wins": 142,
+      "wr": 36.3,
+      "pnl": -931.95,
+      "avg": -2.38
     },
     "HIGH": {
       "n": 86,
@@ -5352,20 +5362,20 @@
       "avg": 6.15
     },
     {
+      "coin": "AVAX",
+      "n": 24,
+      "wins": 13,
+      "wr": 54.2,
+      "pnl": 108.62,
+      "avg": 4.53
+    },
+    {
       "coin": "LTC",
       "n": 17,
       "wins": 9,
       "wr": 52.9,
       "pnl": 106.03,
       "avg": 6.24
-    },
-    {
-      "coin": "AVAX",
-      "n": 23,
-      "wins": 12,
-      "wr": 52.2,
-      "pnl": 72.01,
-      "avg": 3.13
     },
     {
       "coin": "CAKE",
@@ -5449,6 +5459,16 @@
     "conviction": "HIGH"
   },
   "recent_closes": [
+    {
+      "trade_id": "AVAXUSDT_20261220_CB_001",
+      "coin": "AVAX",
+      "direction": "Short",
+      "system": "Braam",
+      "pnl_usd": 36.61,
+      "won": true,
+      "close_reason": "live Kraken exit: sl @ 5.675",
+      "iso": "2026-12-30T14:16:00+00:00"
+    },
     {
       "trade_id": "NEARUSDT_20261220_CB_001",
       "coin": "NEAR",
@@ -5538,25 +5558,15 @@
       "won": false,
       "close_reason": "live Kraken exit: sl @ 175.62582352941178",
       "iso": "2026-12-28T07:10:00+00:00"
-    },
-    {
-      "trade_id": "SUIUSDT_20261221_CB_001",
-      "coin": "SUI",
-      "direction": "Short",
-      "system": "Braam",
-      "pnl_usd": 28.89,
-      "won": true,
-      "close_reason": "live Kraken exit: tp2 @ 0.550037148217636",
-      "iso": "2026-12-28T07:10:00+00:00"
     }
   ],
   "live_positions": {
-    "open_count": 10,
+    "open_count": 9,
     "open_long": 1,
-    "open_short": 9,
-    "pending_count": 11,
-    "capital_open_usd": 1000,
-    "capital_pending_usd": 1100
+    "open_short": 8,
+    "pending_count": 12,
+    "capital_open_usd": 900,
+    "capital_pending_usd": 1200
   },
   "macro": {
     "btc_price_last_seen": 62410.67,
