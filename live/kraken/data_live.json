@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-30T06:19:54Z",
+  "last_updated_iso": "2026-12-30T06:50:18Z",
   "freshness": {
-    "engine_run_iso": "2026-12-30T06:19:03Z",
+    "engine_run_iso": "2026-12-30T06:49:30Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-30T06:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-30T06:19:54Z",
+    "published_iso": "2026-12-30T06:50:18Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 54.651,
-    "equity": 4116.8139,
-    "available": 3269.0497,
+    "unrealized_pnl": 60.6848,
+    "equity": 4122.8063,
+    "available": 3275.0422,
     "position_margin": 300.2808
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "51s ago",
+      "value": "48s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "13 min old",
+      "value": "44 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,116.81",
+      "value": "$4,122.81",
       "status": "ok",
       "action": null
     },
@@ -833,18 +833,6 @@
   "dry_run_plans": [],
   "recent_signals": [],
   "recent_opens": [
-    {
-      "trade_id": "UNIUSDT_20261227_CJ_001",
-      "coin": "UNIUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "entry_price": 4.533771,
-      "live_entry_fill": 4.436,
-      "tp1_hit": false,
-      "iso": "2026-12-28T06:45:11Z",
-      "_iso_ms": 1798440311000,
-      "rehearsal": false
-    },
     {
       "trade_id": "ALGOUSDT_20261228_CB_001",
       "coin": "ALGOUSDT",
@@ -3439,7 +3427,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-29T20:07:09Z",
-      "last_seen_iso": "2026-12-30T06:19:03Z"
+      "last_seen_iso": "2026-12-30T06:49:30Z"
     },
     {
       "trade_id": "LINKUSDT_20261229_CB_001",
@@ -3451,7 +3439,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-29T14:07:44Z",
-      "last_seen_iso": "2026-12-30T06:19:03Z"
+      "last_seen_iso": "2026-12-30T06:49:30Z"
     },
     {
       "trade_id": "UNIUSDT_20261229_CJ_002",
@@ -3535,7 +3523,7 @@
       "reason": "The engine runs one trade per coin on Kraken and XRP already has one (XRPUSDT_20261228_CB_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-28T04:07:41Z",
-      "last_seen_iso": "2026-12-30T06:19:03Z"
+      "last_seen_iso": "2026-12-30T06:49:30Z"
     },
     {
       "trade_id": "DOGEUSDT_20261228_CJ_001",
@@ -3643,7 +3631,7 @@
       "reason": "The engine runs one trade per coin on Kraken and ADA already has one (ADAUSDT_20261223_CJ_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-26T12:07:34Z",
-      "last_seen_iso": "2026-12-30T06:19:03Z"
+      "last_seen_iso": "2026-12-30T06:49:30Z"
     },
     {
       "trade_id": "UNIUSDT_20261226_CJ_001",
@@ -4203,7 +4191,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-30T06:19:54Z",
+    "updated_iso": "2026-12-30T06:50:18Z",
     "trades": [
       {
         "trade_id": "TAOUSDT_20261229_CJ_001",
