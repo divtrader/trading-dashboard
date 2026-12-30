@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:08:21Z",
+  "updated": "2026-12-30T04:18:32Z",
   "venue": "mexc+kraken",
   "positions": {
     "1414291495": {
@@ -9898,7 +9898,7 @@
         "356c6c0b-4899-4666-ac3f-a196ddea80ac",
         "a1947ea8-c7ad-488d-afb9-2f76efea1064"
       ],
-      "unrealized_pnl": 0.36930610908000566,
+      "unrealized_pnl": 0.3061886777100101,
       "fee_asset": [
         "usd"
       ],
@@ -9930,7 +9930,7 @@
         "f76fbaf3-cee0-407c-9a32-26a2e7d69888",
         "abd60620-040a-423b-85df-f834ae61d612"
       ],
-      "unrealized_pnl": 17.329176005751975,
+      "unrealized_pnl": 16.176366560327946,
       "fee_asset": [
         "usd"
       ],
@@ -10030,7 +10030,7 @@
         "a6de7723-fe7c-42da-aa8f-dba43fefdd22",
         "a8c454c2-31ff-47f0-b8c0-ce495cc2c4c1"
       ],
-      "unrealized_pnl": 26.503313872223274,
+      "unrealized_pnl": 26.110825979205085,
       "fee_asset": [
         "usd"
       ],
@@ -10330,7 +10330,7 @@
         "2255cc94-7361-421c-97fc-b0cb4486e5ed",
         "b844e7d8-a557-4419-a592-7c05cc99e1a3"
       ],
-      "unrealized_pnl": 9.922750345353402,
+      "unrealized_pnl": 9.610364799573397,
       "fee_asset": [
         "usd"
       ],
@@ -10562,7 +10562,7 @@
       "fill_ids": [
         "645fc2a9-f0db-4c62-bc7a-cca59dc07319"
       ],
-      "unrealized_pnl": 1.051690457878844,
+      "unrealized_pnl": 0.960406393329502,
       "fee_asset": [
         "usd"
       ],
@@ -10577,29 +10577,30 @@
       "leverage": 3,
       "entry_price": 0.1631,
       "entry_size": 3621.0,
-      "exit_size": 2897.0,
+      "exit_size": 3621.0,
       "opened_at": "2026-12-23T18:51:20Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-30T04:10:53Z",
+      "close_price": 0.147440348,
       "margin_usd": 196.8617,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": 41.7168,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.3335,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "tp1_tp2",
+      "close_fills": 2,
+      "pnl_gross_usd": 56.7036,
+      "pnl_usd": 53.0258,
+      "tag": "WIN",
+      "fees_usd": 0.385,
+      "funding_usd": -3.2928,
       "fill_ids": [
         "2d26acd2-050d-42b1-8815-25565892d27b",
         "384af7ea-9b79-463a-9212-cdea2c68b14d",
-        "8f3c8ef9-869a-4d39-8c83-43c46284b51a"
+        "8f3c8ef9-869a-4d39-8c83-43c46284b51a",
+        "2b2ff66c-e34e-4e45-9dd9-f73f10d2027e"
       ],
       "unrealized_pnl": 14.634559845799991,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
+      "pnl_basis": "net",
       "venue": "kraken"
     },
     "XRPUSDT_20261222_CJ_002": {
@@ -10660,7 +10661,7 @@
       "fill_ids": [
         "b67e6ed9-8e0c-4189-87f4-02fb764f75aa"
       ],
-      "unrealized_pnl": 24.7657701007442,
+      "unrealized_pnl": 23.771435555514927,
       "fee_asset": [
         "usd"
       ],
@@ -10924,7 +10925,7 @@
       "fill_ids": [
         "7fb1f071-2bb7-48af-b94c-56554662aa38"
       ],
-      "unrealized_pnl": -1.1919897835664277,
+      "unrealized_pnl": 5.572222188331947,
       "fee_asset": [
         "usd"
       ],
@@ -10955,7 +10956,7 @@
       "fill_ids": [
         "fdff8e8e-9fb6-4e61-97de-e836ef89d929"
       ],
-      "unrealized_pnl": 0.7697230379400581,
+      "unrealized_pnl": 0.810133269039964,
       "fee_asset": [
         "usd"
       ],
@@ -10986,7 +10987,7 @@
       "fill_ids": [
         "b3f64c61-a7bf-419f-9cca-b39f7a5b39da"
       ],
-      "unrealized_pnl": 36.38030183132005,
+      "unrealized_pnl": 34.60571729004,
       "fee_asset": [
         "usd"
       ],
@@ -14521,6 +14522,15 @@
       "entry_price": 0.27573,
       "resting_at": "2026-12-30T04:07:45Z",
       "braam_trade_id": "TRXUSDT_20261215_CJ_001",
+      "status": "RESTING"
+    },
+    "a39504d6-a19a-4465-b330-3eabec20d8fb": {
+      "order_id": "a39504d6-a19a-4465-b330-3eabec20d8fb",
+      "coin": "TAOUSDT",
+      "direction": "Long",
+      "entry_price": 169.02,
+      "resting_at": "2026-12-30T04:17:46Z",
+      "braam_trade_id": "TAOUSDT_20261229_CJ_001",
       "status": "RESTING"
     }
   },
