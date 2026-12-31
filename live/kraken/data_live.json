@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-31T12:18:16Z",
+  "last_updated_iso": "2026-12-31T13:10:00Z",
   "freshness": {
-    "engine_run_iso": "2026-12-31T12:17:25Z",
+    "engine_run_iso": "2026-12-31T13:08:51Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-31T12:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-31T12:18:16Z",
+    "published_iso": "2026-12-31T13:10:00Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,10 +18,10 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 36.7094,
-    "equity": 4044.6771,
-    "available": 3176.5723,
-    "position_margin": 401.0639
+    "unrealized_pnl": 27.7252,
+    "equity": 4015.1094,
+    "available": 3147.3143,
+    "position_margin": 339.2726
   },
   "account_source": "live",
   "order_levels": {
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "51s ago",
+      "value": "69s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "12 min old",
+      "value": "64 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (294 records, 11 resting, 10 open, 115 closed)",
+      "value": "OK (295 records, 12 resting, 9 open, 116 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,044.68",
+      "value": "$4,015.11",
       "status": "ok",
       "action": null
     },
@@ -85,7 +85,7 @@
       "key": "orphan_orders",
       "tier": 1,
       "label": "Order reconciliation",
-      "value": "in sync (11 resting = journal)",
+      "value": "in sync (12 resting = journal)",
       "status": "ok",
       "action": null
     },
@@ -93,7 +93,7 @@
       "key": "position_protection",
       "tier": 1,
       "label": "Position protection",
-      "value": "all protected (10 open)",
+      "value": "all protected (9 open)",
       "status": "ok",
       "action": null
     },
@@ -109,7 +109,7 @@
       "key": "signals_skipped",
       "tier": 1,
       "label": "Feed trades not taken",
-      "value": "66 (55 margin cap, 7 coin slot taken, 3 source past tp1, 1 coin not listed)",
+      "value": "65 (54 margin cap, 7 coin slot taken, 3 source past tp1, 1 coin not listed)",
       "status": "info",
       "action": null
     }
@@ -592,40 +592,6 @@
       "live_filled_ts": "2026-12-29T05:29:32.217000+00:00"
     },
     {
-      "trade_id": "RENDERUSDT_20261229_CB_001",
-      "coin": "RENDERUSDT",
-      "direction": "Short",
-      "entry_price": 1.00673649,
-      "sl": 1.03922627,
-      "tp1": 0.971,
-      "tp2": 0.95,
-      "capital_usd": 205.97,
-      "leverage": 3,
-      "trading_system": "Braam",
-      "track_only": false,
-      "status": "OPEN",
-      "price_at_run": null,
-      "date_activated": "2026-12-30",
-      "time_activated_utc": "08:41",
-      "date_opened": "2026-12-29",
-      "time_opened_utc": "08:02",
-      "conviction": "MEDIUM",
-      "tp1_hit": false,
-      "sl_moved_to_be": null,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": true,
-      "live_entry_fill": 1.0067,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": -0.0,
-      "live_fees_usd": 0.0,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
-      "rehearsal": false,
-      "live_filled_ts": "2026-12-30T08:41:52.401000+00:00"
-    },
-    {
       "trade_id": "ONDOUSDT_20261229_CB_001",
       "coin": "ONDOUSDT",
       "direction": "Short",
@@ -804,6 +770,40 @@
       "tp1": 0.05088359,
       "tp2": 0.05354142,
       "capital_usd": 202.49,
+      "leverage": 3,
+      "trading_system": "John",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": null,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-31",
+      "time_opened_utc": "00:02",
+      "conviction": "MEDIUM",
+      "tp1_hit": null,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": null,
+      "pnl_tp1_estimated": null,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": false,
+      "live_filled_ts": null
+    },
+    {
+      "trade_id": "TRXUSDT_20261231_CJ_001",
+      "coin": "TRXUSDT",
+      "direction": "Long",
+      "entry_price": 0.28421857,
+      "sl": 0.28306996,
+      "tp1": 0.29249451,
+      "tp2": 0.30965682,
+      "capital_usd": 176.07,
       "leverage": 3,
       "trading_system": "John",
       "track_only": false,
@@ -3575,6 +3575,29 @@
       "close_cause": null,
       "margin_usd": 206.385,
       "leverage": 3
+    },
+    {
+      "trade_id": "RENDERUSDT_20261229_CB_001",
+      "coin": "RENDERUSDT",
+      "direction": "Short",
+      "status": "STOPPED",
+      "pnl_usd": -20.15,
+      "close_reason": "stopped_out",
+      "date_closed": "2026-12-31",
+      "time_closed_utc": "13:08",
+      "trading_system": "Braam",
+      "live_entry_fill": 1.0067,
+      "live_exit_fill": 1.0398683447,
+      "live_entry_slippage_pct": -0.0,
+      "live_fees_usd": 0.4427,
+      "live_funding_usd": 0.6553,
+      "pnl_estimated": null,
+      "won": false,
+      "close_iso": "2026-12-31T13:08:32Z",
+      "rehearsal": false,
+      "close_cause": null,
+      "margin_usd": 205.9708,
+      "leverage": 3
     }
   ],
   "recent_cancels": [
@@ -3597,7 +3620,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-31T08:07:31Z",
-      "last_seen_iso": "2026-12-31T12:17:25Z"
+      "last_seen_iso": "2026-12-31T13:08:51Z"
     },
     {
       "trade_id": "LTCUSDT_20261231_CJ_001",
@@ -3609,7 +3632,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-31T08:07:31Z",
-      "last_seen_iso": "2026-12-31T12:17:25Z"
+      "last_seen_iso": "2026-12-31T13:08:51Z"
     },
     {
       "trade_id": "HBARUSDT_20261231_CJ_001",
@@ -3621,7 +3644,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-31T06:06:13Z",
-      "last_seen_iso": "2026-12-31T12:17:25Z"
+      "last_seen_iso": "2026-12-31T13:08:51Z"
     },
     {
       "trade_id": "NEARUSDT_20261231_CJ_001",
@@ -3633,7 +3656,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-31T04:07:29Z",
-      "last_seen_iso": "2026-12-31T12:17:25Z"
+      "last_seen_iso": "2026-12-31T13:08:51Z"
     },
     {
       "trade_id": "LINKUSDT_20261231_CJ_001",
@@ -3645,7 +3668,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-31T04:07:29Z",
-      "last_seen_iso": "2026-12-31T12:17:25Z"
+      "last_seen_iso": "2026-12-31T13:08:51Z"
     },
     {
       "trade_id": "UNIUSDT_20261231_CJ_001",
@@ -3657,19 +3680,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2026-12-31T02:07:50Z",
-      "last_seen_iso": "2026-12-31T12:17:25Z"
-    },
-    {
-      "trade_id": "TRXUSDT_20261231_CJ_001",
-      "coin": "TRXUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "entry_price": 0.28421857,
-      "reason_code": "margin_cap",
-      "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
-      "reason_short": "20-trade limit reached",
-      "iso": "2026-12-31T02:07:50Z",
-      "last_seen_iso": "2026-12-31T12:17:25Z"
+      "last_seen_iso": "2026-12-31T13:08:51Z"
     },
     {
       "trade_id": "SOLUSDT_20261230_CJ_001",
@@ -3693,7 +3704,7 @@
       "reason": "The engine runs one trade per coin on Kraken and ONDO already has one (ONDOUSDT_20261229_CB_001 is open).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-30T08:07:32Z",
-      "last_seen_iso": "2026-12-31T12:17:25Z"
+      "last_seen_iso": "2026-12-31T13:08:51Z"
     },
     {
       "trade_id": "UNIUSDT_20261229_CB_001",
@@ -3789,7 +3800,7 @@
       "reason": "The engine runs one trade per coin on Kraken and XRP already has one (XRPUSDT_20261228_CB_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-28T04:07:41Z",
-      "last_seen_iso": "2026-12-31T12:17:25Z"
+      "last_seen_iso": "2026-12-31T13:08:51Z"
     },
     {
       "trade_id": "DOGEUSDT_20261228_CJ_001",
@@ -3897,7 +3908,7 @@
       "reason": "The engine runs one trade per coin on Kraken and ADA already has one (ADAUSDT_20261223_CJ_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-26T12:07:34Z",
-      "last_seen_iso": "2026-12-31T12:17:25Z"
+      "last_seen_iso": "2026-12-31T13:08:51Z"
     },
     {
       "trade_id": "UNIUSDT_20261226_CJ_001",
@@ -4407,20 +4418,20 @@
     }
   ],
   "stats": {
-    "realized_pnl_usd": -248.0,
-    "realized_pnl_pct": -1.06,
+    "realized_pnl_usd": -268.15,
+    "realized_pnl_pct": -1.14,
     "peak_capital_usd": 3007.44,
     "peak_concurrent": 15,
     "peak_date": "2026-12-24",
     "deployed_trades": 125,
-    "return_on_peak_pct": -8.25,
-    "win_rate_pct": 33.9,
-    "closed_count": 115,
+    "return_on_peak_pct": -8.92,
+    "win_rate_pct": 33.6,
+    "closed_count": 116,
     "per_system": {
       "Braam": {
-        "realized_pnl_usd": 325.27,
-        "win_rate_pct": 47.5,
-        "closed_count": 59
+        "realized_pnl_usd": 305.12,
+        "win_rate_pct": 46.7,
+        "closed_count": 60
       },
       "John": {
         "realized_pnl_usd": -573.27,
@@ -4428,37 +4439,63 @@
         "closed_count": 56
       }
     },
-    "live_trade_count_total": 136,
-    "live_real_count": 136,
+    "live_trade_count_total": 137,
+    "live_real_count": 137,
     "live_rehearsal_count": 0
   },
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-31T12:06Z",
-    "checked": 21,
-    "in_parity": 21,
+    "checked": 20,
+    "in_parity": 20,
     "drifting": []
   },
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-31T12:06Z",
-    "checked": 21,
-    "in_parity": 21,
+    "checked": 20,
+    "in_parity": 20,
     "drifting": []
   },
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-31T12:06Z",
-    "checked": 21,
-    "in_parity": 21,
+    "checked": 20,
+    "in_parity": 20,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-31T12:18:16Z",
+    "updated_iso": "2026-12-31T13:10:00Z",
     "trades": [
+      {
+        "trade_id": "RENDERUSDT_20261229_CB_001",
+        "coin": "RENDERUSDT",
+        "direction": "Short",
+        "trading_system": "Braam",
+        "kraken": {
+          "status": "CLOSED",
+          "ret_pct": -9.781,
+          "pnl_usd": -20.1461,
+          "margin_usd": 205.9708
+        },
+        "mexc": null
+      },
+      {
+        "trade_id": "TRXUSDT_20261231_CJ_001",
+        "coin": "TRXUSDT",
+        "direction": "Long",
+        "trading_system": "John",
+        "kraken": {
+          "status": "RESTING",
+          "ret_pct": null,
+          "pnl_usd": null,
+          "margin_usd": 176.07
+        },
+        "mexc": null
+      },
       {
         "trade_id": "BNBUSDT_20261228_CB_001",
         "coin": "BNBUSDT",
@@ -4625,19 +4662,6 @@
           "ret_pct": -12.803,
           "pnl_usd": -26.4218,
           "margin_usd": 206.3687
-        },
-        "mexc": null
-      },
-      {
-        "trade_id": "RENDERUSDT_20261229_CB_001",
-        "coin": "RENDERUSDT",
-        "direction": "Short",
-        "trading_system": "Braam",
-        "kraken": {
-          "status": "OPEN",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 205.9708
         },
         "mexc": null
       },
