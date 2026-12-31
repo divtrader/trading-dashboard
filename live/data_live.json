@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-31T00:36:07Z",
+  "last_updated_iso": "2026-12-31T00:39:42Z",
   "freshness": {
-    "engine_run_iso": "2026-12-31T00:34:49Z",
+    "engine_run_iso": "2026-12-31T00:38:51Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-31T00:07:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-31T00:36:07Z",
+    "published_iso": "2026-12-31T00:39:42Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,10 +18,10 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 6.9615,
-    "equity": 4046.8919,
-    "available": 3105.4203,
-    "position_margin": 449.224
+    "unrealized_pnl": 13.7348,
+    "equity": 4054.0328,
+    "available": 3160.1716,
+    "position_margin": 401.6136
   },
   "account_source": "live",
   "order_levels": {
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "78s ago",
+      "value": "51s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "29 min old",
+      "value": "32 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,046.89",
+      "value": "$4,054.03",
       "status": "ok",
       "action": null
     },
@@ -304,8 +304,8 @@
       "date_opened": "2026-12-23",
       "time_opened_utc": "00:02",
       "conviction": "MEDIUM",
-      "tp1_hit": false,
-      "sl_moved_to_be": null,
+      "tp1_hit": true,
+      "sl_moved_to_be": false,
       "pnl_tp1_realized_usd": null,
       "tp2_hit": null,
       "pnl_tp1_estimated": null,
@@ -315,7 +315,7 @@
       "live_entry_slippage_pct": -1.0058,
       "live_fees_usd": 0.0,
       "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
+      "live_tp1_pnl_usd": 34.0452,
       "rehearsal": false,
       "live_filled_ts": "2026-12-23T13:47:11.689000+00:00"
     },
@@ -7754,7 +7754,7 @@
       "reason": "The engine runs one trade per coin on Kraken and ONDO already has one (ONDOUSDT_20261229_CB_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-30T08:07:32Z",
-      "last_seen_iso": "2026-12-31T00:34:49Z"
+      "last_seen_iso": "2026-12-31T00:38:51Z"
     },
     {
       "trade_id": "UNIUSDT_20261229_CB_001",
@@ -7850,7 +7850,7 @@
       "reason": "The engine runs one trade per coin on Kraken and XRP already has one (XRPUSDT_20261228_CB_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-28T04:07:41Z",
-      "last_seen_iso": "2026-12-31T00:34:49Z"
+      "last_seen_iso": "2026-12-31T00:38:51Z"
     },
     {
       "trade_id": "DOGEUSDT_20261228_CJ_001",
@@ -7958,7 +7958,7 @@
       "reason": "The engine runs one trade per coin on Kraken and ADA already has one (ADAUSDT_20261223_CJ_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-26T12:07:34Z",
-      "last_seen_iso": "2026-12-31T00:34:49Z"
+      "last_seen_iso": "2026-12-31T00:38:51Z"
     },
     {
       "trade_id": "UNIUSDT_20261226_CJ_001",
@@ -8455,6 +8455,12 @@
       "entry_price": 0.0486276
     },
     {
+      "coin": "ETHUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "entry_price": 1521.22267598
+    },
+    {
       "coin": "TAOUSDT",
       "direction": "Short",
       "trading_system": "Braam",
@@ -8576,7 +8582,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-31T00:36:07Z",
+    "updated_iso": "2026-12-31T00:39:42Z",
     "trades": [
       {
         "trade_id": "ETHUSDT_20261228_CB_001",
