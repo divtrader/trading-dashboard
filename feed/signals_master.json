@@ -1,6 +1,6 @@
 {
   "feed_version": 1,
-  "generated_utc": "2026-12-31T17:44Z",
+  "generated_utc": "2026-12-31T18:06Z",
   "master": "braam",
   "retention_hours": 48,
   "trade_count": 43,
@@ -640,7 +640,7 @@
       "entry_price": 0.15182432,
       "entry_lo": 0.1510652,
       "entry_hi": 0.15258344,
-      "sl": 0.14504927,
+      "sl": 0.14294927,
       "tp1": 0.1409,
       "tp2": 0.09534002,
       "status": "OPEN",
@@ -793,16 +793,16 @@
       "sl": 49428.42683457,
       "tp1": 55925.95014107,
       "tp2": 61914.94463649,
-      "status": "OPEN",
+      "status": "STOPPED",
       "tp1_hit": false,
       "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": null,
+      "sl_hit": true,
+      "close_reason": "live Kraken exit: sl @ 49418.0",
       "date_opened": "2026-12-31",
       "time_opened_utc": "00:02",
       "code_sha": "5542e4ca0260",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-31T15:19Z",
+      "feed_updated_utc": "2026-12-31T16:06Z",
       "activated_utc": "2026-12-31T15:19Z"
     },
     {
@@ -818,16 +818,16 @@
       "sl": 57.70218783,
       "tp1": 65.57977059,
       "tp2": 66.07663682,
-      "status": "PENDING",
+      "status": "CANCELLED",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
-      "close_reason": null,
+      "close_reason": "BTC entered full BEAR regime and SOLUSDT has 92% BTC correlation \u2014 active Long not advised",
       "date_opened": "2026-12-31",
       "time_opened_utc": "00:02",
       "code_sha": "5542e4ca0260",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-31T00:02Z",
+      "feed_updated_utc": "2026-12-31T18:02Z",
       "activated_utc": null
     },
     {
@@ -843,7 +843,7 @@
       "sl": 0.12192246,
       "tp1": 0.1305,
       "tp2": 0.1352,
-      "status": "PENDING",
+      "status": "OPEN",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
@@ -852,8 +852,8 @@
       "time_opened_utc": "00:02",
       "code_sha": "5542e4ca0260",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-31T00:02Z",
-      "activated_utc": null
+      "feed_updated_utc": "2026-12-31T16:06Z",
+      "activated_utc": "2026-12-31T16:06Z"
     },
     {
       "trade_id": "UNIUSDT_20261231_CJ_001",
@@ -868,16 +868,16 @@
       "sl": 4.39962563,
       "tp1": 5.249314,
       "tp2": 5.74774875,
-      "status": "PENDING",
+      "status": "CANCELLED",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
-      "close_reason": null,
+      "close_reason": "BTC entered full BEAR regime and UNIUSDT has 82% BTC correlation \u2014 active Long not advised",
       "date_opened": "2026-12-31",
       "time_opened_utc": "00:02",
       "code_sha": "5542e4ca0260",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-31T00:02Z",
+      "feed_updated_utc": "2026-12-31T18:02Z",
       "activated_utc": null
     },
     {
@@ -893,16 +893,16 @@
       "sl": 447.11183993,
       "tp1": 521.10432056,
       "tp2": 527.47632014,
-      "status": "PENDING",
+      "status": "CANCELLED",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
-      "close_reason": null,
+      "close_reason": "BTC entered full BEAR regime and BNBUSDT has 85% BTC correlation \u2014 active Long not advised",
       "date_opened": "2026-12-31",
       "time_opened_utc": "00:02",
       "code_sha": "5542e4ca0260",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-31T00:02Z",
+      "feed_updated_utc": "2026-12-31T18:02Z",
       "activated_utc": null
     },
     {
@@ -927,7 +927,7 @@
       "time_opened_utc": "00:02",
       "code_sha": "5542e4ca0260",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-31T15:52Z",
+      "feed_updated_utc": "2026-12-31T18:02Z",
       "activated_utc": "2026-12-31T15:52Z"
     },
     {
@@ -1002,7 +1002,7 @@
       "time_opened_utc": "04:02",
       "code_sha": "ca12bfa9b542",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-31T16:00Z",
+      "feed_updated_utc": "2026-12-31T18:02Z",
       "activated_utc": "2026-12-31T16:00Z"
     },
     {
@@ -1043,7 +1043,7 @@
       "sl": 39.08553891,
       "tp1": 44.06402,
       "tp2": 46.59892217,
-      "status": "PENDING",
+      "status": "OPEN",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
@@ -1052,8 +1052,8 @@
       "time_opened_utc": "08:02",
       "code_sha": "11a028a2d237",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-31T08:02Z",
-      "activated_utc": null
+      "feed_updated_utc": "2026-12-31T16:00Z",
+      "activated_utc": "2026-12-31T16:00Z"
     },
     {
       "trade_id": "SUIUSDT_20261231_CJ_001",
