@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-31T18:23:47Z",
+  "last_updated_iso": "2026-12-31T18:31:09Z",
   "freshness": {
-    "engine_run_iso": "2026-12-31T18:22:46Z",
+    "engine_run_iso": "2026-12-31T18:30:07Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2026-12-31T18:06:00Z",
+    "feed_generated_iso": "2026-12-31T18:29:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-31T18:23:47Z",
+    "published_iso": "2026-12-31T18:31:09Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 80.9978,
-    "equity": 4130.7629,
-    "available": 3372.7613,
+    "unrealized_pnl": 79.8527,
+    "equity": 4129.4624,
+    "available": 3371.4608,
     "position_margin": 386.7819
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "61s ago",
+      "value": "62s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "17 min old",
+      "value": "2 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,130.76",
+      "value": "$4,129.46",
       "status": "ok",
       "action": null
     },
@@ -801,8 +801,8 @@
       "direction": "Long",
       "entry_price": 39.88064773,
       "sl": 39.08553891,
-      "tp1": 44.06402,
-      "tp2": 46.59892217,
+      "tp1": 41.55,
+      "tp2": 43.93,
       "capital_usd": 206.58,
       "leverage": 3,
       "trading_system": "John",
@@ -3810,7 +3810,7 @@
       "reason": "The engine runs one trade per coin on Kraken and ONDO already has one (ONDOUSDT_20261229_CB_001 is open).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-30T08:07:32Z",
-      "last_seen_iso": "2026-12-31T18:22:46Z"
+      "last_seen_iso": "2026-12-31T18:30:07Z"
     },
     {
       "trade_id": "UNIUSDT_20261229_CB_001",
@@ -3906,7 +3906,7 @@
       "reason": "The engine runs one trade per coin on Kraken and XRP already has one (XRPUSDT_20261228_CB_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-28T04:07:41Z",
-      "last_seen_iso": "2026-12-31T18:22:46Z"
+      "last_seen_iso": "2026-12-31T18:30:07Z"
     },
     {
       "trade_id": "DOGEUSDT_20261228_CJ_001",
@@ -4546,29 +4546,29 @@
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-31T18:06Z",
-    "checked": 19,
-    "in_parity": 19,
+    "feed_generated_utc": "2026-12-31T18:29Z",
+    "checked": 22,
+    "in_parity": 22,
     "drifting": []
   },
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-31T18:06Z",
-    "checked": 19,
-    "in_parity": 19,
+    "feed_generated_utc": "2026-12-31T18:29Z",
+    "checked": 22,
+    "in_parity": 22,
     "drifting": []
   },
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-31T18:06Z",
-    "checked": 19,
-    "in_parity": 19,
+    "feed_generated_utc": "2026-12-31T18:29Z",
+    "checked": 22,
+    "in_parity": 22,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-31T18:23:47Z",
+    "updated_iso": "2026-12-31T18:31:09Z",
     "trades": [
       {
         "trade_id": "LTCUSDT_20261231_CJ_001",
