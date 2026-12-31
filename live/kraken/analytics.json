@@ -1,51 +1,51 @@
 {
-  "generated_at_utc": "2026-12-31T00:23:42+00:00",
+  "generated_at_utc": "2026-12-31T00:36:07+00:00",
   "venue": "Kraken",
   "all_time": {
-    "total_trades": 111,
+    "total_trades": 113,
     "wins": 39,
-    "losses": 72,
-    "win_rate": 35.1,
-    "total_pnl_usd": -188.69,
-    "avg_pnl_usd": -1.7,
+    "losses": 74,
+    "win_rate": 34.5,
+    "total_pnl_usd": -216.21,
+    "avg_pnl_usd": -1.91,
     "best_usd": 79.26,
     "worst_usd": -55.0,
     "avg_win_usd": 37.25,
-    "avg_loss_usd": -22.8,
-    "expectancy_usd": -1.7,
-    "profit_factor": 0.89,
+    "avg_loss_usd": -22.55,
+    "expectancy_usd": -1.91,
+    "profit_factor": 0.87,
     "longest_win_streak": 8,
     "longest_loss_streak": 12,
-    "current_streak_type": "win",
-    "current_streak_count": 1,
-    "avg_hold_hours": 56.4,
+    "current_streak_type": "loss",
+    "current_streak_count": 2,
+    "avg_hold_hours": 55.8,
     "median_hold_hours": 22.5
   },
   "by_system": {
     "John": {
-      "n": 55,
+      "n": 56,
       "wins": 11,
-      "wr": 20.0,
-      "pnl": -562.83,
-      "avg": -10.23,
+      "wr": 19.6,
+      "pnl": -573.27,
+      "avg": -10.24,
       "inception": "2026-11-23",
       "days_active": 39,
-      "pnl_per_day": -14.43,
+      "pnl_per_day": -14.7,
       "status": "active",
-      "open": 4,
-      "pending": 5
+      "open": 3,
+      "pending": 7
     },
     "Braam": {
-      "n": 56,
+      "n": 57,
       "wins": 28,
-      "wr": 50.0,
-      "pnl": 374.14,
-      "avg": 6.68,
+      "wr": 49.1,
+      "pnl": 357.05,
+      "avg": 6.26,
       "inception": "2026-11-22",
       "days_active": 40,
-      "pnl_per_day": 9.35,
+      "pnl_per_day": 8.93,
       "status": "active",
-      "open": 8,
+      "open": 7,
       "pending": 4
     },
     "Mong": {
@@ -68,24 +68,24 @@
       "name": "John",
       "inception": "2026-11-23",
       "days_active": 39,
-      "closed": 55,
+      "closed": 56,
       "wins": 11,
-      "wr": 20.0,
-      "pnl": -562.83,
-      "pnl_per_day": -14.43,
-      "open": 4,
-      "pending": 5
+      "wr": 19.6,
+      "pnl": -573.27,
+      "pnl_per_day": -14.7,
+      "open": 3,
+      "pending": 7
     },
     {
       "name": "Braam",
       "inception": "2026-11-22",
       "days_active": 40,
-      "closed": 56,
+      "closed": 57,
       "wins": 28,
-      "wr": 50.0,
-      "pnl": 374.14,
-      "pnl_per_day": 9.35,
-      "open": 8,
+      "wr": 49.1,
+      "pnl": 357.05,
+      "pnl_per_day": 8.93,
+      "open": 7,
       "pending": 4
     },
     {
@@ -112,11 +112,11 @@
     },
     {
       "month": "2026-12",
-      "n": 91,
+      "n": 93,
       "wins": 33,
-      "wr": 36.3,
-      "pnl": -40.57,
-      "cumulative_pnl": -188.69
+      "wr": 35.5,
+      "pnl": -68.09,
+      "cumulative_pnl": -216.21
     }
   ],
   "equity_curve": [
@@ -785,6 +785,18 @@
       "pnl": 35.97,
       "cumulative": -188.69,
       "won": true
+    },
+    {
+      "iso": "2026-12-31T00:26:04Z",
+      "pnl": -10.44,
+      "cumulative": -199.13,
+      "won": false
+    },
+    {
+      "iso": "2026-12-31T00:33:50Z",
+      "pnl": -17.08,
+      "cumulative": -216.21,
+      "won": false
     }
   ],
   "benchmark": {
@@ -1235,10 +1247,18 @@
       {
         "iso": "2026-12-30",
         "pct": -4.628
+      },
+      {
+        "iso": "2026-12-31",
+        "pct": -4.884
+      },
+      {
+        "iso": "2026-12-31",
+        "pct": -5.303
       }
     ],
     "spx": [],
-    "ours_pct": -4.628,
+    "ours_pct": -5.303,
     "spx_pct": null,
     "spx_last_close_iso": null
   },
@@ -1251,11 +1271,11 @@
       "avg": -10.77
     },
     "Short": {
-      "n": 74,
+      "n": 76,
       "wins": 32,
-      "wr": 43.2,
-      "pnl": 209.82,
-      "avg": 2.84
+      "wr": 42.1,
+      "pnl": 182.3,
+      "avg": 2.4
     }
   },
   "by_conviction": {
@@ -1267,11 +1287,11 @@
       "avg": 9.15
     },
     "MEDIUM": {
-      "n": 82,
+      "n": 84,
       "wins": 24,
-      "wr": 29.3,
-      "pnl": -454.07,
-      "avg": -5.54
+      "wr": 28.6,
+      "pnl": -481.59,
+      "avg": -5.73
     }
   },
   "by_entry_type": {},
@@ -1291,11 +1311,11 @@
     },
     {
       "coin": "ETH",
-      "n": 5,
+      "n": 6,
       "wins": 3,
-      "wr": 60.0,
-      "pnl": 146.34,
-      "avg": 29.27
+      "wr": 50.0,
+      "pnl": 129.26,
+      "avg": 21.54
     },
     {
       "coin": "CAKE",
@@ -1388,6 +1408,26 @@
   },
   "recent_closes": [
     {
+      "trade_id": "ETHUSDT_20261228_CB_001",
+      "coin": "ETH",
+      "direction": "Short",
+      "system": "Braam",
+      "pnl_usd": -17.08,
+      "won": false,
+      "close_reason": "stopped_out",
+      "iso": "2026-12-31T00:33:50+00:00"
+    },
+    {
+      "trade_id": "BTCUSDT_20261228_CJ_001",
+      "coin": "BTC",
+      "direction": "Short",
+      "system": "John",
+      "pnl_usd": -10.44,
+      "won": false,
+      "close_reason": "stopped_out",
+      "iso": "2026-12-31T00:26:04+00:00"
+    },
+    {
       "trade_id": "AVAXUSDT_20261220_CB_001",
       "coin": "AVAX",
       "direction": "Short",
@@ -1466,35 +1506,15 @@
       "won": true,
       "close_reason": "tp1_breakeven",
       "iso": "2026-12-28T08:24:13+00:00"
-    },
-    {
-      "trade_id": "LINKUSDT_20261219_CJ_001",
-      "coin": "LINK",
-      "direction": "Long",
-      "system": "John",
-      "pnl_usd": -13.79,
-      "won": false,
-      "close_reason": "stopped_out",
-      "iso": "2026-12-28T07:12:48+00:00"
-    },
-    {
-      "trade_id": "TAOUSDT_20261227_CJ_001",
-      "coin": "TAO",
-      "direction": "Long",
-      "system": "John",
-      "pnl_usd": -18.69,
-      "won": false,
-      "close_reason": "stopped_out",
-      "iso": "2026-12-28T07:10:08+00:00"
     }
   ],
   "live_positions": {
-    "open_count": 12,
+    "open_count": 10,
     "open_long": 1,
-    "open_short": 11,
-    "pending_count": 9,
-    "capital_open_usd": 2324.83,
-    "capital_pending_usd": 1755.78
+    "open_short": 9,
+    "pending_count": 11,
+    "capital_open_usd": 1911.34,
+    "capital_pending_usd": 2136.2
   },
   "macro": {
     "vix": null,
