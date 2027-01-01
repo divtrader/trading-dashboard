@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:45:21Z",
+  "updated": "2027-01-01T23:10:03Z",
   "venue": "mexc+kraken",
   "positions": {
     "1414291495": {
@@ -9931,7 +9931,7 @@
         "f76fbaf3-cee0-407c-9a32-26a2e7d69888",
         "abd60620-040a-423b-85df-f834ae61d612"
       ],
-      "unrealized_pnl": 16.952399049039958,
+      "unrealized_pnl": 20.41733728559197,
       "fee_asset": [
         "usd"
       ],
@@ -10332,7 +10332,7 @@
         "2255cc94-7361-421c-97fc-b0cb4486e5ed",
         "b844e7d8-a557-4419-a592-7c05cc99e1a3"
       ],
-      "unrealized_pnl": 3.7929414912900126,
+      "unrealized_pnl": 4.735549822079997,
       "fee_asset": [
         "usd"
       ],
@@ -10565,7 +10565,7 @@
         "645fc2a9-f0db-4c62-bc7a-cca59dc07319",
         "98567a76-31b6-4be2-b0e8-fe8be6b5fff1"
       ],
-      "unrealized_pnl": -4.335910437924734,
+      "unrealized_pnl": -4.958263877484306,
       "fee_asset": [
         "usd"
       ],
@@ -10664,7 +10664,7 @@
       "fill_ids": [
         "b67e6ed9-8e0c-4189-87f4-02fb764f75aa"
       ],
-      "unrealized_pnl": -3.9276263353018073,
+      "unrealized_pnl": -0.14463519358416171,
       "fee_asset": [
         "usd"
       ],
@@ -10930,7 +10930,7 @@
         "7fb1f071-2bb7-48af-b94c-56554662aa38",
         "e6ee2ef1-a966-4e60-8254-c05802d9df07"
       ],
-      "unrealized_pnl": 31.194515615365177,
+      "unrealized_pnl": 31.99359890648599,
       "fee_asset": [
         "usd"
       ],
@@ -11190,7 +11190,7 @@
       "fill_ids": [
         "70fc8884-72c7-45f9-aed1-5eae05e1c5e1"
       ],
-      "unrealized_pnl": 31.63326978779999,
+      "unrealized_pnl": 4.435853369830003,
       "fee_asset": [
         "usd"
       ],
@@ -11229,7 +11229,7 @@
         "572b8f71-2376-49d6-a6d4-bf2b133d0d7c",
         "be73a347-73e7-47a8-a5bc-01d4486bfff0"
       ],
-      "unrealized_pnl": 33.34822927519999,
+      "unrealized_pnl": 37.08409742757996,
       "fee_asset": [
         "usd"
       ],
@@ -11265,7 +11265,7 @@
         "cba0fbe0-7887-4d56-9c89-7d0aa3286448",
         "dbe718bb-51ea-4d05-9d21-8de8ae66f590"
       ],
-      "unrealized_pnl": 26.85178400676,
+      "unrealized_pnl": 30.996524871090028,
       "fee_asset": [
         "usd"
       ],
@@ -11407,26 +11407,27 @@
       "leverage": 3,
       "entry_price": 39.88,
       "entry_size": 15.54,
-      "exit_size": 0,
+      "exit_size": 15.54,
       "opened_at": "2026-12-31T18:21:40Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2027-01-01T23:08:10Z",
+      "close_price": 39.06,
       "margin_usd": 206.5784,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": null,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.1239,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "stopped_out",
+      "close_fills": 1,
+      "pnl_gross_usd": -12.7428,
+      "pnl_usd": -13.181422,
+      "tag": "LOSS",
+      "fees_usd": 0.4274,
+      "funding_usd": -0.011222,
       "fill_ids": [
-        "81aaa335-c1e3-4bee-80e6-1b27b8b50554"
+        "81aaa335-c1e3-4bee-80e6-1b27b8b50554",
+        "53ceec15-6157-4ad0-9741-c95eb72461f0"
       ],
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
+      "pnl_basis": "net",
       "venue": "kraken"
     },
     "ALGOUSDT_20261231_CB_001": {
@@ -11453,7 +11454,7 @@
       "fill_ids": [
         "e0ffda3e-8b0f-4036-9c90-5419a984cae8"
       ],
-      "unrealized_pnl": 33.31243060524005,
+      "unrealized_pnl": 35.57266591149001,
       "fee_asset": [
         "usd"
       ],
@@ -11487,7 +11488,39 @@
         "10cf687a-8507-4ccb-a091-fdb6b663fc2c",
         "a985cee4-b848-4930-981c-64cc9f654348"
       ],
-      "unrealized_pnl": 3.3164238977310467,
+      "unrealized_pnl": 0.21635124126904667,
+      "fee_asset": [
+        "usd"
+      ],
+      "pnl_basis": null,
+      "venue": "kraken"
+    },
+    "SUIUSDT_20261231_CJ_001": {
+      "position_id": "SUIUSDT_20261231_CJ_001",
+      "braam_trade_id": "SUIUSDT_20261231_CJ_001",
+      "coin": "SUIUSDT",
+      "direction": "Long",
+      "leverage": 3,
+      "entry_price": 0.5348,
+      "entry_size": 943.0,
+      "exit_size": 0,
+      "opened_at": "2027-01-01T23:08:09Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 168.105467,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.1008,
+      "funding_usd": null,
+      "fill_ids": [
+        "ec984ad6-e13b-4307-91c9-758c608b0630",
+        "f8dd894c-938e-467d-8949-58c9a2354064",
+        "1ba1f89e-6f59-4490-a465-d719cf0624d2"
+      ],
       "fee_asset": [
         "usd"
       ],
@@ -15363,6 +15396,15 @@
       "entry_price": 1.5022,
       "resting_at": "2027-01-01T22:44:26Z",
       "braam_trade_id": "CAKEUSDT_20270101_CB_001",
+      "status": "RESTING"
+    },
+    "a39a9f68-d53b-4b7d-9a1b-27f1377eeabc": {
+      "order_id": "a39a9f68-d53b-4b7d-9a1b-27f1377eeabc",
+      "coin": "BNBUSDT",
+      "direction": "Short",
+      "entry_price": 464.07,
+      "resting_at": "2027-01-01T23:09:07Z",
+      "braam_trade_id": "BNBUSDT_20270101_CB_001",
       "status": "RESTING"
     }
   },
