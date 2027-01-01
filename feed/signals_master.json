@@ -1,6 +1,6 @@
 {
   "feed_version": 1,
-  "generated_utc": "2027-01-01T08:06Z",
+  "generated_utc": "2027-01-01T10:06Z",
   "master": "braam",
   "retention_hours": 48,
   "trade_count": 52,
@@ -543,16 +543,16 @@
       "sl": 0.2874377,
       "tp1": 0.2827,
       "tp2": 0.2771,
-      "status": "OPEN",
+      "status": "STOPPED",
       "tp1_hit": false,
       "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": null,
+      "sl_hit": true,
+      "close_reason": "live Kraken exit: sl @ 0.287557956",
       "date_opened": "2026-12-28",
       "time_opened_utc": "08:03",
       "code_sha": "49f4f167dfdf",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-31T10:02Z",
+      "feed_updated_utc": "2027-01-01T09:28Z",
       "activated_utc": "2026-12-29T05:29Z"
     },
     {
@@ -1268,16 +1268,16 @@
       "sl": 47620.47070225,
       "tp1": 52675.06048394,
       "tp2": 56967.10265408,
-      "status": "PENDING",
+      "status": "CANCELLED",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
-      "close_reason": null,
+      "close_reason": "BTC entered full BEAR regime and BTCUSDT has 100% BTC correlation \u2014 active Long not advised",
       "date_opened": "2027-01-01",
       "time_opened_utc": "08:02",
       "code_sha": "0fd21cae9195",
       "sl_mode": "initial",
-      "feed_updated_utc": "2027-01-01T08:02Z",
+      "feed_updated_utc": "2027-01-01T10:02Z",
       "activated_utc": null
     },
     {
@@ -1293,7 +1293,7 @@
       "sl": 473.38559889,
       "tp1": 448.09103502,
       "tp2": 402.06115173,
-      "status": "PENDING",
+      "status": "OPEN",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
@@ -1302,8 +1302,8 @@
       "time_opened_utc": "08:02",
       "code_sha": "0fd21cae9195",
       "sl_mode": "initial",
-      "feed_updated_utc": "2027-01-01T08:02Z",
-      "activated_utc": null
+      "feed_updated_utc": "2027-01-01T10:02Z",
+      "activated_utc": "2027-01-01T10:02Z"
     }
   ]
 }
