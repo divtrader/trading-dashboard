@@ -1,38 +1,38 @@
 {
-  "generated_at_utc": "2027-01-01T20:48:42+00:00",
+  "generated_at_utc": "2027-01-01T22:06:34+00:00",
   "all_time": {
-    "total_trades": 1049,
-    "wins": 348,
-    "losses": 701,
+    "total_trades": 1051,
+    "wins": 349,
+    "losses": 702,
     "win_rate": 33.2,
-    "total_pnl_usd": 1575.96,
+    "total_pnl_usd": 1581.23,
     "avg_pnl_usd": 1.5,
     "best_usd": 104.17,
     "worst_usd": -44.29,
-    "avg_win_usd": 21.47,
+    "avg_win_usd": 21.45,
     "avg_loss_usd": -8.76,
     "expectancy_usd": 1.5,
     "profit_factor": 1.26,
     "longest_win_streak": 13,
     "longest_loss_streak": 18,
-    "current_streak_type": "loss",
-    "current_streak_count": 8,
+    "current_streak_type": "win",
+    "current_streak_count": 1,
     "avg_hold_hours": 64.4,
-    "median_hold_hours": 30.7
+    "median_hold_hours": 30.5
   },
   "by_system": {
     "John": {
-      "n": 660,
-      "wins": 184,
+      "n": 662,
+      "wins": 185,
       "wr": 27.9,
-      "pnl": 770.33,
+      "pnl": 775.6,
       "avg": 1.17,
       "inception": "2026-04-25",
       "days_active": 251,
-      "pnl_per_day": 3.07,
+      "pnl_per_day": 3.09,
       "status": "active",
-      "open": 12,
-      "pending": 16
+      "open": 13,
+      "pending": 13
     },
     "Braam": {
       "n": 360,
@@ -76,13 +76,13 @@
       "name": "John",
       "inception": "2026-04-25",
       "days_active": 251,
-      "closed": 660,
-      "wins": 184,
+      "closed": 662,
+      "wins": 185,
       "wr": 27.9,
-      "pnl": 770.33,
-      "pnl_per_day": 3.07,
-      "open": 12,
-      "pending": 16
+      "pnl": 775.6,
+      "pnl_per_day": 3.09,
+      "open": 13,
+      "pending": 13
     },
     {
       "name": "Braam",
@@ -184,11 +184,11 @@
     },
     {
       "month": "2027-01",
-      "n": 1,
-      "wins": 0,
-      "wr": 0.0,
-      "pnl": -1.67,
-      "cumulative_pnl": 1575.96
+      "n": 3,
+      "wins": 1,
+      "wr": 33.3,
+      "pnl": 3.6,
+      "cumulative_pnl": 1581.23
     }
   ],
   "equity_curve": [
@@ -6485,6 +6485,18 @@
       "pnl": -1.67,
       "cumulative": 1575.96,
       "won": false
+    },
+    {
+      "iso": "2027-01-01T21:07:00+00:00",
+      "pnl": -7.09,
+      "cumulative": 1568.87,
+      "won": false
+    },
+    {
+      "iso": "2027-01-01T21:17:00+00:00",
+      "pnl": 12.36,
+      "cumulative": 1581.23,
+      "won": true
     }
   ],
   "benchmark": {
@@ -10686,6 +10698,14 @@
       {
         "iso": "2027-01-01",
         "pct": 78.798
+      },
+      {
+        "iso": "2027-01-01",
+        "pct": 78.444
+      },
+      {
+        "iso": "2027-01-01",
+        "pct": 79.061
       }
     ],
     "spx": [
@@ -10946,16 +10966,16 @@
         "pct": -5.228
       }
     ],
-    "ours_pct": 78.798,
+    "ours_pct": 79.061,
     "spx_pct": -5.228
   },
   "by_direction": {
     "Long": {
-      "n": 461,
-      "wins": 134,
-      "wr": 29.1,
-      "pnl": 22.88,
-      "avg": 0.05
+      "n": 463,
+      "wins": 135,
+      "wr": 29.2,
+      "pnl": 28.15,
+      "avg": 0.06
     },
     "Short": {
       "n": 588,
@@ -10967,11 +10987,11 @@
   },
   "by_conviction": {
     "MEDIUM": {
-      "n": 912,
-      "wins": 297,
+      "n": 914,
+      "wins": 298,
       "wr": 32.6,
-      "pnl": 1115.75,
-      "avg": 1.22
+      "pnl": 1121.02,
+      "avg": 1.23
     },
     "VERY HIGH": {
       "n": 5,
@@ -10990,11 +11010,11 @@
   },
   "by_entry_type": {
     "at_support": {
-      "n": 381,
-      "wins": 112,
-      "wr": 29.4,
-      "pnl": 15.73,
-      "avg": 0.04
+      "n": 382,
+      "wins": 113,
+      "wr": 29.6,
+      "pnl": 28.09,
+      "avg": 0.07
     },
     "breakout_chase": {
       "n": 16,
@@ -11011,11 +11031,11 @@
       "avg": 4.73
     },
     "near_support": {
-      "n": 82,
+      "n": 83,
       "wins": 25,
-      "wr": 30.5,
-      "pnl": 213.84,
-      "avg": 2.61
+      "wr": 30.1,
+      "pnl": 206.75,
+      "avg": 2.49
     },
     "ema20_rejection": {
       "n": 354,
@@ -11069,11 +11089,11 @@
       "avg": 1.06
     },
     "3": {
-      "n": 372,
-      "wins": 114,
-      "wr": 30.6,
-      "pnl": 470.27,
-      "avg": 1.26
+      "n": 374,
+      "wins": 115,
+      "wr": 30.7,
+      "pnl": 475.54,
+      "avg": 1.27
     },
     "2": {
       "n": 94,
@@ -11099,11 +11119,11 @@
   },
   "by_session": {
     "europe": {
-      "n": 430,
+      "n": 431,
       "wins": 141,
-      "wr": 32.8,
-      "pnl": 184.64,
-      "avg": 0.43
+      "wr": 32.7,
+      "pnl": 177.55,
+      "avg": 0.41
     },
     "asia": {
       "n": 289,
@@ -11113,19 +11133,19 @@
       "avg": 2.33
     },
     "us": {
-      "n": 326,
-      "wins": 111,
-      "wr": 34.0,
-      "pnl": 736.5,
-      "avg": 2.26
+      "n": 327,
+      "wins": 112,
+      "wr": 34.3,
+      "pnl": 748.86,
+      "avg": 2.29
     }
   },
   "by_audit_verdict": {
     "PASS": {
-      "n": 844,
-      "wins": 293,
-      "wr": 34.7,
-      "pnl": 1867.61,
+      "n": 846,
+      "wins": 294,
+      "wr": 34.8,
+      "pnl": 1872.88,
       "avg": 2.21
     },
     "DEGRADED": {
@@ -11180,11 +11200,11 @@
       "avg": 0.93
     },
     "Thursday": {
-      "n": 187,
-      "wins": 59,
-      "wr": 31.6,
-      "pnl": 257.07,
-      "avg": 1.37
+      "n": 189,
+      "wins": 60,
+      "wr": 31.7,
+      "pnl": 262.34,
+      "avg": 1.39
     },
     "Friday": {
       "n": 130,
@@ -11245,11 +11265,11 @@
       "avg": 3.52
     },
     "16": {
-      "n": 115,
-      "wins": 36,
-      "wr": 31.3,
-      "pnl": 348.43,
-      "avg": 3.03
+      "n": 116,
+      "wins": 37,
+      "wr": 31.9,
+      "pnl": 360.79,
+      "avg": 3.11
     },
     "22": {
       "n": 21,
@@ -11301,11 +11321,11 @@
       "avg": 3.48
     },
     "15": {
-      "n": 45,
+      "n": 46,
       "wins": 13,
-      "wr": 28.9,
-      "pnl": -30.43,
-      "avg": -0.68
+      "wr": 28.3,
+      "pnl": -37.52,
+      "avg": -0.82
     },
     "1": {
       "n": 18,
@@ -11367,11 +11387,11 @@
   "best_coins": [
     {
       "coin": "DOGE",
-      "n": 45,
+      "n": 46,
       "wins": 21,
-      "wr": 46.7,
-      "pnl": 306.86,
-      "avg": 6.82
+      "wr": 45.7,
+      "pnl": 299.77,
+      "avg": 6.52
     },
     {
       "coin": "RENDER",
@@ -11472,6 +11492,26 @@
   },
   "recent_closes": [
     {
+      "trade_id": "ADAUSDT_20261231_CJ_001",
+      "coin": "ADA",
+      "direction": "Long",
+      "system": "John",
+      "pnl_usd": 12.36,
+      "won": true,
+      "close_reason": "live Kraken exit: sl @ 0.12478",
+      "iso": "2027-01-01T21:17:00+00:00"
+    },
+    {
+      "trade_id": "DOGEUSDT_20261231_CJ_001",
+      "coin": "DOGE",
+      "direction": "Long",
+      "system": "John",
+      "pnl_usd": -7.09,
+      "won": false,
+      "close_reason": "live Kraken exit: sl @ 0.04542",
+      "iso": "2027-01-01T21:07:00+00:00"
+    },
+    {
       "trade_id": "TRXUSDT_20261228_CB_001",
       "coin": "TRX",
       "direction": "Short",
@@ -11550,35 +11590,15 @@
       "won": false,
       "close_reason": "SL hit",
       "iso": "2026-12-31T00:00:00+00:00"
-    },
-    {
-      "trade_id": "HBARUSDT_20261226_CB_001",
-      "coin": "HBAR",
-      "direction": "Short",
-      "system": "Braam",
-      "pnl_usd": 11.07,
-      "won": true,
-      "close_reason": "SL hit",
-      "iso": "2026-12-31T00:00:00+00:00"
-    },
-    {
-      "trade_id": "APTUSDT_20261220_CB_001",
-      "coin": "APT",
-      "direction": "Short",
-      "system": "Braam",
-      "pnl_usd": 30.04,
-      "won": true,
-      "close_reason": "SL hit",
-      "iso": "2026-12-31T00:00:00+00:00"
     }
   ],
   "live_positions": {
-    "open_count": 23,
-    "open_long": 5,
+    "open_count": 24,
+    "open_long": 6,
     "open_short": 18,
-    "pending_count": 21,
-    "capital_open_usd": 2350.0,
-    "capital_pending_usd": 2150.0
+    "pending_count": 18,
+    "capital_open_usd": 2450.0,
+    "capital_pending_usd": 1850.0
   },
   "macro": {
     "vix": 17.69,
@@ -11599,7 +11619,7 @@
       107.44
     ],
     "dxy_ma14": 106.42,
-    "btc_price_last_seen": 49529.62,
+    "btc_price_last_seen": 47840.83,
     "btc_7d_change_pct": null,
     "btc_30d_change_pct": null,
     "btc_correlation_30d": null

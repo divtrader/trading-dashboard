@@ -1,6 +1,6 @@
 {
   "feed_version": 1,
-  "generated_utc": "2027-01-01T20:48Z",
+  "generated_utc": "2027-01-01T22:06Z",
   "master": "braam",
   "retention_hours": 48,
   "trade_count": 54,
@@ -490,7 +490,7 @@
       "entry_price": 178.42454067,
       "entry_lo": 177.53241797,
       "entry_hi": 179.31666338,
-      "sl": 164.2671792,
+      "sl": 157.1671792,
       "tp1": 166.39360622,
       "tp2": 132.48126687,
       "status": "OPEN",
@@ -668,16 +668,16 @@
       "sl": 0.12482,
       "tp1": 0.1305,
       "tp2": 0.1352,
-      "status": "OPEN",
+      "status": "STOPPED_AFTER_TP1",
       "tp1_hit": true,
       "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": null,
+      "sl_hit": true,
+      "close_reason": "live Kraken exit: sl @ 0.12478",
       "date_opened": "2026-12-31",
       "time_opened_utc": "00:02",
       "code_sha": "5542e4ca0260",
       "sl_mode": "breakeven",
-      "feed_updated_utc": "2026-12-31T16:06Z",
+      "feed_updated_utc": "2027-01-01T21:17Z",
       "activated_utc": "2026-12-31T16:06Z"
     },
     {
@@ -743,16 +743,16 @@
       "sl": 0.04552929,
       "tp1": 0.04814,
       "tp2": 0.05107,
-      "status": "OPEN",
+      "status": "STOPPED",
       "tp1_hit": false,
       "tp2_hit": false,
-      "sl_hit": false,
-      "close_reason": null,
+      "sl_hit": true,
+      "close_reason": "live Kraken exit: sl @ 0.04542",
       "date_opened": "2026-12-31",
       "time_opened_utc": "00:02",
       "code_sha": "5542e4ca0260",
       "sl_mode": "initial",
-      "feed_updated_utc": "2026-12-31T18:02Z",
+      "feed_updated_utc": "2027-01-01T21:07Z",
       "activated_utc": "2026-12-31T15:52Z"
     },
     {
@@ -1002,7 +1002,7 @@
       "time_opened_utc": "20:02",
       "code_sha": "07265a1c6c29",
       "sl_mode": "initial",
-      "feed_updated_utc": "2027-01-01T16:19Z",
+      "feed_updated_utc": "2027-01-01T22:02Z",
       "activated_utc": "2027-01-01T16:19Z"
     },
     {
@@ -1293,7 +1293,7 @@
       "sl": 58.22032617,
       "tp1": 65.62323158,
       "tp2": 66.02615766,
-      "status": "PENDING",
+      "status": "OPEN",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
@@ -1302,8 +1302,8 @@
       "time_opened_utc": "20:02",
       "code_sha": "7e3252babed4",
       "sl_mode": "initial",
-      "feed_updated_utc": "2027-01-01T20:02Z",
-      "activated_utc": null
+      "feed_updated_utc": "2027-01-01T20:00Z",
+      "activated_utc": "2027-01-01T20:00Z"
     },
     {
       "trade_id": "BNBUSDT_20270101_CJ_004",
@@ -1318,7 +1318,7 @@
       "sl": 449.16179182,
       "tp1": 491.01255787,
       "tp2": 494.43784258,
-      "status": "PENDING",
+      "status": "OPEN",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
@@ -1327,8 +1327,8 @@
       "time_opened_utc": "20:02",
       "code_sha": "7e3252babed4",
       "sl_mode": "initial",
-      "feed_updated_utc": "2027-01-01T20:02Z",
-      "activated_utc": null
+      "feed_updated_utc": "2027-01-01T20:00Z",
+      "activated_utc": "2027-01-01T20:00Z"
     },
     {
       "trade_id": "APTUSDT_20270101_CJ_001",
@@ -1343,7 +1343,7 @@
       "sl": 0.30823609,
       "tp1": 0.3426318,
       "tp2": 0.35942782,
-      "status": "PENDING",
+      "status": "OPEN",
       "tp1_hit": false,
       "tp2_hit": false,
       "sl_hit": false,
@@ -1352,8 +1352,8 @@
       "time_opened_utc": "20:02",
       "code_sha": "7e3252babed4",
       "sl_mode": "initial",
-      "feed_updated_utc": "2027-01-01T20:02Z",
-      "activated_utc": null
+      "feed_updated_utc": "2027-01-01T20:00Z",
+      "activated_utc": "2027-01-01T20:00Z"
     }
   ]
 }
