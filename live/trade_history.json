@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T07:32:50Z",
+  "updated": "2027-01-02T08:08:09Z",
   "venue": "mexc+kraken",
   "positions": {
     "1414291495": {
@@ -9931,7 +9931,7 @@
         "f76fbaf3-cee0-407c-9a32-26a2e7d69888",
         "abd60620-040a-423b-85df-f834ae61d612"
       ],
-      "unrealized_pnl": 32.92791187576795,
+      "unrealized_pnl": 34.20504654205601,
       "fee_asset": [
         "usd"
       ],
@@ -10668,7 +10668,7 @@
         "b67e6ed9-8e0c-4189-87f4-02fb764f75aa",
         "0079f0f7-9589-49a7-9f4d-395eb94979f3"
       ],
-      "unrealized_pnl": 2.7908239802512025,
+      "unrealized_pnl": 3.525711394663998,
       "fee_asset": [
         "usd"
       ],
@@ -10934,7 +10934,7 @@
         "7fb1f071-2bb7-48af-b94c-56554662aa38",
         "e6ee2ef1-a966-4e60-8254-c05802d9df07"
       ],
-      "unrealized_pnl": 27.57652067328198,
+      "unrealized_pnl": 30.882721822272387,
       "fee_asset": [
         "usd"
       ],
@@ -11178,28 +11178,30 @@
       "leverage": 3,
       "entry_price": 0.5706,
       "entry_size": 1070.0,
-      "exit_size": 535.0,
+      "exit_size": 1070.0,
       "opened_at": "2026-12-31T00:59:04Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2027-01-02T07:51:25Z",
+      "close_price": 0.52525,
       "margin_usd": 203.514,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": 19.5275,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.265,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "tp1_tp2",
+      "close_fills": 2,
+      "pnl_gross_usd": 48.5245,
+      "pnl_usd": 48.255957,
+      "tag": "WIN",
+      "fees_usd": 0.4031,
+      "funding_usd": 0.134557,
       "fill_ids": [
         "70fc8884-72c7-45f9-aed1-5eae05e1c5e1",
-        "9a2f07d2-5c97-4a5b-a354-798c7163bc31"
+        "9a2f07d2-5c97-4a5b-a354-798c7163bc31",
+        "1ac52947-c663-46ae-bdde-bfecc32355c0",
+        "1fc52e26-8794-4ac6-878b-62cafee8868d"
       ],
       "unrealized_pnl": 0.38227244254996295,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
+      "pnl_basis": "net",
       "venue": "kraken"
     },
     "ONDOUSDT_20261229_CB_001": {
@@ -11234,7 +11236,7 @@
         "572b8f71-2376-49d6-a6d4-bf2b133d0d7c",
         "be73a347-73e7-47a8-a5bc-01d4486bfff0"
       ],
-      "unrealized_pnl": 47.24575409910997,
+      "unrealized_pnl": 47.850536746389956,
       "fee_asset": [
         "usd"
       ],
@@ -11271,7 +11273,7 @@
         "dbe718bb-51ea-4d05-9d21-8de8ae66f590",
         "512a13e2-a58e-445d-969c-d3a7dd63d349"
       ],
-      "unrealized_pnl": 21.97097736416693,
+      "unrealized_pnl": 23.888775265926935,
       "fee_asset": [
         "usd"
       ],
@@ -11461,7 +11463,7 @@
         "e0ffda3e-8b0f-4036-9c90-5419a984cae8",
         "827fcfc6-4b81-4db7-89dc-a8b4fd46d70b"
       ],
-      "unrealized_pnl": 20.649398161350007,
+      "unrealized_pnl": 21.73827387627002,
       "fee_asset": [
         "usd"
       ],
@@ -11495,7 +11497,7 @@
         "10cf687a-8507-4ccb-a091-fdb6b663fc2c",
         "a985cee4-b848-4930-981c-64cc9f654348"
       ],
-      "unrealized_pnl": -6.827290918760961,
+      "unrealized_pnl": -9.365681857187983,
       "fee_asset": [
         "usd"
       ],
@@ -11591,7 +11593,7 @@
       "fill_ids": [
         "edafaff0-47de-4556-b085-37bca697e821"
       ],
-      "unrealized_pnl": 2.0116533695330374,
+      "unrealized_pnl": -2.9554587116990287,
       "fee_asset": [
         "usd"
       ],
@@ -15567,6 +15569,15 @@
       "entry_price": 468.91,
       "resting_at": "2027-01-02T05:28:11Z",
       "braam_trade_id": "BNBUSDT_20270102_CJ_001",
+      "status": "RESTING"
+    },
+    "a39b5fe2-1faa-4d7f-82d8-55268ca9346a": {
+      "order_id": "a39b5fe2-1faa-4d7f-82d8-55268ca9346a",
+      "coin": "TRXUSDT",
+      "direction": "Short",
+      "entry_price": 0.28616,
+      "resting_at": "2027-01-02T08:07:19Z",
+      "braam_trade_id": "TRXUSDT_20270102_CB_001",
       "status": "RESTING"
     }
   },
