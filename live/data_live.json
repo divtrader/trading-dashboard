@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2027-01-02T08:08:09Z",
+  "last_updated_iso": "2027-01-02T08:18:10Z",
   "freshness": {
-    "engine_run_iso": "2027-01-02T08:07:00Z",
+    "engine_run_iso": "2027-01-02T08:17:21Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2027-01-02T08:06:00Z",
     "feed_note": null,
-    "published_iso": "2027-01-02T08:08:09Z",
+    "published_iso": "2027-01-02T08:18:10Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 149.9805,
-    "equity": 4251.9356,
-    "available": 3261.4345,
+    "unrealized_pnl": 152.2927,
+    "equity": 4254.2644,
+    "available": 3263.7633,
     "position_margin": 296.5598
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "69s ago",
+      "value": "49s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "2 min old",
+      "value": "12 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$4,251.94",
+      "value": "$4,254.26",
       "status": "ok",
       "action": null
     },
@@ -8345,7 +8345,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2027-01-02T08:07:00Z",
-      "last_seen_iso": "2027-01-02T08:07:00Z"
+      "last_seen_iso": "2027-01-02T08:17:21Z"
     },
     {
       "trade_id": "ETHUSDT_20270102_CJ_001",
@@ -8357,7 +8357,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2027-01-02T08:07:00Z",
-      "last_seen_iso": "2027-01-02T08:07:00Z"
+      "last_seen_iso": "2027-01-02T08:17:21Z"
     },
     {
       "trade_id": "UNIUSDT_20270102_CB_001",
@@ -8369,7 +8369,7 @@
       "reason": "The bot's own 20-trade limit is full (every trade, waiting orders included, is budgeted 5% of the account). Kraken itself still has margin free; this signal is placed automatically once a slot frees up, if it is still valid.",
       "reason_short": "20-trade limit reached",
       "iso": "2027-01-02T04:07:49Z",
-      "last_seen_iso": "2027-01-02T08:07:00Z"
+      "last_seen_iso": "2027-01-02T08:17:21Z"
     },
     {
       "trade_id": "SOLUSDT_20270101_CJ_003",
@@ -8525,7 +8525,7 @@
       "reason": "The engine runs one trade per coin on Kraken and ONDO already has one (ONDOUSDT_20261229_CB_001 is open).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-30T08:07:32Z",
-      "last_seen_iso": "2027-01-02T08:07:00Z"
+      "last_seen_iso": "2027-01-02T08:17:21Z"
     },
     {
       "trade_id": "UNIUSDT_20261229_CB_001",
@@ -8621,7 +8621,7 @@
       "reason": "The engine runs one trade per coin on Kraken and XRP already has one (XRPUSDT_20261228_CB_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-28T04:07:41Z",
-      "last_seen_iso": "2027-01-02T08:07:00Z"
+      "last_seen_iso": "2027-01-02T08:17:21Z"
     },
     {
       "trade_id": "DOGEUSDT_20261228_CJ_001",
@@ -9335,7 +9335,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2027-01-02T08:08:09Z",
+    "updated_iso": "2027-01-02T08:18:10Z",
     "trades": [
       {
         "trade_id": "SUIUSDT_20261228_CB_001",
