@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T04:18:13Z",
+  "updated": "2027-01-02T05:18:30Z",
   "venue": "mexc+kraken",
   "positions": {
     "1414291495": {
@@ -9931,7 +9931,7 @@
         "f76fbaf3-cee0-407c-9a32-26a2e7d69888",
         "abd60620-040a-423b-85df-f834ae61d612"
       ],
-      "unrealized_pnl": 28.605518285343944,
+      "unrealized_pnl": 31.78129474103999,
       "fee_asset": [
         "usd"
       ],
@@ -10567,7 +10567,7 @@
         "645fc2a9-f0db-4c62-bc7a-cca59dc07319",
         "98567a76-31b6-4be2-b0e8-fe8be6b5fff1"
       ],
-      "unrealized_pnl": -6.040574873750684,
+      "unrealized_pnl": -6.522191186576489,
       "fee_asset": [
         "usd"
       ],
@@ -10667,7 +10667,7 @@
         "b67e6ed9-8e0c-4189-87f4-02fb764f75aa",
         "0079f0f7-9589-49a7-9f4d-395eb94979f3"
       ],
-      "unrealized_pnl": 1.9012496533104184,
+      "unrealized_pnl": 1.6696729440255969,
       "fee_asset": [
         "usd"
       ],
@@ -10933,7 +10933,7 @@
         "7fb1f071-2bb7-48af-b94c-56554662aa38",
         "e6ee2ef1-a966-4e60-8254-c05802d9df07"
       ],
-      "unrealized_pnl": 24.858955981057996,
+      "unrealized_pnl": 26.70973499296799,
       "fee_asset": [
         "usd"
       ],
@@ -11194,7 +11194,7 @@
         "70fc8884-72c7-45f9-aed1-5eae05e1c5e1",
         "9a2f07d2-5c97-4a5b-a354-798c7163bc31"
       ],
-      "unrealized_pnl": -3.057178553519994,
+      "unrealized_pnl": -3.892299612239986,
       "fee_asset": [
         "usd"
       ],
@@ -11233,7 +11233,7 @@
         "572b8f71-2376-49d6-a6d4-bf2b133d0d7c",
         "be73a347-73e7-47a8-a5bc-01d4486bfff0"
       ],
-      "unrealized_pnl": 39.23441424475999,
+      "unrealized_pnl": 41.16787887443,
       "fee_asset": [
         "usd"
       ],
@@ -11270,7 +11270,7 @@
         "dbe718bb-51ea-4d05-9d21-8de8ae66f590",
         "512a13e2-a58e-445d-969c-d3a7dd63d349"
       ],
-      "unrealized_pnl": 18.802657731806924,
+      "unrealized_pnl": 19.620258228936933,
       "fee_asset": [
         "usd"
       ],
@@ -11460,7 +11460,7 @@
         "e0ffda3e-8b0f-4036-9c90-5419a984cae8",
         "827fcfc6-4b81-4db7-89dc-a8b4fd46d70b"
       ],
-      "unrealized_pnl": 25.033220416260004,
+      "unrealized_pnl": 24.529642468100004,
       "fee_asset": [
         "usd"
       ],
@@ -11494,7 +11494,7 @@
         "10cf687a-8507-4ccb-a091-fdb6b663fc2c",
         "a985cee4-b848-4930-981c-64cc9f654348"
       ],
-      "unrealized_pnl": -5.460350577200957,
+      "unrealized_pnl": -6.144956104025947,
       "fee_asset": [
         "usd"
       ],
@@ -11541,27 +11541,28 @@
       "leverage": 3,
       "entry_price": 0.28414,
       "entry_size": 1859.0,
-      "exit_size": 0,
+      "exit_size": 1859.0,
       "opened_at": "2027-01-02T01:58:52Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2027-01-02T04:49:07Z",
+      "close_price": 0.28264,
       "margin_usd": 176.072087,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": null,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.1056,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "stopped_out",
+      "close_fills": 1,
+      "pnl_gross_usd": -2.7885,
+      "pnl_usd": -3.112,
+      "tag": "LOSS",
+      "fees_usd": 0.3683,
+      "funding_usd": 0.0448,
       "fill_ids": [
-        "e9ddaf1a-960a-4836-8491-0942d9541eb9"
+        "e9ddaf1a-960a-4836-8491-0942d9541eb9",
+        "abe009bf-b150-4aeb-8c1e-f2b631bdb0b5"
       ],
       "unrealized_pnl": -0.9078239856400525,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null,
+      "pnl_basis": "net",
       "venue": "kraken"
     }
   },
@@ -15515,6 +15516,15 @@
       "entry_price": 0.09873,
       "resting_at": "2027-01-02T04:08:03Z",
       "braam_trade_id": "ALGOUSDT_20261222_CJ_001",
+      "status": "RESTING"
+    },
+    "a39b2331-3b6d-471d-acd2-34fbfd7b30cc": {
+      "order_id": "a39b2331-3b6d-471d-acd2-34fbfd7b30cc",
+      "coin": "DOGEUSDT",
+      "direction": "Short",
+      "entry_price": 0.04969,
+      "resting_at": "2027-01-02T05:17:36Z",
+      "braam_trade_id": "DOGEUSDT_20261226_CB_001",
       "status": "RESTING"
     }
   },
